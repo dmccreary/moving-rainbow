@@ -15,6 +15,12 @@
 #   Button 1   -> GPIO15 to GND
 #   Button 2   -> GPIO14 to GND
 #
+# Ground: the breadboard has two separate ground rails. The top rail is for
+# the rows of pixels and the bottom rail is for the buttons. BOTH rails must
+# be connected to the Pico's GND. If only the bottom rail is connected, the
+# buttons still work and print their messages, but the pixels do not respond.
+# This program cannot detect a missing ground wire, so check it by eye.
+#
 # Pull-ups: the pin level checks turn on the RP2040's internal weak pull-up
 # (about 50-80 kOhm), so a pin that reads 0 while nothing is pressed is
 # shorted to GND or wired to the wrong place.
@@ -124,6 +130,8 @@ for strip in (strip1, strip2):
     strip.write()
 print("In EACH row, pixel 0 should be RED, pixel {} GREEN and pixel {} BLUE.".format(middle, NUMBER_PIXELS - 1))
 print("If a row stays dark, check its data wire and its power wires.")
+print("If the rows do not respond, check that the TOP ground rail (pixels)")
+print("is connected to the Pico's GND, not just the bottom rail (buttons).")
 print("If blue is not at the very end of a row, check NUMBER_PIXELS.")
 
 print()

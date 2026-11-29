@@ -7,6 +7,9 @@
 # The buttons are connected to GPIO pins 14 and 15
 # When the user presses a button, the row next to the button will cycle through
 # different modes of the Moving Rainbow effect.
+#
+# Ground: the top ground rail (pixels) and the bottom ground rail (buttons)
+# are separate. Connect BOTH of them to the Pico's GND.
 
 # Row 1 is the row next to button 1, and row 2 is next to button 2.
 NEOPIXEL_STRIP_1_PIN = 0
