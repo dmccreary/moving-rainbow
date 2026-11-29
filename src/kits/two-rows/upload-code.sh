@@ -3,7 +3,7 @@
 # using mpremote. Run from within this directory or from anywhere — the script
 # resolves its own location.
 #
-# The toy program (10-simple-patterns-main.py) is also saved on the Pico as
+# The toy program (11-two-button-main.py) is also saved on the Pico as
 # main.py, so it starts by itself when the power goes on. The Pico is
 # restarted at the end, so the toy is running when the script finishes.
 #
@@ -19,7 +19,7 @@
 
 set -euo pipefail
 
-MAIN_PROGRAM="10-simple-patterns-main.py"   # saved on the Pico as main.py
+MAIN_PROGRAM="11-two-button-main.py"        # saved on the Pico as main.py
 
 CLEAN=0
 for arg in "$@"; do
