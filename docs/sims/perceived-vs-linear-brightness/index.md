@@ -1,7 +1,7 @@
 ---
 title: Perceived vs. Linear Brightness
 description: Understanding - explain why gamma correction is needed.
-image: /sims/perceived-vs-linear-brightness/perceived-vs-linear-brightness.png
+image: sims/perceived-vs-linear-brightness/perceived-vs-linear-brightness.png
 og:image: /sims/perceived-vs-linear-brightness/perceived-vs-linear-brightness.png
 twitter:image: /sims/perceived-vs-linear-brightness/perceived-vs-linear-brightness.png
 social:

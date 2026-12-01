@@ -1,7 +1,7 @@
 ---
 title: Animation Pattern Comparison
 description: Analyzing - the student can visually match a running LED pattern to its name and algorithm.
-image: /sims/animation-pattern-comparison/animation-pattern-comparison.png
+image: sims/animation-pattern-comparison/animation-pattern-comparison.png
 og:image: /sims/animation-pattern-comparison/animation-pattern-comparison.png
 twitter:image: /sims/animation-pattern-comparison/animation-pattern-comparison.png
 social:

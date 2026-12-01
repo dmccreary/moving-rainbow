@@ -1,7 +1,7 @@
 ---
 title: Raspberry Pi Pico Hardware Overview
 description: Remembering - identify key parts of the Pico board by name.
-image: /sims/pico-hardware-overview/pico-hardware-overview.png
+image: sims/pico-hardware-overview/pico-hardware-overview.png
 og:image: /sims/pico-hardware-overview/pico-hardware-overview.png
 twitter:image: /sims/pico-hardware-overview/pico-hardware-overview.png
 social:

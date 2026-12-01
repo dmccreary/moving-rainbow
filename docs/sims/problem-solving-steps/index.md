@@ -1,7 +1,7 @@
 ---
 title: Problem-Solving Steps Flowchart
 description: Students will understand (Bloom's Level 2) the five-step problem-solving framework and be able to sequence the steps correctly.
-image: /sims/problem-solving-steps/problem-solving-steps.png
+image: sims/problem-solving-steps/problem-solving-steps.png
 og:image: /sims/problem-solving-steps/problem-solving-steps.png
 twitter:image: /sims/problem-solving-steps/problem-solving-steps.png
 social:

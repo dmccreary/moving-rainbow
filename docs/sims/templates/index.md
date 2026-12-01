@@ -1,8 +1,10 @@
 ---
 title: Title of this MicroSim
 description: Description of this MicroSim
-image: /sims/{NAME}/{NAME}.png
+image: sims/{NAME}/{NAME}.png
 og:image: /sims/{NAME}/{NAME}.png
+social:
+  cards: false
 ---
 # {NAME} MicroSim
 

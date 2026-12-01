@@ -1,7 +1,7 @@
 ---
 title: DRY Principle Before and After
 description: Students compare repeated code ("Before DRY") with a refactored version that uses a function ("After DRY"), identifying which lines were duplicated, what t
-image: /sims/dry-principle-before-after/dry-principle-before-after.png
+image: sims/dry-principle-before-after/dry-principle-before-after.png
 og:image: /sims/dry-principle-before-after/dry-principle-before-after.png
 twitter:image: /sims/dry-principle-before-after/dry-principle-before-after.png
 social:

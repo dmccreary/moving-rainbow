@@ -2,7 +2,6 @@
 title: Claude Code Hooks Workflow
 description: Interactive flowchart showing how Claude Code hooks integrate with the MacBook Touch Bar notification system
 quality_score: 85
-image: /sims/claude-code-hooks-workflow/main.html
 ---
 
 # Claude Code Hooks Workflow

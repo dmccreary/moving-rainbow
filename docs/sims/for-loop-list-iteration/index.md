@@ -1,7 +1,7 @@
 ---
 title: How a for Loop Iterates Over a List
 description: Remembering - the student can recall that a for loop assigns each list item to the loop variable in order.
-image: /sims/for-loop-list-iteration/for-loop-list-iteration.png
+image: sims/for-loop-list-iteration/for-loop-list-iteration.png
 og:image: /sims/for-loop-list-iteration/for-loop-list-iteration.png
 twitter:image: /sims/for-loop-list-iteration/for-loop-list-iteration.png
 social:

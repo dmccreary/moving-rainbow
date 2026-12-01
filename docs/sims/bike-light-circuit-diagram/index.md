@@ -1,7 +1,7 @@
 ---
 title: Example Circuit Connection Diagram for Bike Light Project
 description: Applying - the student can trace any signal path from source to destination and identify which pin it uses.
-image: /sims/bike-light-circuit-diagram/bike-light-circuit-diagram.png
+image: sims/bike-light-circuit-diagram/bike-light-circuit-diagram.png
 og:image: /sims/bike-light-circuit-diagram/bike-light-circuit-diagram.png
 twitter:image: /sims/bike-light-circuit-diagram/bike-light-circuit-diagram.png
 social:

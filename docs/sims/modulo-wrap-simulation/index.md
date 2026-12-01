@@ -1,7 +1,7 @@
 ---
 title: Modulo Wrap-Around Animation
 description: Understanding - the student can explain why modulo creates wrap-around behavior.
-image: /sims/modulo-wrap-simulation/modulo-wrap-simulation.png
+image: sims/modulo-wrap-simulation/modulo-wrap-simulation.png
 og:image: /sims/modulo-wrap-simulation/modulo-wrap-simulation.png
 twitter:image: /sims/modulo-wrap-simulation/modulo-wrap-simulation.png
 social:

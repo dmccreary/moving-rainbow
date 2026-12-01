@@ -1,7 +1,7 @@
 ---
 title: Ripple Animation Mechanics
 description: Analyzing - the student can explain how phase and distance combine to produce the ripple pattern.
-image: /sims/ripple-animation-sim/ripple-animation-sim.png
+image: sims/ripple-animation-sim/ripple-animation-sim.png
 og:image: /sims/ripple-animation-sim/ripple-animation-sim.png
 twitter:image: /sims/ripple-animation-sim/ripple-animation-sim.png
 social:

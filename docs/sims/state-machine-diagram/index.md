@@ -1,7 +1,7 @@
 ---
 title: State Machine for a 3-Mode LED Controller
 description: Understanding - the student can trace a state machine through a sequence of transitions given a series of inputs.
-image: /sims/state-machine-diagram/state-machine-diagram.png
+image: sims/state-machine-diagram/state-machine-diagram.png
 og:image: /sims/state-machine-diagram/state-machine-diagram.png
 twitter:image: /sims/state-machine-diagram/state-machine-diagram.png
 social:

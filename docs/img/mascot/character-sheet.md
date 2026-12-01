@@ -79,8 +79,9 @@ source of truth for visual and voice consistency.
 | Encouraging | `encouraging.png` | Hard sections — Pixel gives a big thumbs-up |
 | Celebration | `celebration.png` | End of chapter — Pixel leaps with full rainbow blazing |
 
-See [`image-prompts.md`](image-prompts.md) for the self-contained AI image generation
-prompt for each pose. The base description in every prompt must match this character sheet exactly.
+See `image-prompts.md` (author-only scratch file, not part of the
+published site) for the self-contained AI image generation prompt for each
+pose. The base description in every prompt must match this character sheet exactly.
 
 ---
 

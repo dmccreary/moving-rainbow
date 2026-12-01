@@ -87,5 +87,6 @@ too small inside the boxes, run the trim script on the affected PNG files.
 </div>
 
 If a pose image is missing (broken image icon), it hasn't been generated yet.
-Use the prompts in [`../../img/mascot/mascot-image-prompts.md`](../../img/mascot/mascot-image-prompts.md)
+Use the prompts in `img/mascot/mascot-image-prompts.md` (author-only
+scratch file, not part of the published site)
 to generate it, then save it to `docs/img/mascot/` with the correct filename.

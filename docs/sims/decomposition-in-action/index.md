@@ -1,7 +1,7 @@
 ---
 title: Decomposition in Action
 description: Students will understand (Bloom's Level 2) how a complex LED animation can be decomposed into discrete, independently solvable sub-problems.
-image: /sims/decomposition-in-action/decomposition-in-action.png
+image: sims/decomposition-in-action/decomposition-in-action.png
 og:image: /sims/decomposition-in-action/decomposition-in-action.png
 twitter:image: /sims/decomposition-in-action/decomposition-in-action.png
 social:

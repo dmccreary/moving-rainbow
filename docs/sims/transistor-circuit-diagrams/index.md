@@ -1,7 +1,7 @@
 ---
 title: Transistor Driver and Dimmer Circuit
 description: Applying - the student can trace current flow through a transistor driver circuit and predict the LED brightness given a duty cycle.
-image: /sims/transistor-circuit-diagrams/transistor-circuit-diagrams.png
+image: sims/transistor-circuit-diagrams/transistor-circuit-diagrams.png
 og:image: /sims/transistor-circuit-diagrams/transistor-circuit-diagrams.png
 twitter:image: /sims/transistor-circuit-diagrams/transistor-circuit-diagrams.png
 social:

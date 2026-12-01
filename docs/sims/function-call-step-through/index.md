@@ -1,7 +1,7 @@
 ---
 title: Function Call Step-Through
 description: Students trace the execution flow of a function call - from the call site, into the function with its parameters bound, through each line of the body, acro
-image: /sims/function-call-step-through/function-call-step-through.png
+image: sims/function-call-step-through/function-call-step-through.png
 og:image: /sims/function-call-step-through/function-call-step-through.png
 twitter:image: /sims/function-call-step-through/function-call-step-through.png
 social:

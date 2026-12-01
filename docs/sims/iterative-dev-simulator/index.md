@@ -1,7 +1,7 @@
 ---
 title: Iterative Development Simulator
 description: Students will apply (Bloom's Level 3) the iterative development process by constructing a working LED animation through four small, independently testable 
-image: /sims/iterative-dev-simulator/iterative-dev-simulator.png
+image: sims/iterative-dev-simulator/iterative-dev-simulator.png
 og:image: /sims/iterative-dev-simulator/iterative-dev-simulator.png
 twitter:image: /sims/iterative-dev-simulator/iterative-dev-simulator.png
 social:

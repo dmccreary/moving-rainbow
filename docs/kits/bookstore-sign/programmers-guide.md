@@ -4,7 +4,7 @@ This guide explains *how* the patterns in
 [`pattern-mode-test.py`](pattern-mode-test.py) work. It is written for students
 who already know a little Python and want to understand the ideas behind the
 colorful animations. If you just want to run the sign, start with the
-[README](README.md).
+[User Guide](user-guide.md).
 
 ## Four big ideas
 

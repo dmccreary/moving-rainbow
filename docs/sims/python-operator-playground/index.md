@@ -1,7 +1,7 @@
 ---
 title: Python Operator Playground
 description: Students apply Python's mathematical, comparison, and logical operators to LED-themed problems and observe the result of each expression.
-image: /sims/python-operator-playground/python-operator-playground.png
+image: sims/python-operator-playground/python-operator-playground.png
 og:image: /sims/python-operator-playground/python-operator-playground.png
 twitter:image: /sims/python-operator-playground/python-operator-playground.png
 social:

@@ -6,12 +6,26 @@ site_author: 'Dan McCreary'
 # repo_name: 'GitHub Repo'
 edit_uri: edit/master/docs/
 
-# The lab pages embed the kit programs with pymdownx.snippets, so rebuild when one changes
+# The lab pages embed the kit programs with pymdownx.snippets, so rebuild when one changes.
+# These are genuinely extra directories outside docs/, so this watch: block is kept
+# (unlike a plain `docs`/`mkdocs.yml` watch:, which both builders already watch natively).
 watch:
   - src/kits/moving-rainbow-base
   - src/kits/moving-rainbow-extras
   - src/kits/halloween-60-button
   - src/kits/ring-24
+
+# Exclude prompt scratch files and TODOs from build/search/sitemap
+exclude_docs: |
+  **/TODO.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+  # Stale auto-generated report: cross-references an old chapter structure
+  # (e.g. chapters/01-introduction/) that no longer matches the current
+  # chapters/ directory names. Not linked from nav. Excluded rather than
+  # hand-patched; regenerate with the learning-graph-generator skill
+  # instead of fixing individual links by hand.
+  learning-graph/chapter-metrics.md
 
 nav:
   - About this Project: about.md
@@ -369,6 +383,9 @@ nav:
 theme:
   # should be name: material
   name: material
+  # `variant: classic` tells Zensical to render the Material-for-MkDocs look;
+  # mkdocs-material itself ignores this key (harmless under the old builder).
+  variant: classic
   logo: img/mascot/welcome.png
   favicon: img/favicon.ico
   palette:
@@ -394,8 +411,12 @@ plugins:
   - social
   # - mermaid2 - takes too long to build - use a screen image for now
 
+# MkDocs-only guard: log a warning when someone previews this book with
+# `mkdocs serve`. Zensical never loads `hooks:` entries, and the hook stays
+# silent on `mkdocs build`, so `mkdocs build --strict` is unaffected. Remove
+# this once MkDocs is retired for this project.
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 markdown_extensions:
   - meta

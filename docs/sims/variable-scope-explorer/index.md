@@ -1,7 +1,7 @@
 ---
 title: Variable Scope Explorer
 description: Students differentiate local from global variables by clicking variable names in a complete program and seeing which scope zone each variable belongs to, w
-image: /sims/variable-scope-explorer/variable-scope-explorer.png
+image: sims/variable-scope-explorer/variable-scope-explorer.png
 og:image: /sims/variable-scope-explorer/variable-scope-explorer.png
 twitter:image: /sims/variable-scope-explorer/variable-scope-explorer.png
 social:

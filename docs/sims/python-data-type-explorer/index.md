@@ -1,7 +1,7 @@
 ---
 title: Python Data Type Explorer
 description: Students classify Python values by data type - given a displayed value, they select its type from six options and receive feedback that connects the type t
-image: /sims/python-data-type-explorer/python-data-type-explorer.png
+image: sims/python-data-type-explorer/python-data-type-explorer.png
 og:image: /sims/python-data-type-explorer/python-data-type-explorer.png
 twitter:image: /sims/python-data-type-explorer/python-data-type-explorer.png
 social:

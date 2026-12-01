@@ -1,7 +1,7 @@
 ---
 title: Full Project Lifecycle
 description: Analyzing - the student can identify which phase of the project lifecycle is most at risk given a project's current state.
-image: /sims/project-lifecycle-timeline/project-lifecycle-timeline.png
+image: sims/project-lifecycle-timeline/project-lifecycle-timeline.png
 og:image: /sims/project-lifecycle-timeline/project-lifecycle-timeline.png
 twitter:image: /sims/project-lifecycle-timeline/project-lifecycle-timeline.png
 social:

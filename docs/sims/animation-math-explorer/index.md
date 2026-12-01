@@ -1,7 +1,7 @@
 ---
 title: Math Functions in Animation
 description: Analyzing - the student can match a math function to the visual LED effect it produces.
-image: /sims/animation-math-explorer/animation-math-explorer.png
+image: sims/animation-math-explorer/animation-math-explorer.png
 og:image: /sims/animation-math-explorer/animation-math-explorer.png
 twitter:image: /sims/animation-math-explorer/animation-math-explorer.png
 social:

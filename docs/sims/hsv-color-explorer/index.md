@@ -1,7 +1,7 @@
 ---
 title: HSV Color Space Explorer
 description: Understanding - the student can predict how changing H, S, or V affects the output color.
-image: /sims/hsv-color-explorer/hsv-color-explorer.png
+image: sims/hsv-color-explorer/hsv-color-explorer.png
 og:image: /sims/hsv-color-explorer/hsv-color-explorer.png
 twitter:image: /sims/hsv-color-explorer/hsv-color-explorer.png
 social:

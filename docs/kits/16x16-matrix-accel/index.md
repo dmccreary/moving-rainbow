@@ -3,6 +3,8 @@ title: Tilt-a-Rainbow Kit
 description: A fun low-cost kit that includes a 16x16 RGB LED matrix and a tilt sensor.
 image: kits/16x16-matrix-accel/img/box-cover.png
 og:image: kits/16x16-matrix-accel/img/box-cover.png
+social:
+  cards: false
 ---
 # Tilt-a-Rainbow Kit
 

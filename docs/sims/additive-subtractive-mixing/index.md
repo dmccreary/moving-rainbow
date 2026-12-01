@@ -1,7 +1,7 @@
 ---
 title: Additive vs. Subtractive Color Mixing
 description: Understanding - explain why light mixing and paint mixing produce different results.
-image: /sims/additive-subtractive-mixing/additive-subtractive-mixing.png
+image: sims/additive-subtractive-mixing/additive-subtractive-mixing.png
 og:image: /sims/additive-subtractive-mixing/additive-subtractive-mixing.png
 twitter:image: /sims/additive-subtractive-mixing/additive-subtractive-mixing.png
 social:

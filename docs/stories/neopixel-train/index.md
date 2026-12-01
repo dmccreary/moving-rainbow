@@ -1,7 +1,7 @@
 ---
 title: "The NeoPixel Train - How Color Rides Down the Strip"
 description: "All aboard! Ride along as a rainbow train delivers red, green, and blue bits to twelve LEDs — a fun, bit-by-bit tour of how a NeoPixel strip really works."
-image: /stories/neopixel-train/cover.png
+image: stories/neopixel-train/cover.png
 og:image: /stories/neopixel-train/cover.png
 twitter:image: /stories/neopixel-train/cover.png
 social:

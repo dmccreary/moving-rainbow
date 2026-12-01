@@ -17,7 +17,7 @@
 
 ## What you'll need
 
-- Your kit, with the accelerometer wired as shown in the [Kit Guide](index.md#step-3-wire-the-accelerometer)
+- Your kit, with the accelerometer wired as shown in the [Kit Guide](index.md#step-3-wire-the-lis3dh-accelerometer)
 - `config.py` saved on the Pico
 - Thonny open and connected to your Pico
 - A passing [Lab 2: Hardware Probe](02-probe.md)

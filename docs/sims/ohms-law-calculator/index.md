@@ -1,7 +1,7 @@
 ---
 title: Ohm's Law Calculator
 description: Applying - the student can solve Ohm's Law problems for any unknown variable.
-image: /sims/ohms-law-calculator/ohms-law-calculator.png
+image: sims/ohms-law-calculator/ohms-law-calculator.png
 og:image: /sims/ohms-law-calculator/ohms-law-calculator.png
 twitter:image: /sims/ohms-law-calculator/ohms-law-calculator.png
 social:

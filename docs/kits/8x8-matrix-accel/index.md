@@ -3,6 +3,8 @@ title: Tilt-a-Rainbow Mini Kit
 description: A fun low-cost kit with an 8x8 matrix of color lights and a tilt sensor. Draw pictures, scroll messages, and roll lights by tilting.
 image: kits/8x8-matrix-accel/img/gallery.png
 og:image: kits/8x8-matrix-accel/img/gallery.png
+social:
+  cards: false
 ---
 # Tilt-a-Rainbow Mini Kit
 

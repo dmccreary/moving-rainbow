@@ -1,7 +1,7 @@
 ---
 title: "The Scanning Eye - Glen Larson's Iconic LED Pattern"
 description: "How a Hollywood TV producer's love of drama gave birth to the iconic red scanning eye from Battlestar Galactica and Knight Rider — a pattern that makers still code with NeoPixels today."
-image: /stories/larson-scanner/cover.png
+image: stories/larson-scanner/cover.png
 og:image: /stories/larson-scanner/cover.png
 twitter:image: /stories/larson-scanner/cover.png
 social:

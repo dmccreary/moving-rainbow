@@ -1,7 +1,7 @@
 ---
 title: NeoPixel Wiring Diagram
 description: Applying - the student can wire a NeoPixel strip from a diagram.
-image: /sims/neopixel-wiring-diagram/neopixel-wiring-diagram.png
+image: sims/neopixel-wiring-diagram/neopixel-wiring-diagram.png
 og:image: /sims/neopixel-wiring-diagram/neopixel-wiring-diagram.png
 twitter:image: /sims/neopixel-wiring-diagram/neopixel-wiring-diagram.png
 social:

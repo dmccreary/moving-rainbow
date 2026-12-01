@@ -1,7 +1,7 @@
 ---
 title: Pixel Indexing on a NeoPixel Strip
 description: Applying - the student can predict which physical pixel will light up given an index in code.
-image: /sims/pixel-indexing-explorer/pixel-indexing-explorer.png
+image: sims/pixel-indexing-explorer/pixel-indexing-explorer.png
 og:image: /sims/pixel-indexing-explorer/pixel-indexing-explorer.png
 twitter:image: /sims/pixel-indexing-explorer/pixel-indexing-explorer.png
 social:

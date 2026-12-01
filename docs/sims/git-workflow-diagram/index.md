@@ -1,7 +1,7 @@
 ---
 title: Git Workflow
 description: Understanding - the student can describe the three locations where Git stores data (working directory, local repo, GitHub) and which command moves data bet
-image: /sims/git-workflow-diagram/git-workflow-diagram.png
+image: sims/git-workflow-diagram/git-workflow-diagram.png
 og:image: /sims/git-workflow-diagram/git-workflow-diagram.png
 twitter:image: /sims/git-workflow-diagram/git-workflow-diagram.png
 social:

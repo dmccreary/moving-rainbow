@@ -1,7 +1,7 @@
 ---
 title: Brightness Envelopes for Advanced Patterns
 description: Analyzing - the student can match a brightness envelope shape to the visual effect it produces.
-image: /sims/brightness-envelope-comparison/brightness-envelope-comparison.png
+image: sims/brightness-envelope-comparison/brightness-envelope-comparison.png
 og:image: /sims/brightness-envelope-comparison/brightness-envelope-comparison.png
 twitter:image: /sims/brightness-envelope-comparison/brightness-envelope-comparison.png
 social:

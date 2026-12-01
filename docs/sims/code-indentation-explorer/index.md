@@ -1,7 +1,7 @@
 ---
 title: Code Indentation Explorer
 description: Students identify which lines of a Python snippet are correctly indented, which have errors, and explain what block each line belongs to.
-image: /sims/code-indentation-explorer/code-indentation-explorer.png
+image: sims/code-indentation-explorer/code-indentation-explorer.png
 og:image: /sims/code-indentation-explorer/code-indentation-explorer.png
 twitter:image: /sims/code-indentation-explorer/code-indentation-explorer.png
 social:
