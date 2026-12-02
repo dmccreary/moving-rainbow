@@ -1,10 +1,12 @@
 # Lab 20: Main Template (All Modes)
 # Filename: 20-main-template.py
-# Version: 1.1.0
+# Version: 1.3.0
 #
 # The Pico's onboard LED (GPIO25) flashes every 1/2 second the whole time
 # this program is running, in every mode - a heartbeat that shows the
-# program has not frozen or crashed.
+# program has not frozen or crashed. Pixel 0 of the strip flashes white
+# along with it, but only until you turn either knob for the first time;
+# after that, pixel 0 belongs entirely to whatever mode is running.
 #
 # A state machine with eleven light patterns (modes 0-10). Press the
 # standalone button (GPIO15) to move to the next mode; it wraps back to
@@ -42,7 +44,7 @@ from utime import ticks_ms, ticks_diff, sleep_ms
 from urandom import randint
 import config
 
-print("Lab 20: Main Template (version 1.1.0)")
+print("Lab 20: Main Template (version 1.3.0)")
 
 # hardware settings from config.py
 NEOPIXEL_PIN = config.NEOPIXEL_PIN
@@ -67,11 +69,13 @@ last_a2 = a2.value()
 # The mode button
 button = Pin(BUTTON_PIN, Pin.IN, Pin.PULL_UP)
 
-# The LED built onto the Pico board (not set in config.py) - a heartbeat
-# that flashes the whole time this program is running, in every mode.
+# The LED built onto the Pico board (not set in config.py) and pixel 0 of
+# the strip are a heartbeat that flashes together, in every mode, the
+# whole time this program is running - a sign it has not frozen or crashed.
 BUILT_IN_LED_PIN = 25
 builtin_led = Pin(BUILT_IN_LED_PIN, Pin.OUT)
 HEARTBEAT_MS = 500
+HEARTBEAT_COLOR = (int(255 * BRIGHTNESS),) * 3    # dim white
 heartbeat_next = 0
 
 DEBOUNCE_MS = 5          # knob contact settle time - see Lab 03
@@ -165,6 +169,8 @@ RIPPLE_MAX_SIZE = min(5, NUMBER_PIXELS // 2 - 1)
 mode = 0
 mode_changed = True     # draw mode 0's starting frame right away
 
+knobs_touched = False    # pixel 0 stops flashing white once either knob moves
+
 knob1_click = 0          # Knob 1: shared color position (0-19), every mode
 m0_position = 0          # Knob 2 in Mode 0: which pixel is lit
 
@@ -201,8 +207,17 @@ while True:
     last_a2, delta2 = read_knob(a2, b2, last_a2)
     now = ticks_ms()
 
+    if delta1 or delta2:
+        knobs_touched = True    # pixel 0's white flash is done for good
+
     if ticks_diff(now, heartbeat_next) >= 0:
         builtin_led.toggle()
+        # pixel 0 flashes in step with the onboard LED, on top of
+        # whatever the current mode is drawing there - but only until
+        # the user turns a knob for the first time
+        if not knobs_touched:
+            strip[0] = HEARTBEAT_COLOR if builtin_led.value() else (0, 0, 0)
+            strip.write()
         heartbeat_next = now + HEARTBEAT_MS
 
     if mode_changed:
