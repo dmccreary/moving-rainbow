@@ -1,6 +1,10 @@
 # Lab 20: Main Template (All Modes)
 # Filename: 20-main-template.py
-# Version: 1.0.0
+# Version: 1.1.0
+#
+# The Pico's onboard LED (GPIO25) flashes every 1/2 second the whole time
+# this program is running, in every mode - a heartbeat that shows the
+# program has not frozen or crashed.
 #
 # A state machine with eleven light patterns (modes 0-10). Press the
 # standalone button (GPIO15) to move to the next mode; it wraps back to
@@ -38,7 +42,7 @@ from utime import ticks_ms, ticks_diff, sleep_ms
 from urandom import randint
 import config
 
-print("Lab 20: Main Template (version 1.0.0)")
+print("Lab 20: Main Template (version 1.1.0)")
 
 # hardware settings from config.py
 NEOPIXEL_PIN = config.NEOPIXEL_PIN
@@ -62,6 +66,13 @@ last_a2 = a2.value()
 
 # The mode button
 button = Pin(BUTTON_PIN, Pin.IN, Pin.PULL_UP)
+
+# The LED built onto the Pico board (not set in config.py) - a heartbeat
+# that flashes the whole time this program is running, in every mode.
+BUILT_IN_LED_PIN = 25
+builtin_led = Pin(BUILT_IN_LED_PIN, Pin.OUT)
+HEARTBEAT_MS = 500
+heartbeat_next = 0
 
 DEBOUNCE_MS = 5          # knob contact settle time - see Lab 03
 BUTTON_DEBOUNCE_MS = 200  # button debounce - see Lab 07
@@ -189,6 +200,10 @@ while True:
     last_a1, delta1 = read_knob(a1, b1, last_a1)
     last_a2, delta2 = read_knob(a2, b2, last_a2)
     now = ticks_ms()
+
+    if ticks_diff(now, heartbeat_next) >= 0:
+        builtin_led.toggle()
+        heartbeat_next = now + HEARTBEAT_MS
 
     if mode_changed:
         strip.fill((0, 0, 0))
