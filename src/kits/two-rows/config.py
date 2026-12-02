@@ -12,10 +12,12 @@
 # are separate. Connect BOTH of them to the Pico's GND.
 
 # Row 1 is the row next to button 1, and row 2 is next to button 2.
-NEOPIXEL_STRIP_1_PIN = 0
-NEOPIXEL_STRIP_2_PIN = 1
+## Top row
+NEOPIXEL_STRIP_1_PIN = 1
+NEOPIXEL_STRIP_2_PIN = 0
 NUMBER_PIXELS = 13       # pixels in EACH row
 
+# Buttons
 BUTTON_1_PIN = 15
 BUTTON_2_PIN = 14
 

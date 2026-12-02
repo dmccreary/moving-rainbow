@@ -1,0 +1,21 @@
+Moving Rainbow — Certified student award stickers
+
+Pixel Party features the course mascot in its celebration pose.
+Rainbow Chase turns a running LED pattern into a circular graphic.
+RGB Circuit highlights the red, green, and blue dies in a single LED.
+
+Each design finishes at 3 × 3 inches (76.2 × 76.2 mm).
+
+For each design:
+  .png          Transparent finished-size artwork, 900 × 900 pixels
+  -bleed.png    Transparent print artwork, 972 × 972 pixels with 0.12 inch
+                (3.048 mm) of white bleed outside the cut contour
+  -cut.svg      Vector cut contour on the same 3.24-inch artboard as the
+                bleed PNG. Align the complete artboards without scaling.
+
+The PNG files use sRGB and are set to 300 pixels per inch. Have the
+print provider apply its required contour spot color and overprint
+settings. The white border is intended for white sticker stock.
+
+The US Letter proof contains all three stickers at their finished size.
+Print at 100% (Actual Size) and check the one-inch scale.
