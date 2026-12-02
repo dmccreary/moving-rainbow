@@ -6,6 +6,7 @@
 [![GitHub issues](https://img.shields.io/github/issues/dmccreary/moving-rainbow.svg)](https://github.com/dmccreary/moving-rainbow/issues)
 [![GitHub last commit](https://img.shields.io/github/last-commit/dmccreary/moving-rainbow.svg)](https://github.com/dmccreary/moving-rainbow/commits/master)
 [![MkDocs](https://img.shields.io/badge/docs-MkDocs-blue.svg)](https://www.mkdocs.org/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 
 **Learn Computer Science the fun way with hands-on LED programming!**
 
@@ -80,6 +81,7 @@ This project builds upon the incredible work of the open source community:
 ### Documentation Tools
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Beautiful documentation theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 
 ## 📄 License
 
