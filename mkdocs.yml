@@ -204,6 +204,24 @@ nav:
       - 'Lab 12: The Mode Machine': kits/rotary-spinner-box/20-mode-machine.md
       - 'Lab 13: The Capability Demo': kits/rotary-spinner-box/21-demo.md
 
+    - Two Knobs and Button Kit:
+      - Intro: kits/two-knobs-and-button/index.md
+      - "Lab 1: Blink the Onboard LED": kits/two-knobs-and-button/01-blink-onboard-led.md
+      - "Lab 2: Hardware Probe": kits/two-knobs-and-button/02-probe.md
+      - "Lab 3: Rotary Color": kits/two-knobs-and-button/03-rotary-color.md
+      - "Lab 4: Color Wheel and Moving Pixel": kits/two-knobs-and-button/04-wheel-move.md
+      - "Lab 7: Button Test": kits/two-knobs-and-button/07-button-test.md
+      - "Lab 20: Main Template (All Modes)": kits/two-knobs-and-button/20-main-template.md
+
+    - Two Rows Kit:
+      - Intro: kits/two-rows/index.md
+      - "Lab 1: Blink the Onboard LED": kits/two-rows/01-blink-onboard-led.md
+      - "Lab 2: Hardware Probe": kits/two-rows/02-probe.md
+      - "Lab 3: Test the Buttons": kits/two-rows/03-test-buttons.md
+      - "Lab 4: Blink the Strips": kits/two-rows/04-blink-strips.md
+      - "Lab 10: Simple Patterns": kits/two-rows/10-simple-patterns-main.md
+      - "Lab 11: Two Button Modes": kits/two-rows/11-two-button-main.md
+
     - Tilt-a-Rainbow Kit:
       - Intro: kits/16x16-matrix-accel/index.md
       - 'Lab 1: Blink the Onboard LED': kits/16x16-matrix-accel/01-blink-onboard-led.md
