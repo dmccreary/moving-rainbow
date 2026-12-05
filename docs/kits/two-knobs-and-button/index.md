@@ -1,9 +1,13 @@
 # Two Knobs and Button Kit
 
+![Front of box with two nobs and a button](./two-knobs-front.jpg)
+
 This kit has **two rotary encoder knobs** you can spin, each with its own
 built-in push button, plus one more standalone push button — all
 controlling a single 12-pixel strip of color LEDs. Turning a knob changes
 the lights right away, no waiting.
+
+This kit is ideal for young learners 18-months to three years that have difficulty moving small switches.
 
 !!! tip "Pixel says..."
     <img src="../../img/mascot/welcome.png" class="mascot-admonition-img" alt="Pixel waves hello">

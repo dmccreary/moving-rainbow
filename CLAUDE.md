@@ -8,13 +8,30 @@ This is the Moving Rainbow project - an educational resource for teaching comput
 
 ## Build and Documentation Commands
 
-This project uses MkDocs with Material theme for documentation:
+This project builds with **Zensical**, not mkdocs-material directly. Zensical
+needs its own `zensical` conda env — never `mkdocs` — per the global CLAUDE.md
+rule on the two envs.
 
 ```bash
-mkdocs serve        # Build and serve locally at http://127.0.0.1:8000
-mkdocs build        # Build for production (outputs to /site/)
-mkdocs gh-deploy    # Deploy to GitHub Pages
+zensical build --clean   # Build for production (outputs to /site/)
 ```
+
+Run that inside the `zensical` conda env (e.g. `conda run -n zensical zensical build --clean`).
+`mkdocs build` still works as a secondary check (`mkdocs` conda env) but Zensical
+is the production builder.
+
+Deployment is automatic: `.github/workflows/docs.yml` runs `zensical build
+--clean` and publishes to GitHub Pages via Actions on every push to `master`.
+**Do not run `mkdocs gh-deploy` for this project** — Pages is served from the
+Actions build, not a manually-pushed `gh-pages` branch, so a manual
+`gh-deploy` wouldn't reach the live site. The global "Publish" recipe's add/
+commit/push steps still apply here; skip its `mkdocs gh-deploy` step.
+
+For local preview, the user runs `mkdocs serve` or `zensical serve` themselves
+in their own terminal — never start or kill either (global rule). MkDocs
+renders relative `<iframe>` MicroSim embeds from top-level pages differently
+than Zensical (see `hooks/mkdocs_serve_warning.py`), so prefer `zensical
+serve` when giving the user a command to preview with.
 
 ## Project Structure
 
