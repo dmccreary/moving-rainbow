@@ -1,3 +1,11 @@
+---
+title: Name Sign Night Light
+description: A NeoPixel name sign with a light sensor that glows at night, fades out on a timer and has buttons for changing patterns.
+image: kits/name-sign-night-light/jason-sign.jpg
+og:image: kits/name-sign-night-light/jason-sign.jpg
+social:
+  cards: false
+---
 # Name Sign Night Light
 ![](./jason-sign.jpg)
 

@@ -1,3 +1,11 @@
+---
+title: LED Noodle Nightlight
+description: A no-code nightlight that turns on a bendable LED noodle when the room gets dark, using a photoresistor and a transistor.
+image: kits/led-noodle-nightlight/nightlight-circuit-diagram.png
+og:image: kits/led-noodle-nightlight/nightlight-circuit-diagram.png
+social:
+  cards: false
+---
 # LED Noodle Nightlight
 
 The LED Noodle Nightlight is a simple, low-cost nightlight that turns

@@ -1,3 +1,11 @@
+---
+title: Moving Rainbow Base Kit User's Guide
+description: "The standard Moving Rainbow kit: a Raspberry Pi Pico, a 30-pixel LED strip and two buttons, with wiring, power and troubleshooting help."
+image: img/neopixel-kit.jpg
+og:image: img/neopixel-kit.jpg
+social:
+  cards: false
+---
 # Moving Rainbow Base Kit User's Guide
 
 ![The Moving Rainbow base kit: a Raspberry Pi Pico and two buttons on a breadboard, wired to a 30-pixel LED strip, with a USB cable](../../img/neopixel-kit.jpg)

@@ -1,3 +1,11 @@
+---
+title: Digital Nightlight
+description: A Raspberry Pi Pico nightlight with a button, two knobs and a photoresistor that shows LED patterns only when the room is dark.
+image: kits/digital-nightlight/digital-nightlight-kit.png
+og:image: kits/digital-nightlight/digital-nightlight-kit.png
+social:
+  cards: false
+---
 # Digital Nightlight
 
 ![](./digital-nightlight-kit.png)

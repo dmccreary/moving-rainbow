@@ -1,3 +1,7 @@
+---
+title: Nightlight Circuit Design
+description: Circuit design for an adjustable nightlight using a light-dependent resistor, a 2N2222 transistor and two potentiometers.
+---
 # Nightlight Circuit Design
 
 ## Circuit Description

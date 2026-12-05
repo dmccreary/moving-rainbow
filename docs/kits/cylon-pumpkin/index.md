@@ -1,3 +1,11 @@
+---
+title: Cylon Pumpkin
+description: Build a Halloween craft pumpkin with a Cylon-style scanning eye using a 144 pixels per meter LED strip and a Raspberry Pi Pico.
+image: img/cylon-pumpkin.gif
+og:image: img/cylon-pumpkin.gif
+social:
+  cards: false
+---
 # Cylon Pumpkin
 
 ![](../../img/cylon-pumpkin.gif)

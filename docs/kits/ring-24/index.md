@@ -1,3 +1,11 @@
+---
+title: Ring 24 Kit
+description: Make a ring of 24 color lights spin, glow and play with 27 beginner programs on a Raspberry Pi Pico and two buttons.
+image: kits/ring-24/img/10-spinning-rainbow.png
+og:image: kits/ring-24/img/10-spinning-rainbow.png
+social:
+  cards: false
+---
 # Ring 24 Kit: Make a Circle of Light Spin, Glow and Play
 
 ![A ring of 24 lights showing a full rainbow: red at the top, then yellow, green, blue and purple going around clockwise](./img/10-spinning-rainbow.png){ width="360" }

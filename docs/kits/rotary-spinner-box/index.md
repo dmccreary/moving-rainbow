@@ -1,3 +1,11 @@
+---
+title: Rotary Spinner Box
+description: A hand-held light-up box with 12 color LEDs, a spinning knob and two buttons, with labs that build up to nine light shows.
+image: kits/rotary-spinner-box/img/rotary-spinner-box.png
+og:image: kits/rotary-spinner-box/img/rotary-spinner-box.png
+social:
+  cards: false
+---
 # Rotary Spinner Box
 
 ![Photo of the closed rotary spinner box](./img/rotary-spinner-box.png){ height="200px" align="left" }

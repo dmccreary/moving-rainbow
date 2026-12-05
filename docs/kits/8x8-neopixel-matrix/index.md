@@ -1,3 +1,11 @@
+---
+title: 8x8 NeoPixel Matrix Project
+description: Program a low-cost 8x8 NeoPixel matrix panel with 64 RGB pixels using MicroPython and the built-in NeoPixel library.
+image: kits/8x8-neopixel-matrix/8x8-panel.png
+og:image: kits/8x8-neopixel-matrix/8x8-panel.png
+social:
+  cards: false
+---
 # 8x8 NeoPixel Matrix Project
 
 ![](./8x8-panel.png)

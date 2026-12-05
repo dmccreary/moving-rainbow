@@ -1,3 +1,7 @@
+---
+title: Holiday Hats
+description: Make a foam-core hat with NeoPixel strips and change its patterns for Valentine's Day, St. Patrick's Day, Fourth of July, Halloween and Christmas.
+---
 # Holiday Hats
 
 Making a holiday hat with NeoPixel strips is a favorite

@@ -1,3 +1,11 @@
+---
+title: BookStore Sign
+description: A 134-pixel NeoPixel sign that spells out the word Bookstore, with a user guide and a programmer's guide.
+image: kits/bookstore-sign/bookstore-sign.jpg
+og:image: kits/bookstore-sign/bookstore-sign.jpg
+social:
+  cards: false
+---
 # BookStore Sign
 
 ![](./bookstore-sign.jpg)

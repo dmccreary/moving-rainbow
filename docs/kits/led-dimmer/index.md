@@ -1,3 +1,11 @@
+---
+title: LED Dimmer
+description: A simple transistor circuit with a potentiometer that dims an LED, with a step-by-step explanation of how it works.
+image: kits/led-dimmer/led-dimmer-circuit.png
+og:image: kits/led-dimmer/led-dimmer-circuit.png
+social:
+  cards: false
+---
 # LED Dimmer
 
 <iframe src="../../sims/led-dimmer/main.html" height="505px" scrolling="no"></iframe>

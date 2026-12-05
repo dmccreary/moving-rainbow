@@ -1,3 +1,11 @@
+---
+title: Two Knobs and Button Kit
+description: A kit with two rotary encoder knobs and one button controlling a 12-pixel LED strip, ideal for very young learners.
+image: kits/two-knobs-and-button/two-knobs-front.jpg
+og:image: kits/two-knobs-and-button/two-knobs-front.jpg
+social:
+  cards: false
+---
 # Two Knobs and Button Kit
 
 ![Front of box with two nobs and a button](./two-knobs-front.jpg)

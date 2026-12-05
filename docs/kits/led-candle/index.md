@@ -1,3 +1,7 @@
+---
+title: LED Candle Kit
+description: A low-cost kit that uses a NeoPixel ring and a Raspberry Pi Pico to simulate a flickering candle.
+---
 # LED Candle Kit
 
 This $10 kit uses a NeoPixel ring to simulate a flickering candle.  It uses

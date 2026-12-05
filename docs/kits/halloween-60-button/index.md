@@ -1,3 +1,11 @@
+---
+title: Halloween Costume Kit
+description: Light up a Halloween costume with a 60-pixel LED strip and one button that switches between pumpkin, bat, potion and lightning shows.
+image: img/mascot/welcome.png
+og:image: img/mascot/welcome.png
+social:
+  cards: false
+---
 # Halloween Costume Kit
 
 Light up your Halloween costume with a strip of 60 color LEDs! One button on the

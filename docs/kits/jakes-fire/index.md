@@ -1,3 +1,11 @@
+---
+title: Jake's Fire
+description: A small color-changing campfire built from two NeoPixel rings with flickering fire effects for tabletop games.
+image: kits/jakes-fire/fire-side.jpg
+og:image: kits/jakes-fire/fire-side.jpg
+social:
+  cards: false
+---
 # Jake's Fire
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/NRp6oRsooYY?si=jy_51_P1w6Z3De7N" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

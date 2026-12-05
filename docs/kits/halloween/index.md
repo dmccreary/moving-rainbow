@@ -1,3 +1,7 @@
+---
+title: Halloween Party NeoPixel Patterns
+description: Spooky orange and purple NeoPixel patterns for a Halloween party, with a power-limited design that is safe to run from USB.
+---
 # Halloween Party NeoPixel Patterns 🎃👻 - Power Limited Edition
 
 ## Overview

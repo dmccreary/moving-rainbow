@@ -1,3 +1,11 @@
+---
+title: Solar Powered Nightlight
+description: A no-code nightlight that charges a battery from a solar panel by day and lights a lamp on its own at night.
+image: kits/solar-powered-led-nightlight/circuit-diagram.png
+og:image: kits/solar-powered-led-nightlight/circuit-diagram.png
+social:
+  cards: false
+---
 # Solar Powered Nightlight
 
 The Solar Powered Nightlight charges itself during the day and lights up

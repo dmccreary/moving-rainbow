@@ -1,3 +1,7 @@
+---
+title: List of Sign Kits
+description: LED sign kits for spelling out words and names in light, including the Bookstore, Tiki Bar and Name Sign Night Light kits.
+---
 # List of Sign Kits
 
 LED sign kits for spelling out words and names in light.

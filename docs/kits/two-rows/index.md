@@ -1,3 +1,11 @@
+---
+title: Two Rows Kit
+description: A kit with two rows of color LEDs, each with its own button, for two light shows at once or one show with a tunable setting.
+image: kits/two-rows/two-rows-top.jpg
+og:image: kits/two-rows/two-rows-top.jpg
+social:
+  cards: false
+---
 # Two Rows Kit
 
 This kit has **two rows** of color LEDs, side by side, each with its own
