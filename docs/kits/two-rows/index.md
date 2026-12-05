@@ -1,7 +1,10 @@
 # Two Rows Kit
 
 This kit has **two rows** of color LEDs, side by side, each with its own
-button. The rows work on their own, so two people can each pick their own
+button. There are multiple main templates.  One allows you to change the
+pattern with the top button and a parameter of the pattern with the bottom button.
+
+Another template allows rows work on their own, so two people can each pick their own
 light show at the same time — or one person can play with both.
 
 !!! tip "Pixel says..."
