@@ -20,8 +20,8 @@ light show at the same time — or one person can play with both.
     Hi, I'm Pixel! Two rows means two light shows in one kit. Press your
     button, watch your row change, and let's light this up!
 
-![Photo of the assembled Two Rows kit](./two-rows-top.jpg){ width="320" }
-![Photo of the two 12mm push buttons used in this kit](./two-12mm-buttons.jpg){ width="320" }
+![Photo of the assembled Two Rows kit](./two-rows-top.jpg){ width="500" }
+![Photo of the two 12mm push buttons used in this kit](./two-12mm-buttons.jpg){ width="220" }
 
 ## What You'll Learn
 
