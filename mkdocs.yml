@@ -14,6 +14,7 @@ watch:
   - src/kits/moving-rainbow-extras
   - src/kits/halloween-60-button
   - src/kits/ring-24
+  - src/kits/rgb-knobs
 
 # Exclude prompt scratch files and TODOs from build/search/sitemap
 exclude_docs: |
@@ -326,6 +327,8 @@ nav:
       - "Lab 25: Prize Wheel": kits/ring-24/25-prize-wheel.md
       - "Lab 26: Cyclone Game": kits/ring-24/26-cyclone-game.md
       - "Lab 27: Main Template": kits/ring-24/27-main-template.md
+
+    - RGB Knobs Kit: kits/rgb-knobs/index.md
 
     - Jake's Fire:
       - Intro: kits/jakes-fire/index.md
