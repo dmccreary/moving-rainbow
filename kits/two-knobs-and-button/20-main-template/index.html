@@ -1,0 +1,3777 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Resources for teaching computational thinking to CoderDojo Twin Cities students using LED strips.  All content licensed Creative Commons ShareAlike Attribution Noncommercial">
+      
+      
+        <meta name="author" content="Dan McCreary">
+      
+      
+        <link rel="canonical" href="https://dmccreary.github.io/moving-rainbow/kits/two-knobs-and-button/20-main-template/">
+      
+      
+        <link rel="prev" href="../07-button-test/">
+      
+      
+        <link rel="next" href="../../two-rows/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Lab 20: Main Template (All Modes) - Moving Rainbow</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../css/extra.css">
+    
+      <link rel="stylesheet" href="../../../css/mascot.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-HGKRQ8K7VG"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-HGKRQ8K7VG",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-HGKRQ8K7VG",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+  
+  
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="#642580" data-md-color-accent="#41BAC1">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#lab-20-main-template-all-modes" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="Moving Rainbow" class="md-header__button md-logo" aria-label="Moving Rainbow" data-md-component="logo">
+      
+  <img src="../../../img/mascot/welcome.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Moving Rainbow
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Lab 20: Main Template (All Modes)
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/dmccreary/moving-rainbow" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Moving Rainbow" class="md-nav__button md-logo" aria-label="Moving Rainbow" data-md-component="logo">
+      
+  <img src="../../../img/mascot/welcome.png" alt="logo">
+
+    </a>
+    Moving Rainbow
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/dmccreary/moving-rainbow" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About this Project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../course-description/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Course Description
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../concept-sequence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concept Sequence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../chapters/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapters
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../getting-started/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../labs/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hands on Labs
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../additional-labs/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Additional Labs
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../led-noodles/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LED Noodles
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../sims/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MicroSims
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Project Kits
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_10" id="__nav_10_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Project Kits
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../moving-rainbow-base/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Base Moving Rainbow Kit
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../8x8-neopixel-matrix/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8x8 NeoPixel Matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cylon-pumpkin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cylon Pumpkin
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../rotary-spinner-box/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rotary Spinner Box
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10_6" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Two Knobs and Button Kit
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_10_6" id="__nav_10_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_10_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_10_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Two Knobs and Button Kit
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-blink-onboard-led/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 1: Blink the Onboard LED
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-probe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 2: Hardware Probe
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-rotary-color/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 3: Rotary Color
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-wheel-move/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 4: Color Wheel and Moving Pixel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-button-test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 7: Button Test
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 20: Main Template (All Modes)
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 20: Main Template (All Modes)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-youll-learn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What You'll Learn
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-youll-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What You'll Need
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-program" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Program
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Modes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-it-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How It Works
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#try-it-yourself" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Try It Yourself
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#check-your-understanding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check Your Understanding
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#whats-next" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What's Next
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../two-rows/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Two Rows Kit
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../16x16-matrix-accel/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tilt-a-Rainbow Kit
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../8x8-matrix-accel/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tilt-a-Rainbow Mini Kit
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../solar-powered-led-nightlight/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Solar Powered Nightlight
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../holiday-hats/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Holiday Hats
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../halloween/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Halloween Patterns
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../halloween-60-button/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Halloween Costume Kit
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../ring-24/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ring 24 Kit
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rgb-knobs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RGB Knobs Kit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../jakes-fire/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jake's Fire
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../led-dimmer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LED Dimmer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analog-nightlight/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Analog Nightlight
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../led-noodle-nightlight/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LED Noodle Nightlight
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../digital-nightlight/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Digital Nightlight
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../signs/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Signs
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../teachers-guide/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Teachers Guide
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../prompts/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GenAI Prompts
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../challenges/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Challenges
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../challenges-v2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Challenges v2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../skills/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Moving Rainbow Skill
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../stories/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stories
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../learning-graph/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Learning Graph
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    License
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../resources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../how-we-built-this-site/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How we built this site
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-youll-learn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What You'll Learn
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-youll-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What You'll Need
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-program" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Program
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Modes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-it-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How It Works
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#try-it-yourself" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Try It Yourself
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#check-your-understanding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check Your Understanding
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#whats-next" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What's Next
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Project Kits
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Two Knobs and Button Kit
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/dmccreary/moving-rainbow/edit/master/docs/kits/two-knobs-and-button/20-main-template.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="lab-20-main-template-all-modes">Lab 20: Main Template (All Modes)</h1>
+<p>This program puts eleven light patterns into one kit. The standalone
+button steps to the next mode, wrapping back to mode 0 after mode 10. In
+every mode, Knob 1 picks the color and Knob 2 controls whatever else that
+mode needs.</p>
+<div class="admonition tip">
+<p class="admonition-title">Pixel says...</p>
+<p><img src="../../../img/mascot/welcome.png" class="mascot-admonition-img" alt="Pixel waves hello">
+This is it, the full kit! Every idea from the earlier labs — knobs,
+debouncing, interrupts — comes together in one program.</p>
+</div>
+<p><strong>Program file:</strong> <a href="https://github.com/dmccreary/moving-rainbow/blob/master/src/kits/two-knobs-and-button/20-main-template.py"><code>20-main-template.py</code></a></p>
+<h2 id="what-youll-learn">What You'll Learn</h2>
+<ul>
+<li>Build a <strong>state machine</strong> with many modes in one program</li>
+<li>Time an animation with <code>ticks_ms()</code> instead of <code>sleep()</code>, so the knobs
+  stay responsive even during a slow-moving pattern</li>
+<li>Share one knob reading across every mode, while giving each mode its
+  own meaning for the other knob</li>
+<li>Run the program on its own as <code>main.py</code></li>
+</ul>
+<h2 id="what-youll-need">What You'll Need</h2>
+<ul>
+<li>Your finished kit with the strip, both knobs and the standalone button</li>
+<li>All the lab files uploaded with <code>./upload-code.sh</code></li>
+</ul>
+<h2 id="the-program">The Program</h2>
+<p>The button's interrupt only records which mode you're in. The main loop
+reads both knobs, then draws whichever mode is active.</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Lab 20: Main Template (All Modes)</span>
+<span class="c1"># Filename: 20-main-template.py</span>
+<span class="c1"># Version: 1.3.0</span>
+<span class="c1">#</span>
+<span class="c1"># The Pico&#39;s onboard LED (GPIO25) flashes every 1/2 second the whole time</span>
+<span class="c1"># this program is running, in every mode - a heartbeat that shows the</span>
+<span class="c1"># program has not frozen or crashed. Pixel 0 of the strip flashes white</span>
+<span class="c1"># along with it, but only until you turn either knob for the first time;</span>
+<span class="c1"># after that, pixel 0 belongs entirely to whatever mode is running.</span>
+<span class="c1">#</span>
+<span class="c1"># A state machine with eleven light patterns (modes 0-10). Press the</span>
+<span class="c1"># standalone button (GPIO15) to move to the next mode; it wraps back to</span>
+<span class="c1"># mode 0 after mode 10. In every mode, Knob 1 is the color and Knob 2 is</span>
+<span class="c1"># whatever else that mode needs (position, speed, or brightness).</span>
+<span class="c1">#</span>
+<span class="c1">#   Mode 0  Color Wheel + Move   - Knob 1: color, Knob 2: pixel position</span>
+<span class="c1">#   Mode 1  Comet                - Knob 1: color, Knob 2: speed</span>
+<span class="c1">#   Mode 2  Fire                 - Knob 1: red-orange-yellow, Knob 2: brightness</span>
+<span class="c1">#   Mode 3  Theater Chase        - Knob 1: color, Knob 2: speed</span>
+<span class="c1">#   Mode 4  Rainbow Cycle        - Knob 1: color offset, Knob 2: speed</span>
+<span class="c1">#   Mode 5  Scanner (Cylon eye)  - Knob 1: color, Knob 2: speed</span>
+<span class="c1">#   Mode 6  Twinkle              - Knob 1: color, Knob 2: speed</span>
+<span class="c1">#   Mode 7  Color Wipe           - Knob 1: color, Knob 2: speed</span>
+<span class="c1">#   Mode 8  Breathing            - Knob 1: color, Knob 2: speed</span>
+<span class="c1">#   Mode 9  Ripple               - Knob 1: color, Knob 2: speed</span>
+<span class="c1">#   Mode 10 Moving Band          - Knob 1: color, Knob 2: speed</span>
+<span class="c1">#</span>
+<span class="c1"># Both knobs are read with the same debounced read_knob() as earlier</span>
+<span class="c1"># labs: clockwise lowers a value, counterclockwise raises it. Knob 1&#39;s</span>
+<span class="c1"># position (0-19 clicks, one full turn) always maps to the same color</span>
+<span class="c1"># wheel position, so turning it feels the same no matter which mode you</span>
+<span class="c1"># are in - only Mode 2 reads that position through a different color</span>
+<span class="c1"># function (red-orange-yellow instead of the full wheel).</span>
+<span class="c1">#</span>
+<span class="c1"># The button and the knobs are handled independently of the light</span>
+<span class="c1"># patterns: the button uses an interrupt so a press is never missed, and</span>
+<span class="c1"># every mode&#39;s animation is timed with ticks_ms() instead of sleep(), so</span>
+<span class="c1"># turning a knob stays responsive even in a slow-moving pattern.</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">machine</span><span class="w"> </span><span class="kn">import</span> <span class="n">Pin</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">neopixel</span><span class="w"> </span><span class="kn">import</span> <span class="n">NeoPixel</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">utime</span><span class="w"> </span><span class="kn">import</span> <span class="n">ticks_ms</span><span class="p">,</span> <span class="n">ticks_diff</span><span class="p">,</span> <span class="n">sleep_ms</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">urandom</span><span class="w"> </span><span class="kn">import</span> <span class="n">randint</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">config</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Lab 20: Main Template (version 1.3.0)&quot;</span><span class="p">)</span>
+
+<span class="c1"># hardware settings from config.py</span>
+<span class="n">NEOPIXEL_PIN</span> <span class="o">=</span> <span class="n">config</span><span class="o">.</span><span class="n">NEOPIXEL_PIN</span>
+<span class="n">NUMBER_PIXELS</span> <span class="o">=</span> <span class="n">config</span><span class="o">.</span><span class="n">NUMBER_PIXELS</span>
+<span class="n">ROTARY_ENCODER_1_PIN_A</span> <span class="o">=</span> <span class="n">config</span><span class="o">.</span><span class="n">ROTARY_ENCODER_1_PIN_A</span>
+<span class="n">ROTARY_ENCODER_1_PIN_B</span> <span class="o">=</span> <span class="n">config</span><span class="o">.</span><span class="n">ROTARY_ENCODER_1_PIN_B</span>
+<span class="n">ROTARY_ENCODER_2_PIN_A</span> <span class="o">=</span> <span class="n">config</span><span class="o">.</span><span class="n">ROTARY_ENCODER_2_PIN_A</span>
+<span class="n">ROTARY_ENCODER_2_PIN_B</span> <span class="o">=</span> <span class="n">config</span><span class="o">.</span><span class="n">ROTARY_ENCODER_2_PIN_B</span>
+<span class="n">BUTTON_PIN</span> <span class="o">=</span> <span class="n">config</span><span class="o">.</span><span class="n">BUTTON_PIN</span>
+<span class="n">BRIGHTNESS</span> <span class="o">=</span> <span class="n">config</span><span class="o">.</span><span class="n">BRIGHTNESS</span>
+
+<span class="n">strip</span> <span class="o">=</span> <span class="n">NeoPixel</span><span class="p">(</span><span class="n">Pin</span><span class="p">(</span><span class="n">NEOPIXEL_PIN</span><span class="p">),</span> <span class="n">NUMBER_PIXELS</span><span class="p">)</span>
+
+<span class="c1"># Encoder pins</span>
+<span class="n">a1</span> <span class="o">=</span> <span class="n">Pin</span><span class="p">(</span><span class="n">ROTARY_ENCODER_1_PIN_A</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">IN</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">PULL_UP</span><span class="p">)</span>
+<span class="n">b1</span> <span class="o">=</span> <span class="n">Pin</span><span class="p">(</span><span class="n">ROTARY_ENCODER_1_PIN_B</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">IN</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">PULL_UP</span><span class="p">)</span>
+<span class="n">a2</span> <span class="o">=</span> <span class="n">Pin</span><span class="p">(</span><span class="n">ROTARY_ENCODER_2_PIN_A</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">IN</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">PULL_UP</span><span class="p">)</span>
+<span class="n">b2</span> <span class="o">=</span> <span class="n">Pin</span><span class="p">(</span><span class="n">ROTARY_ENCODER_2_PIN_B</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">IN</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">PULL_UP</span><span class="p">)</span>
+<span class="n">last_a1</span> <span class="o">=</span> <span class="n">a1</span><span class="o">.</span><span class="n">value</span><span class="p">()</span>
+<span class="n">last_a2</span> <span class="o">=</span> <span class="n">a2</span><span class="o">.</span><span class="n">value</span><span class="p">()</span>
+
+<span class="c1"># The mode button</span>
+<span class="n">button</span> <span class="o">=</span> <span class="n">Pin</span><span class="p">(</span><span class="n">BUTTON_PIN</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">IN</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">PULL_UP</span><span class="p">)</span>
+
+<span class="c1"># The LED built onto the Pico board (not set in config.py) and pixel 0 of</span>
+<span class="c1"># the strip are a heartbeat that flashes together, in every mode, the</span>
+<span class="c1"># whole time this program is running - a sign it has not frozen or crashed.</span>
+<span class="n">BUILT_IN_LED_PIN</span> <span class="o">=</span> <span class="mi">25</span>
+<span class="n">builtin_led</span> <span class="o">=</span> <span class="n">Pin</span><span class="p">(</span><span class="n">BUILT_IN_LED_PIN</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">OUT</span><span class="p">)</span>
+<span class="n">HEARTBEAT_MS</span> <span class="o">=</span> <span class="mi">500</span>
+<span class="n">HEARTBEAT_COLOR</span> <span class="o">=</span> <span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="mi">255</span> <span class="o">*</span> <span class="n">BRIGHTNESS</span><span class="p">),)</span> <span class="o">*</span> <span class="mi">3</span>    <span class="c1"># dim white</span>
+<span class="n">heartbeat_next</span> <span class="o">=</span> <span class="mi">0</span>
+
+<span class="n">DEBOUNCE_MS</span> <span class="o">=</span> <span class="mi">5</span>          <span class="c1"># knob contact settle time - see Lab 03</span>
+<span class="n">BUTTON_DEBOUNCE_MS</span> <span class="o">=</span> <span class="mi">200</span>  <span class="c1"># button debounce - see Lab 07</span>
+
+
+<span class="c1"># Check one knob for a click (see Lab 03 and Lab 04 for how this works).</span>
+<span class="c1"># Returns the new last_a and a direction: -1 clockwise, +1 counterclockwise,</span>
+<span class="c1"># or 0 for no click.</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">read_knob</span><span class="p">(</span><span class="n">pin_a</span><span class="p">,</span> <span class="n">pin_b</span><span class="p">,</span> <span class="n">last_a</span><span class="p">):</span>
+    <span class="n">current_a</span> <span class="o">=</span> <span class="n">pin_a</span><span class="o">.</span><span class="n">value</span><span class="p">()</span>
+    <span class="k">if</span> <span class="n">current_a</span> <span class="o">!=</span> <span class="n">last_a</span> <span class="ow">and</span> <span class="n">current_a</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="n">sleep_ms</span><span class="p">(</span><span class="n">DEBOUNCE_MS</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">pin_a</span><span class="o">.</span><span class="n">value</span><span class="p">()</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">pin_b</span><span class="o">.</span><span class="n">value</span><span class="p">()</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="k">return</span> <span class="n">current_a</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span>    <span class="c1"># clockwise</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="k">return</span> <span class="n">current_a</span><span class="p">,</span> <span class="mi">1</span>     <span class="c1"># counterclockwise</span>
+    <span class="k">return</span> <span class="n">current_a</span><span class="p">,</span> <span class="mi">0</span>
+
+
+<span class="c1"># The color wheel: position 0-255 in, an (r, g, b) color out (see Lab 04)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">color_wheel</span><span class="p">(</span><span class="n">pos</span><span class="p">):</span>
+    <span class="n">pos</span> <span class="o">=</span> <span class="n">pos</span> <span class="o">%</span> <span class="mi">256</span>
+    <span class="k">if</span> <span class="n">pos</span> <span class="o">&lt;</span> <span class="mi">85</span><span class="p">:</span>
+        <span class="k">return</span> <span class="p">(</span><span class="mi">255</span> <span class="o">-</span> <span class="n">pos</span> <span class="o">*</span> <span class="mi">3</span><span class="p">,</span> <span class="n">pos</span> <span class="o">*</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+    <span class="k">elif</span> <span class="n">pos</span> <span class="o">&lt;</span> <span class="mi">170</span><span class="p">:</span>
+        <span class="n">pos</span> <span class="o">-=</span> <span class="mi">85</span>
+        <span class="k">return</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">255</span> <span class="o">-</span> <span class="n">pos</span> <span class="o">*</span> <span class="mi">3</span><span class="p">,</span> <span class="n">pos</span> <span class="o">*</span> <span class="mi">3</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">pos</span> <span class="o">-=</span> <span class="mi">170</span>
+        <span class="k">return</span> <span class="p">(</span><span class="n">pos</span> <span class="o">*</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">255</span> <span class="o">-</span> <span class="n">pos</span> <span class="o">*</span> <span class="mi">3</span><span class="p">)</span>
+
+
+<span class="c1"># Fire colors only: position 0-255 in, red (0) through orange to yellow</span>
+<span class="c1"># (255) out. Unlike color_wheel(), this never passes through green/blue.</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">fire_color</span><span class="p">(</span><span class="n">pos</span><span class="p">):</span>
+    <span class="n">pos</span> <span class="o">=</span> <span class="n">pos</span> <span class="o">%</span> <span class="mi">256</span>
+    <span class="k">if</span> <span class="n">pos</span> <span class="o">&lt;</span> <span class="mi">128</span><span class="p">:</span>
+        <span class="n">green</span> <span class="o">=</span> <span class="p">(</span><span class="n">pos</span> <span class="o">*</span> <span class="mi">140</span><span class="p">)</span> <span class="o">//</span> <span class="mi">127</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">pos</span> <span class="o">-=</span> <span class="mi">128</span>
+        <span class="n">green</span> <span class="o">=</span> <span class="mi">140</span> <span class="o">+</span> <span class="p">(</span><span class="n">pos</span> <span class="o">*</span> <span class="p">(</span><span class="mi">255</span> <span class="o">-</span> <span class="mi">140</span><span class="p">))</span> <span class="o">//</span> <span class="mi">127</span>
+    <span class="k">return</span> <span class="p">(</span><span class="mi">255</span><span class="p">,</span> <span class="n">green</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">scale_color</span><span class="p">(</span><span class="n">color</span><span class="p">,</span> <span class="n">scale</span><span class="p">):</span>
+    <span class="k">return</span> <span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">color</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="n">scale</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">color</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">*</span> <span class="n">scale</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">color</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">*</span> <span class="n">scale</span><span class="p">))</span>
+
+
+<span class="n">MODE_COUNT</span> <span class="o">=</span> <span class="mi">11</span>
+<span class="n">MODE_NAMES</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="s2">&quot;Color Wheel + Move&quot;</span><span class="p">,</span> <span class="s2">&quot;Comet&quot;</span><span class="p">,</span> <span class="s2">&quot;Fire&quot;</span><span class="p">,</span> <span class="s2">&quot;Theater Chase&quot;</span><span class="p">,</span> <span class="s2">&quot;Rainbow Cycle&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;Scanner&quot;</span><span class="p">,</span> <span class="s2">&quot;Twinkle&quot;</span><span class="p">,</span> <span class="s2">&quot;Color Wipe&quot;</span><span class="p">,</span> <span class="s2">&quot;Breathing&quot;</span><span class="p">,</span> <span class="s2">&quot;Ripple&quot;</span><span class="p">,</span> <span class="s2">&quot;Moving Band&quot;</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="c1"># This kit&#39;s encoders have 20 click positions (detents) per full turn</span>
+<span class="c1"># (see Lab 04). Mapping a 0-19 click count onto a value&#39;s whole range</span>
+<span class="c1"># makes one full turn of the knob go all the way from one end to the</span>
+<span class="c1"># other, in every mode.</span>
+<span class="n">CLICKS_PER_TURN</span> <span class="o">=</span> <span class="mi">20</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">click_to_hue</span><span class="p">(</span><span class="n">click</span><span class="p">):</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">click</span> <span class="o">*</span> <span class="mi">256</span><span class="p">)</span> <span class="o">//</span> <span class="n">CLICKS_PER_TURN</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">clamp_click</span><span class="p">(</span><span class="n">click</span><span class="p">,</span> <span class="n">delta</span><span class="p">):</span>
+    <span class="k">return</span> <span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="n">click</span> <span class="o">+</span> <span class="n">delta</span><span class="p">,</span> <span class="n">CLICKS_PER_TURN</span> <span class="o">-</span> <span class="mi">1</span><span class="p">))</span>
+
+
+<span class="c1"># Knob 2, turned into a per-frame delay in milliseconds: click 0 is the</span>
+<span class="c1"># slowest (240ms/frame), click 19 is the fastest (about 30ms/frame).</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">speed_to_delay_ms</span><span class="p">(</span><span class="n">click</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">240</span> <span class="o">-</span> <span class="n">click</span> <span class="o">*</span> <span class="mi">11</span>
+
+
+<span class="c1"># Knob 2 in Mode 2 only: click 0 is the dimmest flicker ceiling (1, the</span>
+<span class="c1"># minimum allowed) and click 19 is the brightest (128, the maximum allowed).</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">brightness_ceiling</span><span class="p">(</span><span class="n">click</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">1</span> <span class="o">+</span> <span class="p">(</span><span class="n">click</span> <span class="o">*</span> <span class="mi">127</span><span class="p">)</span> <span class="o">//</span> <span class="p">(</span><span class="n">CLICKS_PER_TURN</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
+
+
+<span class="n">FIRE_FRAME_MS</span> <span class="o">=</span> <span class="mi">80</span>                           <span class="c1"># how often the fire flickers</span>
+<span class="n">COMET_LEVELS</span> <span class="o">=</span> <span class="p">(</span><span class="mi">255</span><span class="p">,</span> <span class="mi">128</span><span class="p">,</span> <span class="mi">64</span><span class="p">,</span> <span class="mi">32</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="n">COMET_LEVEL_COUNT</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">COMET_LEVELS</span><span class="p">)</span>
+<span class="n">BAND_WIDTH</span> <span class="o">=</span> <span class="mi">3</span>                                <span class="c1"># pixels wide in Mode 10</span>
+<span class="n">RIPPLE_MAX_SIZE</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="n">NUMBER_PIXELS</span> <span class="o">//</span> <span class="mi">2</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
+
+<span class="c1"># --- Shared state ---------------------------------------------------------</span>
+<span class="n">mode</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="n">mode_changed</span> <span class="o">=</span> <span class="kc">True</span>     <span class="c1"># draw mode 0&#39;s starting frame right away</span>
+
+<span class="n">knobs_touched</span> <span class="o">=</span> <span class="kc">False</span>    <span class="c1"># pixel 0 stops flashing white once either knob moves</span>
+
+<span class="n">knob1_click</span> <span class="o">=</span> <span class="mi">0</span>          <span class="c1"># Knob 1: shared color position (0-19), every mode</span>
+<span class="n">m0_position</span> <span class="o">=</span> <span class="mi">0</span>          <span class="c1"># Knob 2 in Mode 0: which pixel is lit</span>
+
+<span class="c1"># Knob 2 in every other mode: a 0-19 click count, meaning speed (or, in</span>
+<span class="c1"># Mode 2, brightness). Index 0 is unused since Mode 0 uses m0_position.</span>
+<span class="n">knob2_click</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">]</span>
+
+<span class="n">next_frame</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="n">MODE_COUNT</span>    <span class="c1"># ticks_ms() when each mode may draw again</span>
+<span class="n">anim_step</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="n">MODE_COUNT</span>     <span class="c1"># a general-purpose, ever-increasing counter</span>
+
+<span class="n">m6_levels</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="n">NUMBER_PIXELS</span>  <span class="c1"># Mode 6 (twinkle): current level of each pixel</span>
+<span class="n">m8_phase</span> <span class="o">=</span> <span class="mf">0.0</span>                   <span class="c1"># Mode 8 (breathing): position on the sine wave</span>
+<span class="n">m9_start</span> <span class="o">=</span> <span class="n">NUMBER_PIXELS</span> <span class="o">//</span> <span class="mi">2</span>    <span class="c1"># Mode 9 (ripple): center of the current ripple</span>
+
+
+<span class="c1"># The button&#39;s interrupt handler - just record the new mode and let the</span>
+<span class="c1"># main loop do the (slower) work of clearing the strip and printing.</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">button_pressed</span><span class="p">(</span><span class="n">pin</span><span class="p">):</span>
+    <span class="k">global</span> <span class="n">mode</span><span class="p">,</span> <span class="n">mode_changed</span><span class="p">,</span> <span class="n">last_button_time</span>
+    <span class="n">now</span> <span class="o">=</span> <span class="n">ticks_ms</span><span class="p">()</span>
+    <span class="k">if</span> <span class="n">ticks_diff</span><span class="p">(</span><span class="n">now</span><span class="p">,</span> <span class="n">last_button_time</span><span class="p">)</span> <span class="o">&gt;</span> <span class="n">BUTTON_DEBOUNCE_MS</span><span class="p">:</span>
+        <span class="n">mode</span> <span class="o">=</span> <span class="p">(</span><span class="n">mode</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">%</span> <span class="n">MODE_COUNT</span>
+        <span class="n">mode_changed</span> <span class="o">=</span> <span class="kc">True</span>
+        <span class="n">last_button_time</span> <span class="o">=</span> <span class="n">now</span>
+
+
+<span class="n">last_button_time</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="n">button</span><span class="o">.</span><span class="n">irq</span><span class="p">(</span><span class="n">trigger</span><span class="o">=</span><span class="n">Pin</span><span class="o">.</span><span class="n">IRQ_FALLING</span><span class="p">,</span> <span class="n">handler</span><span class="o">=</span><span class="n">button_pressed</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Press the button to change modes. Mode 0:&quot;</span><span class="p">,</span> <span class="n">MODE_NAMES</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+
+<span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
+    <span class="n">last_a1</span><span class="p">,</span> <span class="n">delta1</span> <span class="o">=</span> <span class="n">read_knob</span><span class="p">(</span><span class="n">a1</span><span class="p">,</span> <span class="n">b1</span><span class="p">,</span> <span class="n">last_a1</span><span class="p">)</span>
+    <span class="n">last_a2</span><span class="p">,</span> <span class="n">delta2</span> <span class="o">=</span> <span class="n">read_knob</span><span class="p">(</span><span class="n">a2</span><span class="p">,</span> <span class="n">b2</span><span class="p">,</span> <span class="n">last_a2</span><span class="p">)</span>
+    <span class="n">now</span> <span class="o">=</span> <span class="n">ticks_ms</span><span class="p">()</span>
+
+    <span class="k">if</span> <span class="n">delta1</span> <span class="ow">or</span> <span class="n">delta2</span><span class="p">:</span>
+        <span class="n">knobs_touched</span> <span class="o">=</span> <span class="kc">True</span>    <span class="c1"># pixel 0&#39;s white flash is done for good</span>
+
+    <span class="k">if</span> <span class="n">ticks_diff</span><span class="p">(</span><span class="n">now</span><span class="p">,</span> <span class="n">heartbeat_next</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="n">builtin_led</span><span class="o">.</span><span class="n">toggle</span><span class="p">()</span>
+        <span class="c1"># pixel 0 flashes in step with the onboard LED, on top of</span>
+        <span class="c1"># whatever the current mode is drawing there - but only until</span>
+        <span class="c1"># the user turns a knob for the first time</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">knobs_touched</span><span class="p">:</span>
+            <span class="n">strip</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">HEARTBEAT_COLOR</span> <span class="k">if</span> <span class="n">builtin_led</span><span class="o">.</span><span class="n">value</span><span class="p">()</span> <span class="k">else</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">write</span><span class="p">()</span>
+        <span class="n">heartbeat_next</span> <span class="o">=</span> <span class="n">now</span> <span class="o">+</span> <span class="n">HEARTBEAT_MS</span>
+
+    <span class="k">if</span> <span class="n">mode_changed</span><span class="p">:</span>
+        <span class="n">strip</span><span class="o">.</span><span class="n">fill</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+        <span class="n">strip</span><span class="o">.</span><span class="n">write</span><span class="p">()</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Mode&quot;</span><span class="p">,</span> <span class="n">mode</span><span class="p">,</span> <span class="s2">&quot;-&quot;</span><span class="p">,</span> <span class="n">MODE_NAMES</span><span class="p">[</span><span class="n">mode</span><span class="p">])</span>
+        <span class="n">mode_changed</span> <span class="o">=</span> <span class="kc">False</span>
+
+    <span class="k">if</span> <span class="n">delta1</span><span class="p">:</span>
+        <span class="n">knob1_click</span> <span class="o">=</span> <span class="p">(</span><span class="n">knob1_click</span> <span class="o">+</span> <span class="n">delta1</span><span class="p">)</span> <span class="o">%</span> <span class="n">CLICKS_PER_TURN</span>
+
+    <span class="k">if</span> <span class="n">delta2</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">mode</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">m0_position</span> <span class="o">=</span> <span class="p">(</span><span class="n">m0_position</span> <span class="o">+</span> <span class="n">delta2</span><span class="p">)</span> <span class="o">%</span> <span class="n">NUMBER_PIXELS</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">knob2_click</span><span class="p">[</span><span class="n">mode</span><span class="p">]</span> <span class="o">=</span> <span class="n">clamp_click</span><span class="p">(</span><span class="n">knob2_click</span><span class="p">[</span><span class="n">mode</span><span class="p">],</span> <span class="n">delta2</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">delta1</span> <span class="ow">or</span> <span class="n">delta2</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;knob1_click:&quot;</span><span class="p">,</span> <span class="n">knob1_click</span><span class="p">,</span> <span class="s2">&quot; knob2:&quot;</span><span class="p">,</span>
+              <span class="n">m0_position</span> <span class="k">if</span> <span class="n">mode</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="n">knob2_click</span><span class="p">[</span><span class="n">mode</span><span class="p">])</span>
+
+    <span class="n">hue_pos</span> <span class="o">=</span> <span class="n">click_to_hue</span><span class="p">(</span><span class="n">knob1_click</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">mode</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="c1"># Mode 0: Color Wheel + Move (exactly Lab 04&#39;s behavior)</span>
+        <span class="k">if</span> <span class="n">delta1</span> <span class="ow">or</span> <span class="n">delta2</span><span class="p">:</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">fill</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+            <span class="n">strip</span><span class="p">[</span><span class="n">m0_position</span><span class="p">]</span> <span class="o">=</span> <span class="n">scale_color</span><span class="p">(</span><span class="n">color_wheel</span><span class="p">(</span><span class="n">hue_pos</span><span class="p">),</span> <span class="n">BRIGHTNESS</span><span class="p">)</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">write</span><span class="p">()</span>
+
+    <span class="k">elif</span> <span class="n">mode</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
+        <span class="c1"># Mode 1: Comet - a bright head with a fading tail</span>
+        <span class="k">if</span> <span class="n">ticks_diff</span><span class="p">(</span><span class="n">now</span><span class="p">,</span> <span class="n">next_frame</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">color</span> <span class="o">=</span> <span class="n">color_wheel</span><span class="p">(</span><span class="n">hue_pos</span><span class="p">)</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">fill</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+            <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">COMET_LEVEL_COUNT</span><span class="p">):</span>
+                <span class="n">idx</span> <span class="o">=</span> <span class="p">(</span><span class="n">anim_step</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">i</span><span class="p">)</span> <span class="o">%</span> <span class="n">NUMBER_PIXELS</span>
+                <span class="n">scale</span> <span class="o">=</span> <span class="p">(</span><span class="n">COMET_LEVELS</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">/</span> <span class="mi">255</span><span class="p">)</span> <span class="o">*</span> <span class="n">BRIGHTNESS</span>
+                <span class="n">strip</span><span class="p">[</span><span class="n">idx</span><span class="p">]</span> <span class="o">=</span> <span class="n">scale_color</span><span class="p">(</span><span class="n">color</span><span class="p">,</span> <span class="n">scale</span><span class="p">)</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">write</span><span class="p">()</span>
+            <span class="n">anim_step</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">anim_step</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">%</span> <span class="n">NUMBER_PIXELS</span>
+            <span class="n">next_frame</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">now</span> <span class="o">+</span> <span class="n">speed_to_delay_ms</span><span class="p">(</span><span class="n">knob2_click</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
+
+    <span class="k">elif</span> <span class="n">mode</span> <span class="o">==</span> <span class="mi">2</span><span class="p">:</span>
+        <span class="c1"># Mode 2: Fire - every pixel flickers, brightness never reaches 0</span>
+        <span class="k">if</span> <span class="n">ticks_diff</span><span class="p">(</span><span class="n">now</span><span class="p">,</span> <span class="n">next_frame</span><span class="p">[</span><span class="mi">2</span><span class="p">])</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">ceiling</span> <span class="o">=</span> <span class="n">brightness_ceiling</span><span class="p">(</span><span class="n">knob2_click</span><span class="p">[</span><span class="mi">2</span><span class="p">])</span>
+            <span class="n">red</span><span class="p">,</span> <span class="n">green</span><span class="p">,</span> <span class="n">blue</span> <span class="o">=</span> <span class="n">fire_color</span><span class="p">(</span><span class="n">hue_pos</span><span class="p">)</span>
+            <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">NUMBER_PIXELS</span><span class="p">):</span>
+                <span class="n">level</span> <span class="o">=</span> <span class="n">randint</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">ceiling</span><span class="p">)</span>         <span class="c1"># 1 to 128, never 0</span>
+                <span class="n">scale</span> <span class="o">=</span> <span class="n">level</span> <span class="o">/</span> <span class="mi">255</span>
+                <span class="n">strip</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">red</span> <span class="o">*</span> <span class="n">scale</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">green</span> <span class="o">*</span> <span class="n">scale</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">blue</span> <span class="o">*</span> <span class="n">scale</span><span class="p">))</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">write</span><span class="p">()</span>
+            <span class="n">next_frame</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">now</span> <span class="o">+</span> <span class="n">FIRE_FRAME_MS</span>
+
+    <span class="k">elif</span> <span class="n">mode</span> <span class="o">==</span> <span class="mi">3</span><span class="p">:</span>
+        <span class="c1"># Mode 3: Theater Chase - every 4th pixel lit, marching along</span>
+        <span class="k">if</span> <span class="n">ticks_diff</span><span class="p">(</span><span class="n">now</span><span class="p">,</span> <span class="n">next_frame</span><span class="p">[</span><span class="mi">3</span><span class="p">])</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">color</span> <span class="o">=</span> <span class="n">scale_color</span><span class="p">(</span><span class="n">color_wheel</span><span class="p">(</span><span class="n">hue_pos</span><span class="p">),</span> <span class="n">BRIGHTNESS</span><span class="p">)</span>
+            <span class="n">phase</span> <span class="o">=</span> <span class="n">anim_step</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span> <span class="o">%</span> <span class="mi">4</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">fill</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+            <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">NUMBER_PIXELS</span><span class="p">,</span> <span class="mi">4</span><span class="p">):</span>
+                <span class="k">if</span> <span class="n">i</span> <span class="o">+</span> <span class="n">phase</span> <span class="o">&lt;</span> <span class="n">NUMBER_PIXELS</span><span class="p">:</span>
+                    <span class="n">strip</span><span class="p">[</span><span class="n">i</span> <span class="o">+</span> <span class="n">phase</span><span class="p">]</span> <span class="o">=</span> <span class="n">color</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">write</span><span class="p">()</span>
+            <span class="n">anim_step</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">1</span>
+            <span class="n">next_frame</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span> <span class="o">=</span> <span class="n">now</span> <span class="o">+</span> <span class="n">speed_to_delay_ms</span><span class="p">(</span><span class="n">knob2_click</span><span class="p">[</span><span class="mi">3</span><span class="p">])</span>
+
+    <span class="k">elif</span> <span class="n">mode</span> <span class="o">==</span> <span class="mi">4</span><span class="p">:</span>
+        <span class="c1"># Mode 4: Rainbow Cycle - Knob 1 shifts which color sits at pixel 0</span>
+        <span class="k">if</span> <span class="n">ticks_diff</span><span class="p">(</span><span class="n">now</span><span class="p">,</span> <span class="n">next_frame</span><span class="p">[</span><span class="mi">4</span><span class="p">])</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">step</span> <span class="o">=</span> <span class="n">anim_step</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span>
+            <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">NUMBER_PIXELS</span><span class="p">):</span>
+                <span class="n">pixel_hue</span> <span class="o">=</span> <span class="p">(</span><span class="n">hue_pos</span> <span class="o">+</span> <span class="n">step</span> <span class="o">+</span> <span class="n">i</span> <span class="o">*</span> <span class="p">(</span><span class="mi">256</span> <span class="o">//</span> <span class="n">NUMBER_PIXELS</span><span class="p">))</span> <span class="o">%</span> <span class="mi">256</span>
+                <span class="n">strip</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">scale_color</span><span class="p">(</span><span class="n">color_wheel</span><span class="p">(</span><span class="n">pixel_hue</span><span class="p">),</span> <span class="n">BRIGHTNESS</span><span class="p">)</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">write</span><span class="p">()</span>
+            <span class="n">anim_step</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">step</span> <span class="o">+</span> <span class="mi">4</span><span class="p">)</span> <span class="o">%</span> <span class="mi">256</span>
+            <span class="n">next_frame</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span> <span class="o">=</span> <span class="n">now</span> <span class="o">+</span> <span class="n">speed_to_delay_ms</span><span class="p">(</span><span class="n">knob2_click</span><span class="p">[</span><span class="mi">4</span><span class="p">])</span>
+
+    <span class="k">elif</span> <span class="n">mode</span> <span class="o">==</span> <span class="mi">5</span><span class="p">:</span>
+        <span class="c1"># Mode 5: Scanner - a Cylon-eye style sweep, back and forth</span>
+        <span class="k">if</span> <span class="n">ticks_diff</span><span class="p">(</span><span class="n">now</span><span class="p">,</span> <span class="n">next_frame</span><span class="p">[</span><span class="mi">5</span><span class="p">])</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">color</span> <span class="o">=</span> <span class="n">color_wheel</span><span class="p">(</span><span class="n">hue_pos</span><span class="p">)</span>
+            <span class="n">period</span> <span class="o">=</span> <span class="mi">2</span> <span class="o">*</span> <span class="p">(</span><span class="n">NUMBER_PIXELS</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
+            <span class="n">t</span> <span class="o">=</span> <span class="n">anim_step</span><span class="p">[</span><span class="mi">5</span><span class="p">]</span> <span class="o">%</span> <span class="n">period</span>
+            <span class="n">center</span> <span class="o">=</span> <span class="n">t</span> <span class="k">if</span> <span class="n">t</span> <span class="o">&lt;=</span> <span class="n">NUMBER_PIXELS</span> <span class="o">-</span> <span class="mi">1</span> <span class="k">else</span> <span class="n">period</span> <span class="o">-</span> <span class="n">t</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">fill</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+            <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">NUMBER_PIXELS</span><span class="p">):</span>
+                <span class="n">distance</span> <span class="o">=</span> <span class="nb">abs</span><span class="p">(</span><span class="n">i</span> <span class="o">-</span> <span class="n">center</span><span class="p">)</span>
+                <span class="k">if</span> <span class="n">distance</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+                    <span class="n">strip</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">scale_color</span><span class="p">(</span><span class="n">color</span><span class="p">,</span> <span class="n">BRIGHTNESS</span><span class="p">)</span>
+                <span class="k">elif</span> <span class="n">distance</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
+                    <span class="n">strip</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">scale_color</span><span class="p">(</span><span class="n">color</span><span class="p">,</span> <span class="n">BRIGHTNESS</span> <span class="o">*</span> <span class="mf">0.35</span><span class="p">)</span>
+                <span class="k">elif</span> <span class="n">distance</span> <span class="o">==</span> <span class="mi">2</span><span class="p">:</span>
+                    <span class="n">strip</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">scale_color</span><span class="p">(</span><span class="n">color</span><span class="p">,</span> <span class="n">BRIGHTNESS</span> <span class="o">*</span> <span class="mf">0.1</span><span class="p">)</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">write</span><span class="p">()</span>
+            <span class="n">anim_step</span><span class="p">[</span><span class="mi">5</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">1</span>
+            <span class="n">next_frame</span><span class="p">[</span><span class="mi">5</span><span class="p">]</span> <span class="o">=</span> <span class="n">now</span> <span class="o">+</span> <span class="n">speed_to_delay_ms</span><span class="p">(</span><span class="n">knob2_click</span><span class="p">[</span><span class="mi">5</span><span class="p">])</span>
+
+    <span class="k">elif</span> <span class="n">mode</span> <span class="o">==</span> <span class="mi">6</span><span class="p">:</span>
+        <span class="c1"># Mode 6: Twinkle - random pixels flash and fade</span>
+        <span class="k">if</span> <span class="n">ticks_diff</span><span class="p">(</span><span class="n">now</span><span class="p">,</span> <span class="n">next_frame</span><span class="p">[</span><span class="mi">6</span><span class="p">])</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">color</span> <span class="o">=</span> <span class="n">color_wheel</span><span class="p">(</span><span class="n">hue_pos</span><span class="p">)</span>
+            <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">NUMBER_PIXELS</span><span class="p">):</span>
+                <span class="n">m6_levels</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">m6_levels</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">*</span> <span class="mi">2</span><span class="p">)</span> <span class="o">//</span> <span class="mi">3</span>    <span class="c1"># fade toward 0</span>
+            <span class="n">m6_levels</span><span class="p">[</span><span class="n">randint</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">NUMBER_PIXELS</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)]</span> <span class="o">=</span> <span class="mi">255</span>
+            <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">NUMBER_PIXELS</span><span class="p">):</span>
+                <span class="n">scale</span> <span class="o">=</span> <span class="p">(</span><span class="n">m6_levels</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">/</span> <span class="mi">255</span><span class="p">)</span> <span class="o">*</span> <span class="n">BRIGHTNESS</span>
+                <span class="n">strip</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">scale_color</span><span class="p">(</span><span class="n">color</span><span class="p">,</span> <span class="n">scale</span><span class="p">)</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">write</span><span class="p">()</span>
+            <span class="n">next_frame</span><span class="p">[</span><span class="mi">6</span><span class="p">]</span> <span class="o">=</span> <span class="n">now</span> <span class="o">+</span> <span class="n">speed_to_delay_ms</span><span class="p">(</span><span class="n">knob2_click</span><span class="p">[</span><span class="mi">6</span><span class="p">])</span>
+
+    <span class="k">elif</span> <span class="n">mode</span> <span class="o">==</span> <span class="mi">7</span><span class="p">:</span>
+        <span class="c1"># Mode 7: Color Wipe - fill the strip, pause, then start over</span>
+        <span class="k">if</span> <span class="n">ticks_diff</span><span class="p">(</span><span class="n">now</span><span class="p">,</span> <span class="n">next_frame</span><span class="p">[</span><span class="mi">7</span><span class="p">])</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">color</span> <span class="o">=</span> <span class="n">scale_color</span><span class="p">(</span><span class="n">color_wheel</span><span class="p">(</span><span class="n">hue_pos</span><span class="p">),</span> <span class="n">BRIGHTNESS</span><span class="p">)</span>
+            <span class="n">lit</span> <span class="o">=</span> <span class="n">anim_step</span><span class="p">[</span><span class="mi">7</span><span class="p">]</span> <span class="o">%</span> <span class="p">(</span><span class="n">NUMBER_PIXELS</span> <span class="o">+</span> <span class="mi">4</span><span class="p">)</span>    <span class="c1"># the +4 is a pause at full</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">fill</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+            <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">min</span><span class="p">(</span><span class="n">lit</span><span class="p">,</span> <span class="n">NUMBER_PIXELS</span><span class="p">)):</span>
+                <span class="n">strip</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">color</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">write</span><span class="p">()</span>
+            <span class="n">anim_step</span><span class="p">[</span><span class="mi">7</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">1</span>
+            <span class="n">next_frame</span><span class="p">[</span><span class="mi">7</span><span class="p">]</span> <span class="o">=</span> <span class="n">now</span> <span class="o">+</span> <span class="n">speed_to_delay_ms</span><span class="p">(</span><span class="n">knob2_click</span><span class="p">[</span><span class="mi">7</span><span class="p">])</span>
+
+    <span class="k">elif</span> <span class="n">mode</span> <span class="o">==</span> <span class="mi">8</span><span class="p">:</span>
+        <span class="c1"># Mode 8: Breathing - the whole strip fades in and out</span>
+        <span class="k">if</span> <span class="n">ticks_diff</span><span class="p">(</span><span class="n">now</span><span class="p">,</span> <span class="n">next_frame</span><span class="p">[</span><span class="mi">8</span><span class="p">])</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">m8_phase</span> <span class="o">=</span> <span class="p">(</span><span class="n">m8_phase</span> <span class="o">+</span> <span class="mf">0.05</span> <span class="o">+</span> <span class="n">knob2_click</span><span class="p">[</span><span class="mi">8</span><span class="p">]</span> <span class="o">*</span> <span class="mf">0.01</span><span class="p">)</span> <span class="o">%</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">pi</span><span class="p">)</span>
+            <span class="n">wave</span> <span class="o">=</span> <span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">m8_phase</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span>
+            <span class="n">color</span> <span class="o">=</span> <span class="n">color_wheel</span><span class="p">(</span><span class="n">hue_pos</span><span class="p">)</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="n">scale_color</span><span class="p">(</span><span class="n">color</span><span class="p">,</span> <span class="n">wave</span> <span class="o">*</span> <span class="n">BRIGHTNESS</span><span class="p">))</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">write</span><span class="p">()</span>
+            <span class="n">next_frame</span><span class="p">[</span><span class="mi">8</span><span class="p">]</span> <span class="o">=</span> <span class="n">now</span> <span class="o">+</span> <span class="mi">20</span>
+
+    <span class="k">elif</span> <span class="n">mode</span> <span class="o">==</span> <span class="mi">9</span><span class="p">:</span>
+        <span class="c1"># Mode 9: Ripple - a pulse grows outward, then starts somewhere new</span>
+        <span class="k">if</span> <span class="n">ticks_diff</span><span class="p">(</span><span class="n">now</span><span class="p">,</span> <span class="n">next_frame</span><span class="p">[</span><span class="mi">9</span><span class="p">])</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">color</span> <span class="o">=</span> <span class="n">scale_color</span><span class="p">(</span><span class="n">color_wheel</span><span class="p">(</span><span class="n">hue_pos</span><span class="p">),</span> <span class="n">BRIGHTNESS</span><span class="p">)</span>
+            <span class="n">size</span> <span class="o">=</span> <span class="n">anim_step</span><span class="p">[</span><span class="mi">9</span><span class="p">]</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">fill</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+            <span class="k">if</span> <span class="n">m9_start</span> <span class="o">-</span> <span class="n">size</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="n">strip</span><span class="p">[</span><span class="n">m9_start</span> <span class="o">-</span> <span class="n">size</span><span class="p">]</span> <span class="o">=</span> <span class="n">color</span>
+            <span class="k">if</span> <span class="n">m9_start</span> <span class="o">+</span> <span class="n">size</span> <span class="o">&lt;</span> <span class="n">NUMBER_PIXELS</span><span class="p">:</span>
+                <span class="n">strip</span><span class="p">[</span><span class="n">m9_start</span> <span class="o">+</span> <span class="n">size</span><span class="p">]</span> <span class="o">=</span> <span class="n">color</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">write</span><span class="p">()</span>
+            <span class="k">if</span> <span class="n">size</span> <span class="o">&gt;=</span> <span class="n">RIPPLE_MAX_SIZE</span><span class="p">:</span>
+                <span class="n">anim_step</span><span class="p">[</span><span class="mi">9</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>
+                <span class="n">m9_start</span> <span class="o">=</span> <span class="n">randint</span><span class="p">(</span><span class="n">RIPPLE_MAX_SIZE</span><span class="p">,</span> <span class="n">NUMBER_PIXELS</span> <span class="o">-</span> <span class="mi">1</span> <span class="o">-</span> <span class="n">RIPPLE_MAX_SIZE</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">anim_step</span><span class="p">[</span><span class="mi">9</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">1</span>
+            <span class="n">next_frame</span><span class="p">[</span><span class="mi">9</span><span class="p">]</span> <span class="o">=</span> <span class="n">now</span> <span class="o">+</span> <span class="n">speed_to_delay_ms</span><span class="p">(</span><span class="n">knob2_click</span><span class="p">[</span><span class="mi">9</span><span class="p">])</span>
+
+    <span class="k">elif</span> <span class="n">mode</span> <span class="o">==</span> <span class="mi">10</span><span class="p">:</span>
+        <span class="c1"># Mode 10: Moving Band - a solid block of color slides along</span>
+        <span class="k">if</span> <span class="n">ticks_diff</span><span class="p">(</span><span class="n">now</span><span class="p">,</span> <span class="n">next_frame</span><span class="p">[</span><span class="mi">10</span><span class="p">])</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">color</span> <span class="o">=</span> <span class="n">scale_color</span><span class="p">(</span><span class="n">color_wheel</span><span class="p">(</span><span class="n">hue_pos</span><span class="p">),</span> <span class="n">BRIGHTNESS</span><span class="p">)</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">fill</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+            <span class="k">for</span> <span class="n">w</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">BAND_WIDTH</span><span class="p">):</span>
+                <span class="n">strip</span><span class="p">[(</span><span class="n">anim_step</span><span class="p">[</span><span class="mi">10</span><span class="p">]</span> <span class="o">+</span> <span class="n">w</span><span class="p">)</span> <span class="o">%</span> <span class="n">NUMBER_PIXELS</span><span class="p">]</span> <span class="o">=</span> <span class="n">color</span>
+            <span class="n">strip</span><span class="o">.</span><span class="n">write</span><span class="p">()</span>
+            <span class="n">anim_step</span><span class="p">[</span><span class="mi">10</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">1</span>
+            <span class="n">next_frame</span><span class="p">[</span><span class="mi">10</span><span class="p">]</span> <span class="o">=</span> <span class="n">now</span> <span class="o">+</span> <span class="n">speed_to_delay_ms</span><span class="p">(</span><span class="n">knob2_click</span><span class="p">[</span><span class="mi">10</span><span class="p">])</span>
+</code></pre></div>
+<p>The onboard LED, and pixel 0 of the strip, flash together every half
+second until you touch either knob for the first time — after that,
+pixel 0 belongs entirely to whatever mode is running.</p>
+<h2 id="the-modes">The Modes</h2>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Pattern</th>
+<th>Knob 1</th>
+<th>Knob 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Color Wheel + Move (<a href="../04-wheel-move/">Lab 4</a>)</td>
+<td>Color</td>
+<td>Pixel position</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Comet</td>
+<td>Color</td>
+<td>Speed</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Fire</td>
+<td>Red → orange → yellow</td>
+<td>Brightness (1 to 128, never 0)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Theater Chase</td>
+<td>Color</td>
+<td>Speed</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Rainbow Cycle</td>
+<td>Color offset</td>
+<td>Speed</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Scanner (Cylon eye)</td>
+<td>Color</td>
+<td>Speed</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Twinkle</td>
+<td>Color</td>
+<td>Speed</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Color Wipe</td>
+<td>Color</td>
+<td>Speed</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Breathing</td>
+<td>Color</td>
+<td>Speed</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Ripple</td>
+<td>Color</td>
+<td>Speed</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Moving Band</td>
+<td>Color</td>
+<td>Speed</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-it-works">How It Works</h2>
+<p>Knob 1's position (0 to 19 clicks, one full turn — see
+<a href="../04-wheel-move/">Lab 4</a>) is shared by every mode, so turning it feels
+the same no matter which mode you're in. Only Mode 2 reads that same
+position through a different function, <code>fire_color()</code>, which only ever
+returns red, orange or yellow — never green or blue.</p>
+<p>Knob 2 means something different in almost every mode, so each mode keeps
+its own <code>knob2_click</code> entry: a pixel position in Mode 0, a brightness
+ceiling in Mode 2, and a speed everywhere else. <code>speed_to_delay_ms()</code>
+turns a speed click into a pause between animation frames — slower clicks
+mean a longer pause.</p>
+<p>Every mode is timed with <code>ticks_diff(now, next_frame[mode]) &gt;= 0</code> instead
+of <code>sleep()</code>. A <code>sleep()</code> would freeze the whole program, including the
+knob and button reading, until it finished. Checking the clock instead
+means a knob turn is read the instant it happens, even in the middle of a
+slow-moving pattern.</p>
+<p>Mode 2's fire never goes fully dark on any pixel: <code>randint(1, ceiling)</code>
+always picks a number of at least 1, so even the dimmest flicker is
+still a little bit lit.</p>
+<p>The button's own <code>irq()</code> only sets <code>mode</code> and a <code>mode_changed</code> flag — it
+does not touch the strip. Changing pixels takes longer than an interrupt
+should run, so the main loop does that work on its next pass instead.</p>
+<h2 id="try-it-yourself">Try It Yourself</h2>
+<ol>
+<li>Add a twelfth mode of your own, and add one line to call it from the
+   <code>while True:</code> loop.</li>
+<li>Change <code>HEARTBEAT_MS</code> to make the onboard LED blink faster or slower.</li>
+</ol>
+<h2 id="check-your-understanding">Check Your Understanding</h2>
+<ol>
+<li>Why do all eleven modes share the same Knob 1 click count?</li>
+<li>What problem would <code>sleep()</code> cause here that <code>ticks_ms()</code> avoids?</li>
+<li>Why can Mode 2's brightness never reach 0, even at its dimmest
+   setting?</li>
+</ol>
+<div class="admonition success">
+<p class="admonition-title">Lab complete!</p>
+<p><img src="../../../img/mascot/celebration.png" class="mascot-admonition-img" alt="Pixel celebrating">
+You built an eleven-mode light show with two knobs and one button.
+That's a lot of glow for three pins!</p>
+</div>
+<h2 id="whats-next">What's Next</h2>
+<p>Make the kit your own: change a color, add a mode, or go back to the
+<a href="../">kit page</a>.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <footer class="md-footer">
+    
+      <div class="md-footer-nav">
+        <nav class="md-footer-nav__inner md-grid">
+          
+            <a href="../07-button-test/" title="Lab 7: Button Test" class="md-flex md-footer-nav__link md-footer-nav__link--prev" rel="prev">
+              <div class="md-flex__cell md-flex__cell--shrink">
+                <i class="md-icon md-icon--arrow-back md-footer-nav__button"></i>
+              </div>
+              <div class="md-flex__cell md-flex__cell--stretch md-footer-nav__title">
+                <span class="md-flex__ellipsis">
+                  <span class="md-footer-nav__direction">
+                    Previous
+                  </span>
+                  Lab 7: Button Test
+                </span>
+              </div>
+            </a>
+          
+          
+            <a href="../../two-rows/" title="Intro" class="md-flex md-footer-nav__link md-footer-nav__link--next" rel="next">
+              <div class="md-flex__cell md-flex__cell--stretch md-footer-nav__title">
+                <span class="md-flex__ellipsis">
+                  <span class="md-footer-nav__direction">
+                    Next
+                  </span>
+                  Intro
+                </span>
+              </div>
+              <div class="md-flex__cell md-flex__cell--shrink">
+                <i class="md-icon md-icon--arrow-forward md-footer-nav__button"></i>
+              </div>
+            </a>
+          
+        </nav>
+      </div>
+    
+    <div class="md-footer-meta md-typeset">
+      <div class="md-footer-meta__inner md-grid">
+        <div class="md-footer-copyright">
+          
+            <div class="md-footer-copyright__highlight">
+              Copyright &copy; 2025 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
+            </div>
+          
+            All content including images are licenses under 
+            <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">Creative Commons 
+              Attribution NonCommercial ShareAlike</a>
+        </div>
+        
+<div class="md-social">
+  
+</div>
+      </div>
+    </div>
+  </footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.instant", "navigation.tracking", "content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="../../../js/extra.js"></script>
+      
+        <script src="../../../js/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

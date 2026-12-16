@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../img/favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
     
     
       
@@ -33,7 +33,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.618322db.min.css">
       
         
         <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
@@ -68,7 +68,7 @@
   
   
 
-<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-KK3YTGXHLJ"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-KK3YTGXHLJ",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-KK3YTGXHLJ",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-HGKRQ8K7VG"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-HGKRQ8K7VG",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-HGKRQ8K7VG",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
   
     <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
   
@@ -76,19 +76,9 @@
     
     
   
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Python Basics — Variables, Data Types, and Operators - Moving Rainbow" />
-<meta property="og:description" content="Learn Python's building blocks — variables, data types, operators, imports, and code structure — with LED-powered examples." />
-<meta property="og:image" content="https://dmccreary.github.io/moving-rainbow/assets/images/social/chapters/02-python-variables-types-operators/index.png" />
-<meta property="og:image:type" content="image/png" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:url" content="https://dmccreary.github.io/moving-rainbow/chapters/02-python-variables-types-operators/" />
-<meta property="twitter:card" content="summary_large_image" />
-<meta property="twitter:title" content="Python Basics — Variables, Data Types, and Operators - Moving Rainbow" />
-<meta property="twitter:description" content="Learn Python's building blocks — variables, data types, operators, imports, and code structure — with LED-powered examples." />
-<meta property="twitter:image" content="https://dmccreary.github.io/moving-rainbow/assets/images/social/chapters/02-python-variables-types-operators/index.png" />
-</head>
+  
+
+  </head>
   
   
     
@@ -1929,6 +1919,16 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -2894,18 +2894,18 @@ Welcome to Chapter 2! We're about to learn the building blocks of every Python p
 <p>Python was created in 1991 by Guido van Rossum. It's now one of the most popular languages in the world. Scientists, game developers, and makers all use it.</p>
 <p>We use a special version called <strong>MicroPython</strong>. MicroPython is Python that runs on tiny computers like the Raspberry Pi Pico. It packs almost all of Python's features into a very small space.</p>
 <p>Here's the simplest Python program you can write. This single line prints a greeting to the screen:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="s2">"Hello, world!"</span><span class="p">)</span>   <span class="c1"># This line shows text in the Shell panel</span>
+<div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Hello, world!&quot;</span><span class="p">)</span>   <span class="c1"># This line shows text in the Shell panel</span>
 </code></pre></div>
 <p>Run it in Thonny's Shell. You should see <code>Hello, world!</code> appear immediately.</p>
 <h2 id="variables-named-storage">Variables: Named Storage</h2>
 <p>A <strong>variable</strong> is a named storage spot for a piece of information. Think of it like a labeled box. You put something inside, give the box a name, and use that name whenever you need what's inside.</p>
 <p><strong>Variable assignment</strong> means placing a value into a variable. In Python, you use the equals sign (<code>=</code>) to assign a value. The variable name goes on the left, and the value goes on the right:</p>
-<div class="highlight"><pre><span></span><code><span class="n">color_name</span> <span class="o">=</span> <span class="s2">"red"</span>       <span class="c1"># Store the text "red" in color_name</span>
+<div class="highlight"><pre><span></span><code><span class="n">color_name</span> <span class="o">=</span> <span class="s2">&quot;red&quot;</span>       <span class="c1"># Store the text &quot;red&quot; in color_name</span>
 <span class="n">led_brightness</span> <span class="o">=</span> <span class="mi">200</span>     <span class="c1"># Store the number 200 in led_brightness</span>
 <span class="n">is_on</span> <span class="o">=</span> <span class="kc">True</span>             <span class="c1"># Store True in is_on</span>
 </code></pre></div>
 <p>After assignment, you can read the value back by using the variable's name:</p>
-<div class="highlight"><pre><span></span><code><span class="n">color_name</span> <span class="o">=</span> <span class="s2">"red"</span>
+<div class="highlight"><pre><span></span><code><span class="n">color_name</span> <span class="o">=</span> <span class="s2">&quot;red&quot;</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">color_name</span><span class="p">)</span>        <span class="c1"># Prints: red</span>
 </code></pre></div>
 <div class="admonition info">
@@ -2979,14 +2979,14 @@ Variable names can use letters, numbers, and underscores. Always start with a le
 <p>Use floats when whole numbers aren't precise enough — like setting brightness to 37.5%.</p>
 <h3 id="strings-text">Strings: Text</h3>
 <p>A <strong>string</strong> is a piece of text. You create a string by wrapping characters in quotation marks — either single quotes (<code>'</code>) or double quotes (<code>"</code>).</p>
-<div class="highlight"><pre><span></span><code><span class="n">color_name</span> <span class="o">=</span> <span class="s2">"rainbow"</span>
-<span class="n">message</span> <span class="o">=</span> <span class="s1">'Hello, coder!'</span>
-<span class="n">empty</span> <span class="o">=</span> <span class="s2">""</span>              <span class="c1"># An empty string — still a valid string</span>
+<div class="highlight"><pre><span></span><code><span class="n">color_name</span> <span class="o">=</span> <span class="s2">&quot;rainbow&quot;</span>
+<span class="n">message</span> <span class="o">=</span> <span class="s1">&#39;Hello, coder!&#39;</span>
+<span class="n">empty</span> <span class="o">=</span> <span class="s2">&quot;&quot;</span>              <span class="c1"># An empty string — still a valid string</span>
 </code></pre></div>
 <p><strong>String concatenation</strong> means joining two strings together using the <code>+</code> operator. The following code joins two strings and prints the combined result:</p>
-<div class="highlight"><pre><span></span><code><span class="n">first</span> <span class="o">=</span> <span class="s2">"Moving"</span>
-<span class="n">second</span> <span class="o">=</span> <span class="s2">" Rainbow"</span>
-<span class="n">full</span> <span class="o">=</span> <span class="n">first</span> <span class="o">+</span> <span class="n">second</span>   <span class="c1"># full is now "Moving Rainbow"</span>
+<div class="highlight"><pre><span></span><code><span class="n">first</span> <span class="o">=</span> <span class="s2">&quot;Moving&quot;</span>
+<span class="n">second</span> <span class="o">=</span> <span class="s2">&quot; Rainbow&quot;</span>
+<span class="n">full</span> <span class="o">=</span> <span class="n">first</span> <span class="o">+</span> <span class="n">second</span>   <span class="c1"># full is now &quot;Moving Rainbow&quot;</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">full</span><span class="p">)</span>             <span class="c1"># Prints: Moving Rainbow</span>
 </code></pre></div>
 <h3 id="booleans-true-or-false">Booleans: True or False</h3>
@@ -3022,7 +3022,7 @@ Python counts from 0, not 1. The first item is at index <code>[0]</code>, not <c
 <p><strong>Tuple immutability</strong> means tuples are "locked." You can read items from a tuple, but you can't add, remove, or change them after creation. This is exactly why color constants in NeoPixel code use tuples — you don't want to accidentally overwrite <code>RED</code>.</p>
 <div class="highlight"><pre><span></span><code><span class="n">RED</span> <span class="o">=</span> <span class="p">(</span><span class="mi">255</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">RED</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>    <span class="c1"># 255 — reading is fine</span>
-<span class="c1"># RED[0] = 128  # This would raise a TypeError — tuples can't be changed</span>
+<span class="c1"># RED[0] = 128  # This would raise a TypeError — tuples can&#39;t be changed</span>
 </code></pre></div>
 <p>You index a tuple the same way you index a list — using <code>[position]</code>.</p>
 <h3 id="none-no-value-yet">None: No Value Yet</h3>
@@ -3092,16 +3092,16 @@ Stage 4: "Next" button advances to a new value</p>
 </ul>
 <p>Now let's see each one in action:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># String to integer</span>
-<span class="n">brightness_text</span> <span class="o">=</span> <span class="s2">"200"</span>               <span class="c1"># This is a string — you can't do math with it yet</span>
-<span class="n">brightness_number</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">brightness_text</span><span class="p">)</span>  <span class="c1"># Now it's the integer 200</span>
+<span class="n">brightness_text</span> <span class="o">=</span> <span class="s2">&quot;200&quot;</span>               <span class="c1"># This is a string — you can&#39;t do math with it yet</span>
+<span class="n">brightness_number</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">brightness_text</span><span class="p">)</span>  <span class="c1"># Now it&#39;s the integer 200</span>
 
 <span class="c1"># Integer to float</span>
 <span class="n">speed</span> <span class="o">=</span> <span class="mi">3</span>
-<span class="n">speed_float</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">speed</span><span class="p">)</span>            <span class="c1"># Now it's 3.0</span>
+<span class="n">speed_float</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">speed</span><span class="p">)</span>            <span class="c1"># Now it&#39;s 3.0</span>
 
 <span class="c1"># Integer to string</span>
 <span class="n">channel_value</span> <span class="o">=</span> <span class="mi">255</span>
-<span class="n">channel_text</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">channel_value</span><span class="p">)</span>     <span class="c1"># Now it's the string "255"</span>
+<span class="n">channel_text</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">channel_value</span><span class="p">)</span>     <span class="c1"># Now it&#39;s the string &quot;255&quot;</span>
 </code></pre></div>
 <p>Type conversion matters in NeoPixel code. If a sensor returns a reading as a string, you must convert it to an integer before using it as a color value.</p>
 <div class="admonition tip">
@@ -3363,16 +3363,16 @@ Imports might feel like magic at first — they're not. They're shortcuts! Inste
 <div class="highlight"><pre><span></span><code><span class="c1"># CORRECT — lines inside the if block are indented 4 spaces</span>
 <span class="n">is_on</span> <span class="o">=</span> <span class="kc">True</span>
 <span class="k">if</span> <span class="n">is_on</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"LED is on!"</span><span class="p">)</span>     <span class="c1"># 4 spaces — inside the if block</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Glowing bright"</span><span class="p">)</span> <span class="c1"># 4 spaces — still inside the block</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Always runs"</span><span class="p">)</span>        <span class="c1"># 0 spaces — outside the if block</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;LED is on!&quot;</span><span class="p">)</span>     <span class="c1"># 4 spaces — inside the if block</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Glowing bright&quot;</span><span class="p">)</span> <span class="c1"># 4 spaces — still inside the block</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Always runs&quot;</span><span class="p">)</span>        <span class="c1"># 0 spaces — outside the if block</span>
 </code></pre></div>
 <p>The standard is <strong>4 spaces</strong> per indentation level. Thonny adds them automatically when you press Enter after <code>if</code>, <code>for</code>, <code>while</code>, or <code>def</code>. Do not mix tabs and spaces — Python treats them as different sizes and raises an error.</p>
 <p>Here's what a wrong indentation looks like:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># WRONG — IndentationError!</span>
 <span class="n">is_on</span> <span class="o">=</span> <span class="kc">True</span>
 <span class="k">if</span> <span class="n">is_on</span><span class="p">:</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"LED is on!"</span><span class="p">)</span>    <span class="c1"># Missing indentation — Python won't run this</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;LED is on!&quot;</span><span class="p">)</span>    <span class="c1"># Missing indentation — Python won&#39;t run this</span>
 </code></pre></div>
 <p>Try this in Thonny and you'll see <code>IndentationError: expected an indented block</code>. That error is Python's way of saying "I expected indented lines here."</p>
 <p>Let's explore correct and incorrect indentation visually:</p>
@@ -3403,26 +3403,26 @@ Learning Objective: Students identify which lines of a Python snippet are correc
 <p>Example 1 (correct — single if block):
 <div class="highlight"><pre><span></span><code>is_on = True
 if is_on:
-    print("LED is on")
-    print("Glowing!")
-print("Outside the if block")
+    print(&quot;LED is on&quot;)
+    print(&quot;Glowing!&quot;)
+print(&quot;Outside the if block&quot;)
 </code></pre></div></p>
 <p>Example 2 (error — missing indentation):
 <div class="highlight"><pre><span></span><code>brightness = 100
 if brightness &gt; 50:
-print("Bright!")
+print(&quot;Bright!&quot;)
 </code></pre></div>
 Error on line 3: should be indented 4 spaces.</p>
 <p>Example 3 (correct — nested blocks):
 <div class="highlight"><pre><span></span><code>for i in range(30):
     if i % 2 == 0:
-        print("Even pixel:", i)
-    print("Pixel:", i)
+        print(&quot;Even pixel:&quot;, i)
+    print(&quot;Pixel:&quot;, i)
 </code></pre></div></p>
 <p>Example 4 (error — inconsistent indentation):
 <div class="highlight"><pre><span></span><code>for i in range(5):
     print(i)
-      print("extra spaces")
+      print(&quot;extra spaces&quot;)
 </code></pre></div>
 Error on line 3: 6 spaces instead of 4.</p>
 <p>Interactive features:
@@ -3464,7 +3464,7 @@ Error on line 3: 6 spaces instead of 4.</p>
 
 <span class="k">for</span> <span class="n">step</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">6</span><span class="p">):</span>
     <span class="n">position</span> <span class="o">=</span> <span class="p">(</span><span class="n">position</span> <span class="o">+</span> <span class="n">step_size</span><span class="p">)</span> <span class="o">%</span> <span class="n">strip_length</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Jump"</span><span class="p">,</span> <span class="n">step</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"→ position"</span><span class="p">,</span> <span class="n">position</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Jump&quot;</span><span class="p">,</span> <span class="n">step</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;→ position&quot;</span><span class="p">,</span> <span class="n">position</span><span class="p">)</span>
 </code></pre></div>
 <p>Run this and you should see six position values, all between 0 and 29.</p>
 <h2 id="check-your-understanding">Check Your Understanding</h2>
@@ -3488,7 +3488,7 @@ Error on line 3: 6 spaces instead of 4.</p>
 </ol>
 <div class="highlight"><pre><span></span><code><span class="n">brightness</span> <span class="o">=</span> <span class="mi">100</span>
 <span class="k">if</span> <span class="n">brightness</span> <span class="o">&gt;</span> <span class="mi">50</span><span class="p">:</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Bright!"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Bright!&quot;</span><span class="p">)</span>
 </code></pre></div>
 <details class="question">
 <summary>Show answers</summary>
@@ -3617,10 +3617,10 @@ You did it! You now know the building blocks of every Python program — variabl
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.e71a0d61.min.js"></script>
       
         <script src="../../js/extra.js"></script>
       

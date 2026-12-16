@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../img/favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
     
     
       
@@ -33,7 +33,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.618322db.min.css">
       
         
         <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
@@ -68,7 +68,7 @@
   
   
 
-<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-KK3YTGXHLJ"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-KK3YTGXHLJ",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-KK3YTGXHLJ",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-HGKRQ8K7VG"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-HGKRQ8K7VG",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-HGKRQ8K7VG",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
   
     <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
   
@@ -76,19 +76,9 @@
     
     
   
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Lab 01: Blink the Onboard LED - Moving Rainbow" />
-<meta property="og:description" content="Resources for teaching computational thinking to CoderDojo Twin Cities students using LED strips.  All content licensed Creative Commons ShareAlike Attribution Noncommercial" />
-<meta property="og:image" content="https://dmccreary.github.io/moving-rainbow/assets/images/social/labs/01-blink-onboard-led.png" />
-<meta property="og:image:type" content="image/png" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:url" content="https://dmccreary.github.io/moving-rainbow/labs/01-blink-onboard-led/" />
-<meta property="twitter:card" content="summary_large_image" />
-<meta property="twitter:title" content="Lab 01: Blink the Onboard LED - Moving Rainbow" />
-<meta property="twitter:description" content="Resources for teaching computational thinking to CoderDojo Twin Cities students using LED strips.  All content licensed Creative Commons ShareAlike Attribution Noncommercial" />
-<meta property="twitter:image" content="https://dmccreary.github.io/moving-rainbow/assets/images/social/labs/01-blink-onboard-led.png" />
-</head>
+  
+
+  </head>
   
   
     
@@ -2502,6 +2492,16 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -3239,7 +3239,7 @@ your Pico is alive and listening. Let's light this up!</p>
 <span class="n">led</span> <span class="o">=</span> <span class="n">Pin</span><span class="p">(</span><span class="n">BUILT_IN_LED_PIN</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">OUT</span><span class="p">)</span>
 
 <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
-    <span class="n">led</span><span class="o">.</span><span class="n">toggle</span><span class="p">()</span>          <span class="c1"># switch the LED on if it's off, or off if it's on</span>
+    <span class="n">led</span><span class="o">.</span><span class="n">toggle</span><span class="p">()</span>          <span class="c1"># switch the LED on if it&#39;s off, or off if it&#39;s on</span>
     <span class="n">sleep</span><span class="p">(</span><span class="n">BLINK_DELAY</span><span class="p">)</span>
 </code></pre></div>
 <p>Open the program in Thonny and press the green <strong>Run</strong> button. The small LED near the USB connector blinks about twice every second. Press <strong>Stop</strong> when you are ready to end it.</p>
@@ -3262,14 +3262,14 @@ your Pico is alive and listening. Let's light this up!</p>
 <p>This line builds an object named <code>led</code> that controls pin 25. <code>Pin.OUT</code> tells the Pico that this pin sends a signal <strong>out</strong>, to the LED. An <strong>object</strong> is a bundle of code and data with a name, so we can say what to do with it.</p>
 <h3 id="toggle-wait-repeat">Toggle, wait, repeat</h3>
 <div class="highlight"><pre><span></span><code><span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
-    <span class="n">led</span><span class="o">.</span><span class="n">toggle</span><span class="p">()</span>          <span class="c1"># switch the LED on if it's off, or off if it's on</span>
+    <span class="n">led</span><span class="o">.</span><span class="n">toggle</span><span class="p">()</span>          <span class="c1"># switch the LED on if it&#39;s off, or off if it&#39;s on</span>
     <span class="n">sleep</span><span class="p">(</span><span class="n">BLINK_DELAY</span><span class="p">)</span>
 </code></pre></div>
 <p><code>while True:</code> starts a <strong>loop</strong> (code that repeats). Because <code>True</code> is always true, the loop keeps going until you press <strong>Stop</strong>. Each time around, <code>led.toggle()</code> flips the LED to the opposite state. Then <code>sleep(BLINK_DELAY)</code> waits 0.25 seconds.</p>
 <p>The LED stays on for 0.25 seconds and off for 0.25 seconds. So one full blink takes 0.5 seconds, and you see two blinks every second.</p>
 <h3 id="if-you-have-a-pico-w">If you have a Pico W</h3>
 <p>On a Pico W (the version with Wi-Fi), the built-in LED is wired through the wireless chip. Pin 25 does not control it. The LED has a name instead of a number. Replace the <code>led = ...</code> line with this one, and keep everything else the same:</p>
-<div class="highlight"><span class="filename">Your change</span><pre><span></span><code><span class="n">led</span> <span class="o">=</span> <span class="n">Pin</span><span class="p">(</span><span class="s2">"LED"</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">OUT</span><span class="p">)</span>
+<div class="highlight"><span class="filename">Your change</span><pre><span></span><code><span class="n">led</span> <span class="o">=</span> <span class="n">Pin</span><span class="p">(</span><span class="s2">&quot;LED&quot;</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">OUT</span><span class="p">)</span>
 </code></pre></div>
 <div class="admonition warning">
 <p class="admonition-title">Heads up</p>
@@ -3402,10 +3402,10 @@ Your Pico is alive and listening! That little blink means your cable, Thonny, an
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.e71a0d61.min.js"></script>
       
         <script src="../../js/extra.js"></script>
       

@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../img/favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
     
     
       
@@ -33,7 +33,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.618322db.min.css">
       
         
         <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
@@ -68,7 +68,7 @@
   
   
 
-<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-KK3YTGXHLJ"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-KK3YTGXHLJ",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-KK3YTGXHLJ",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-HGKRQ8K7VG"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-HGKRQ8K7VG",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-HGKRQ8K7VG",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
   
     <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
   
@@ -76,19 +76,9 @@
     
     
   
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Lab 46: Binary Search Visualizer - Moving Rainbow" />
-<meta property="og:description" content="Resources for teaching computational thinking to CoderDojo Twin Cities students using LED strips.  All content licensed Creative Commons ShareAlike Attribution Noncommercial" />
-<meta property="og:image" content="https://dmccreary.github.io/moving-rainbow/assets/images/social/labs/46-binary-search-visualizer.png" />
-<meta property="og:image:type" content="image/png" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:url" content="https://dmccreary.github.io/moving-rainbow/labs/46-binary-search-visualizer/" />
-<meta property="twitter:card" content="summary_large_image" />
-<meta property="twitter:title" content="Lab 46: Binary Search Visualizer - Moving Rainbow" />
-<meta property="twitter:description" content="Resources for teaching computational thinking to CoderDojo Twin Cities students using LED strips.  All content licensed Creative Commons ShareAlike Attribution Noncommercial" />
-<meta property="twitter:image" content="https://dmccreary.github.io/moving-rainbow/assets/images/social/labs/46-binary-search-visualizer.png" />
-</head>
+  
+
+  </head>
   
   
     
@@ -2524,6 +2514,16 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -3306,9 +3306,9 @@ Pick a secret pixel number, and the strip will find it in five guesses or fewer.
 <span class="k">def</span><span class="w"> </span><span class="nf">wait_for_button</span><span class="p">():</span>
     <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
         <span class="k">if</span> <span class="n">button1</span><span class="o">.</span><span class="n">value</span><span class="p">()</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-            <span class="k">return</span> <span class="s2">"higher"</span>
+            <span class="k">return</span> <span class="s2">&quot;higher&quot;</span>
         <span class="k">if</span> <span class="n">button2</span><span class="o">.</span><span class="n">value</span><span class="p">()</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-            <span class="k">return</span> <span class="s2">"lower"</span>
+            <span class="k">return</span> <span class="s2">&quot;lower&quot;</span>
         <span class="n">sleep</span><span class="p">(</span><span class="mf">0.01</span><span class="p">)</span>
 
 
@@ -3318,7 +3318,7 @@ Pick a secret pixel number, and the strip will find it in five guesses or fewer.
 
 
 <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Think of a pixel number from 0 to"</span><span class="p">,</span> <span class="n">NUMBER_PIXELS</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Think of a pixel number from 0 to&quot;</span><span class="p">,</span> <span class="n">NUMBER_PIXELS</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
     <span class="n">sleep</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
 
     <span class="n">low</span><span class="p">,</span> <span class="n">high</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="n">NUMBER_PIXELS</span> <span class="o">-</span> <span class="mi">1</span>
@@ -3328,18 +3328,18 @@ Pick a secret pixel number, and the strip will find it in five guesses or fewer.
         <span class="n">guess</span> <span class="o">=</span> <span class="p">(</span><span class="n">low</span> <span class="o">+</span> <span class="n">high</span><span class="p">)</span> <span class="o">//</span> <span class="mi">2</span>
         <span class="n">draw_range</span><span class="p">(</span><span class="n">low</span><span class="p">,</span> <span class="n">high</span><span class="p">,</span> <span class="n">guess</span><span class="p">)</span>
         <span class="n">guesses</span> <span class="o">+=</span> <span class="mi">1</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">"Guess"</span><span class="p">,</span> <span class="n">guesses</span><span class="p">,</span> <span class="s2">"-&gt; pixel"</span><span class="p">,</span> <span class="n">guess</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Guess&quot;</span><span class="p">,</span> <span class="n">guesses</span><span class="p">,</span> <span class="s2">&quot;-&gt; pixel&quot;</span><span class="p">,</span> <span class="n">guess</span><span class="p">)</span>
 
         <span class="n">answer</span> <span class="o">=</span> <span class="n">wait_for_button</span><span class="p">()</span>
         <span class="n">wait_for_release</span><span class="p">()</span>
 
-        <span class="k">if</span> <span class="n">answer</span> <span class="o">==</span> <span class="s2">"higher"</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">answer</span> <span class="o">==</span> <span class="s2">&quot;higher&quot;</span><span class="p">:</span>
             <span class="n">low</span> <span class="o">=</span> <span class="n">guess</span> <span class="o">+</span> <span class="mi">1</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="n">high</span> <span class="o">=</span> <span class="n">guess</span>
 
     <span class="n">draw_range</span><span class="p">(</span><span class="n">low</span><span class="p">,</span> <span class="n">high</span><span class="p">,</span> <span class="n">low</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Found it! Your number was"</span><span class="p">,</span> <span class="n">low</span><span class="p">,</span> <span class="s2">"in"</span><span class="p">,</span> <span class="n">guesses</span><span class="p">,</span> <span class="s2">"guesses"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Found it! Your number was&quot;</span><span class="p">,</span> <span class="n">low</span><span class="p">,</span> <span class="s2">&quot;in&quot;</span><span class="p">,</span> <span class="n">guesses</span><span class="p">,</span> <span class="s2">&quot;guesses&quot;</span><span class="p">)</span>
 
     <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">):</span>
         <span class="n">strip</span><span class="p">[</span><span class="n">low</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">255</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
@@ -3382,9 +3382,9 @@ Pick a secret pixel number, and the strip will find it in five guesses or fewer.
 <div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">wait_for_button</span><span class="p">():</span>
     <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
         <span class="k">if</span> <span class="n">button1</span><span class="o">.</span><span class="n">value</span><span class="p">()</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-            <span class="k">return</span> <span class="s2">"higher"</span>
+            <span class="k">return</span> <span class="s2">&quot;higher&quot;</span>
         <span class="k">if</span> <span class="n">button2</span><span class="o">.</span><span class="n">value</span><span class="p">()</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-            <span class="k">return</span> <span class="s2">"lower"</span>
+            <span class="k">return</span> <span class="s2">&quot;lower&quot;</span>
         <span class="n">sleep</span><span class="p">(</span><span class="mf">0.01</span><span class="p">)</span>
 </code></pre></div>
 <p>The loop checks both buttons, then waits 0.01 seconds, then checks again. That is about 100 checks every second. Checking over and over like this is called <strong>polling</strong>. (Lab 47 uses interrupts instead.) A pressed button reads <code>0</code>. When one reads <code>0</code>, <code>return</code> sends back the word <code>"higher"</code> or <code>"lower"</code> and ends the function.</p>
@@ -3406,7 +3406,7 @@ Pick a secret pixel number, and the strip will find it in five guesses or fewer.
 <p>The first line sets <code>low</code> to 0 and <code>high</code> to 29 in one step. The guess is the middle of the range. The <code>//</code> symbol divides and drops any leftover, so <code>(0 + 29) // 2</code> is <code>14</code>. The loop <code>while low &lt; high</code> keeps going while more than one pixel is possible.</p>
 <h3 id="shrink-the-range">Shrink the range</h3>
 <p>Your answer decides which half of the range to keep.</p>
-<div class="highlight"><pre><span></span><code>        <span class="k">if</span> <span class="n">answer</span> <span class="o">==</span> <span class="s2">"higher"</span><span class="p">:</span>
+<div class="highlight"><pre><span></span><code>        <span class="k">if</span> <span class="n">answer</span> <span class="o">==</span> <span class="s2">&quot;higher&quot;</span><span class="p">:</span>
             <span class="n">low</span> <span class="o">=</span> <span class="n">guess</span> <span class="o">+</span> <span class="mi">1</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="n">high</span> <span class="o">=</span> <span class="n">guess</span>
@@ -3468,7 +3468,7 @@ Pick a secret pixel number, and the strip will find it in five guesses or fewer.
 <h3 id="found-it">Found it</h3>
 <p>When the loop ends, only one pixel is left. The program shows it and prints a message.</p>
 <div class="highlight"><pre><span></span><code>    <span class="n">draw_range</span><span class="p">(</span><span class="n">low</span><span class="p">,</span> <span class="n">high</span><span class="p">,</span> <span class="n">low</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Found it! Your number was"</span><span class="p">,</span> <span class="n">low</span><span class="p">,</span> <span class="s2">"in"</span><span class="p">,</span> <span class="n">guesses</span><span class="p">,</span> <span class="s2">"guesses"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Found it! Your number was&quot;</span><span class="p">,</span> <span class="n">low</span><span class="p">,</span> <span class="s2">&quot;in&quot;</span><span class="p">,</span> <span class="n">guesses</span><span class="p">,</span> <span class="s2">&quot;guesses&quot;</span><span class="p">)</span>
 </code></pre></div>
 <p>Then the found pixel flashes green.</p>
 <div class="highlight"><pre><span></span><code>    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">):</span>
@@ -3596,10 +3596,10 @@ You built one of the most famous recipes in computer science, and you can play i
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.e71a0d61.min.js"></script>
       
         <script src="../../js/extra.js"></script>
       

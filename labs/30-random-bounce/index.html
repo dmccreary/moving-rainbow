@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../img/favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
     
     
       
@@ -33,7 +33,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.618322db.min.css">
       
         
         <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
@@ -68,7 +68,7 @@
   
   
 
-<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-KK3YTGXHLJ"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-KK3YTGXHLJ",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-KK3YTGXHLJ",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-HGKRQ8K7VG"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-HGKRQ8K7VG",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-HGKRQ8K7VG",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
   
     <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
   
@@ -76,19 +76,9 @@
     
     
   
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Lab 30: Random Bounce - Moving Rainbow" />
-<meta property="og:description" content="Resources for teaching computational thinking to CoderDojo Twin Cities students using LED strips.  All content licensed Creative Commons ShareAlike Attribution Noncommercial" />
-<meta property="og:image" content="https://dmccreary.github.io/moving-rainbow/assets/images/social/labs/30-random-bounce.png" />
-<meta property="og:image:type" content="image/png" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:url" content="https://dmccreary.github.io/moving-rainbow/labs/30-random-bounce/" />
-<meta property="twitter:card" content="summary_large_image" />
-<meta property="twitter:title" content="Lab 30: Random Bounce - Moving Rainbow" />
-<meta property="twitter:description" content="Resources for teaching computational thinking to CoderDojo Twin Cities students using LED strips.  All content licensed Creative Commons ShareAlike Attribution Noncommercial" />
-<meta property="twitter:image" content="https://dmccreary.github.io/moving-rainbow/assets/images/social/labs/30-random-bounce.png" />
-</head>
+  
+
+  </head>
   
   
     
@@ -2530,6 +2520,16 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -3330,7 +3330,7 @@ Six dots are about to wander along your strip, each with its own color and direc
     <span class="nb">dir</span> <span class="o">=</span> <span class="n">randint</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">)</span>
     <span class="k">if</span> <span class="nb">dir</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
         <span class="nb">dir</span> <span class="o">=</span> <span class="o">-</span><span class="mi">1</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">'adding pixel at'</span><span class="p">,</span> <span class="n">random_index</span><span class="p">,</span> <span class="s1">'moving'</span><span class="p">,</span> <span class="nb">dir</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;adding pixel at&#39;</span><span class="p">,</span> <span class="n">random_index</span><span class="p">,</span> <span class="s1">&#39;moving&#39;</span><span class="p">,</span> <span class="nb">dir</span><span class="p">)</span>
     <span class="c1"># must be a list since tuple is non-mutable</span>
     <span class="n">my_list</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">list</span><span class="p">((</span><span class="n">random_index</span><span class="p">,</span> <span class="nb">dir</span><span class="p">,</span> <span class="n">color</span><span class="p">)))</span>
 
@@ -3341,7 +3341,7 @@ Six dots are about to wander along your strip, each with its own color and direc
 
 <span class="k">def</span><span class="w"> </span><span class="nf">display_pixels</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">):</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">)):</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s1">'displaying'</span><span class="p">,</span> <span class="n">pixel_list</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;displaying&#39;</span><span class="p">,</span> <span class="n">pixel_list</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
         <span class="n">display_pixel</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">update_pixel</span><span class="p">(</span><span class="nb">id</span><span class="p">):</span>
@@ -3358,7 +3358,7 @@ Six dots are about to wander along your strip, each with its own color and direc
 <span class="n">add_pixel</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">yellow</span><span class="p">)</span>
 <span class="n">add_pixel</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">cyan</span><span class="p">)</span>
 <span class="n">add_pixel</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">purple</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">'found '</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">),</span> <span class="s1">'items in pixel list'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;found &#39;</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">),</span> <span class="s1">&#39;items in pixel list&#39;</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">)</span>
 <span class="n">counter</span> <span class="o">=</span> <span class="mi">0</span>
 <span class="n">clear</span><span class="p">()</span>
@@ -3368,7 +3368,7 @@ Six dots are about to wander along your strip, each with its own color and direc
     <span class="n">display_pixels</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">)</span>
     <span class="c1"># update positions</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">)):</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s1">'current pixel'</span><span class="p">,</span> <span class="n">pixel_list</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;current pixel&#39;</span><span class="p">,</span> <span class="n">pixel_list</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
         <span class="k">if</span> <span class="n">pixel_list</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
             <span class="n">new_index</span> <span class="o">=</span> <span class="n">pixel_list</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="mi">1</span>
             <span class="k">if</span> <span class="n">new_index</span> <span class="o">&gt;</span> <span class="n">NUMBER_PIXELS</span> <span class="o">-</span> <span class="mi">1</span><span class="p">:</span>
@@ -3430,7 +3430,7 @@ Six dots are about to wander along your strip, each with its own color and direc
     <span class="nb">dir</span> <span class="o">=</span> <span class="n">randint</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">)</span>
     <span class="k">if</span> <span class="nb">dir</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
         <span class="nb">dir</span> <span class="o">=</span> <span class="o">-</span><span class="mi">1</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">'adding pixel at'</span><span class="p">,</span> <span class="n">random_index</span><span class="p">,</span> <span class="s1">'moving'</span><span class="p">,</span> <span class="nb">dir</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;adding pixel at&#39;</span><span class="p">,</span> <span class="n">random_index</span><span class="p">,</span> <span class="s1">&#39;moving&#39;</span><span class="p">,</span> <span class="nb">dir</span><span class="p">)</span>
     <span class="c1"># must be a list since tuple is non-mutable</span>
     <span class="n">my_list</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">list</span><span class="p">((</span><span class="n">random_index</span><span class="p">,</span> <span class="nb">dir</span><span class="p">,</span> <span class="n">color</span><span class="p">)))</span>
 </code></pre></div>
@@ -3460,7 +3460,7 @@ Six dots are about to wander along your strip, each with its own color and direc
 <p>This function draws one dot. Its parameter <code>id</code> is one inner list, so <code>id[0]</code> is the position and <code>id[2]</code> is the color. The <code>if</code> line skips any position past the end of the strip. That is how the third dot, at position 30, stays hidden on the first step.</p>
 <div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">display_pixels</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">):</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">)):</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s1">'displaying'</span><span class="p">,</span> <span class="n">pixel_list</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;displaying&#39;</span><span class="p">,</span> <span class="n">pixel_list</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
         <span class="n">display_pixel</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
 </code></pre></div>
 <p>This function draws all of the dots. The <code>len()</code> function counts the items in a list, so <code>len(pixel_list)</code> is 6. The loop also prints each dot to the Shell.</p>
@@ -3470,7 +3470,7 @@ Six dots are about to wander along your strip, each with its own color and direc
     <span class="n">display_pixels</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">)</span>
     <span class="c1"># update positions</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">pixel_list</span><span class="p">)):</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s1">'current pixel'</span><span class="p">,</span> <span class="n">pixel_list</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;current pixel&#39;</span><span class="p">,</span> <span class="n">pixel_list</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
         <span class="o">...</span>
     <span class="n">sleep</span><span class="p">(</span><span class="mf">.1</span><span class="p">)</span>
 </code></pre></div>
@@ -3643,10 +3643,10 @@ You tracked six dots with one list of lists, and you found the puzzles by tracin
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.e71a0d61.min.js"></script>
       
         <script src="../../js/extra.js"></script>
       

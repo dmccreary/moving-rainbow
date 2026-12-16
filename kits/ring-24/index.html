@@ -1,0 +1,4601 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Make a ring of 24 color lights spin, glow and play with 27 beginner programs on a Raspberry Pi Pico and two buttons.">
+      
+      
+        <meta name="author" content="Dan McCreary">
+      
+      
+        <link rel="canonical" href="https://dmccreary.github.io/moving-rainbow/kits/ring-24/">
+      
+      
+        <link rel="prev" href="../halloween-60-button/20-main-template/">
+      
+      
+        <link rel="next" href="01-blink-onboard-led/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Ring 24 Kit - Moving Rainbow</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="../../css/mascot.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-HGKRQ8K7VG"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-HGKRQ8K7VG",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-HGKRQ8K7VG",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+  
+  
+    
+    
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ring 24 Kit">
+    <meta property="og:description" content="Make a ring of 24 color lights spin, glow and play with 27 beginner programs on a Raspberry Pi Pico and two buttons.">
+    <meta property="og:image" content="https://dmccreary.github.io/moving-rainbow/kits/ring-24/img/10-spinning-rainbow.png">
+    <meta property="og:url" content="https://dmccreary.github.io/moving-rainbow/kits/ring-24/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ring 24 Kit">
+    <meta name="twitter:description" content="Make a ring of 24 color lights spin, glow and play with 27 beginner programs on a Raspberry Pi Pico and two buttons.">
+    <meta name="twitter:image" content="https://dmccreary.github.io/moving-rainbow/kits/ring-24/img/10-spinning-rainbow.png">
+  
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="#642580" data-md-color-accent="#41BAC1">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ring-24-kit-make-a-circle-of-light-spin-glow-and-play" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Moving Rainbow" class="md-header__button md-logo" aria-label="Moving Rainbow" data-md-component="logo">
+      
+  <img src="../../img/mascot/welcome.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Moving Rainbow
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Ring 24 Kit
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/dmccreary/moving-rainbow" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Moving Rainbow" class="md-nav__button md-logo" aria-label="Moving Rainbow" data-md-component="logo">
+      
+  <img src="../../img/mascot/welcome.png" alt="logo">
+
+    </a>
+    Moving Rainbow
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/dmccreary/moving-rainbow" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About this Project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../course-description/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Course Description
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../concept-sequence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concept Sequence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../chapters/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapters
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../getting-started/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../labs/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hands on Labs
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../additional-labs/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Additional Labs
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../led-noodles/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LED Noodles
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../sims/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MicroSims
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Project Kits
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_10" id="__nav_10_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Project Kits
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../moving-rainbow-base/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Base Moving Rainbow Kit
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../8x8-neopixel-matrix/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8x8 NeoPixel Matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cylon-pumpkin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cylon Pumpkin
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../rotary-spinner-box/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rotary Spinner Box
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../two-knobs-and-button/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Two Knobs and Button Kit
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../two-rows/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Two Rows Kit
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../16x16-matrix-accel/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tilt-a-Rainbow Kit
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../8x8-matrix-accel/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tilt-a-Rainbow Mini Kit
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../solar-powered-led-nightlight/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Solar Powered Nightlight
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../holiday-hats/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Holiday Hats
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../halloween/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Halloween Patterns
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../halloween-60-button/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Halloween Costume Kit
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10_14" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="./" class="md-nav__link md-nav__link--active">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ring 24 Kit
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link md-nav__link--active" for="__nav_10_14" id="__nav_10_14_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_10_14_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_10_14">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Ring 24 Kit
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="01-blink-onboard-led/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 1: Blink the Onboard LED
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="02-first-pixel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 2: First Pixel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="03-clock-positions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 3: Clock Positions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="04-button-test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 4: Button Test
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="05-spin-dot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 5: Spin a Dot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="06-comet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 6: Comet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="07-two-comets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 7: Two Comets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="08-meet-and-flash/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 8: Meet and Flash
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="09-color-wheel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 9: Color Wheel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="10-spinning-rainbow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 10: Spinning Rainbow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="11-pinwheel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 11: Pinwheel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="12-loading-spinner/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 12: Loading Spinner
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="13-breathing-halo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 13: Breathing Halo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="14-sine-wave/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 14: Sine Wave
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="15-ripple/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 15: Ripples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="16-radar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 16: Radar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="17-planets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 17: Planets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="18-pendulum/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 18: Pendulum
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="19-water-level/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 19: Water Level
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="20-ring-of-fire/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 20: Ring of Fire
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="21-ring-automaton/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 21: Ring Automaton
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="22-button-dial/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 22: Button Dial
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="23-speed-and-direction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 23: Speed and Direction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="24-ring-clock/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 24: Ring Clock
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="25-prize-wheel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 25: Prize Wheel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="26-cyclone-game/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 26: Cyclone Game
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="27-main-template/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 27: Main Template
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../rgb-knobs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RGB Knobs Kit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../jakes-fire/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jake's Fire
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../led-dimmer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LED Dimmer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-nightlight/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Analog Nightlight
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../led-noodle-nightlight/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LED Noodle Nightlight
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../digital-nightlight/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Digital Nightlight
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../signs/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Signs
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../teachers-guide/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Teachers Guide
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../prompts/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GenAI Prompts
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../challenges/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Challenges
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../challenges-v2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Challenges v2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../skills/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Moving Rainbow Skill
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../stories/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stories
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../learning-graph/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Learning Graph
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    License
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../resources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../how-we-built-this-site/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How we built this site
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-you-will-learn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What You Will Learn
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lesson-at-a-glance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lesson at a Glance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#meet-your-parts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Meet Your Parts
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Meet Your Parts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-a-ring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why a Ring?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-the-pixels-are-numbered" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How the Pixels Are Numbered
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parts-you-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parts You Need
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-1-wire-the-ring-and-the-buttons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Wire the Ring and the Buttons
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-2-put-the-code-on-the-pico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Put the Code on the Pico
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-3-test-each-part" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Test Each Part
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-4-watch-the-patterns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 4: Watch the Patterns
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-5-make-it-stand-alone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 5: Make It Stand Alone
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-6-math-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 6: Math Time
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-7-how-the-code-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 7: How the Code Works
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Step 7: How the Code Works">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#piece-1-turning-the-brightness-down" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Piece 1: Turning the Brightness Down
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#piece-2-counting-around-the-circle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Piece 2: Counting Around the Circle
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#piece-3-a-color-for-every-angle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Piece 3: A Color for Every Angle
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#piece-4-one-step-at-a-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Piece 4: One Step at a Time
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-8-change-a-setting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 8: Change a Setting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#challenges" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenges
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#check-your-understanding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check Your Understanding
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#words-to-know" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Words to Know
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#for-teachers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        For Teachers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="For Teachers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#two-period-plan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Two-Period Plan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#before-class" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before Class
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#common-trouble-spots" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Trouble Spots
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#check-for-understanding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check for Understanding
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#source-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Source Code
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        References
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Project Kits
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="./" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Ring 24 Kit
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/dmccreary/moving-rainbow/edit/master/docs/kits/ring-24/index.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="ring-24-kit-make-a-circle-of-light-spin-glow-and-play">Ring 24 Kit: Make a Circle of Light Spin, Glow and Play</h1>
+<p><img alt="A ring of 24 lights showing a full rainbow: red at the top, then yellow, green, blue and purple going around clockwise" src="img/10-spinning-rainbow.png" width="360" /></p>
+<p><em>A ring of 24 color lights, a Raspberry Pi Pico and two buttons. This picture was drawn by a ring simulator on a computer, so your real ring may look a little different.</em></p>
+<div class="admonition mascot-welcome">
+<p class="admonition-title">Welcome to the Ring 24 Kit</p>
+<p><img alt="Pixel waving welcome" class="mascot-admonition-img" src="../../img/mascot/welcome.png" />
+A ring of lights has no ends, so it's perfect for spinners, clocks, planets and games. You'll run 27 programs, from one blinking light to a prize wheel. Let's light this up!</p>
+</div>
+<h2 id="what-you-will-learn">What You Will Learn</h2>
+<p>After this lesson you will be able to:</p>
+<ol>
+<li>Wire a ring of lights and two buttons to a Raspberry Pi Pico.</li>
+<li>Test each part on its own before you put them together.</li>
+<li>Use the <strong>remainder</strong> (<code>%</code>) to make a light wrap from the last pixel back to the first.</li>
+<li>Turn a clock position or an angle into a pixel number.</li>
+<li>Read a short program and explain what it does.</li>
+<li>Change one setting and predict what will happen.</li>
+<li>Put many patterns into one program that you switch with buttons.</li>
+</ol>
+<h2 id="lesson-at-a-glance">Lesson at a Glance</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Grade level</td>
+<td>6th grade (about age 11)</td>
+</tr>
+<tr>
+<td>Time needed</td>
+<td>About 90 minutes for Steps 1 to 6. Two 45-minute periods works well</td>
+</tr>
+<tr>
+<td>Difficulty</td>
+<td>Beginner</td>
+</tr>
+<tr>
+<td>The big idea</td>
+<td>A circle has no ends, so the math of going around (remainders, angles, clock faces) shows up as light you can see</td>
+</tr>
+<tr>
+<td>You should already know</td>
+<td>How to run a program in Thonny. See <a href="../../chapters/05-raspberry-pi-pico-hardware/">Chapter 5: Pico Hardware</a></td>
+</tr>
+<tr>
+<td>New ideas in this lesson</td>
+<td>pixel numbers, remainder (<code>%</code>), clock positions, angles, color wheel, brightness, interrupts</td>
+</tr>
+<tr>
+<td>Help you need</td>
+<td>A grown-up helper for the upload step</td>
+</tr>
+</tbody>
+</table>
+<h2 id="meet-your-parts">Meet Your Parts</h2>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>What it does</th>
+<th>Think of it like</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Raspberry Pi Pico</td>
+<td>A tiny computer that runs your MicroPython programs</td>
+<td>The brain of the kit</td>
+</tr>
+<tr>
+<td>24-pixel NeoPixel ring</td>
+<td>24 color lights in a circle. Each light is a <strong>pixel</strong> (one dot of light that can be any color)</td>
+<td>A clock face made of lights</td>
+</tr>
+<tr>
+<td>Two push buttons</td>
+<td>Each one connects a Pico pin to ground while you hold it down</td>
+<td>A doorbell: it only counts while you press it</td>
+</tr>
+<tr>
+<td>Jumper wires</td>
+<td>Carry power and signals between the parts</td>
+<td>Roads between towns</td>
+</tr>
+<tr>
+<td>USB cable</td>
+<td><strong>USB</strong> (Universal Serial Bus) brings power from the computer and carries your code</td>
+<td>A power cord and a mail truck in one</td>
+</tr>
+</tbody>
+</table>
+<h3 id="why-a-ring">Why a Ring?</h3>
+<p>A strip of lights has a start and an end. When a moving dot gets to the end, your code has to decide what to do. A ring is different. Pixel 23 sits right next to pixel 0, so a dot can keep going around forever.</p>
+<p>That one change makes a lot of new patterns possible. A ring can be a clock, a radar screen, a prize wheel or a planet's orbit. It also turns math into something you can watch. Simple division tells you exactly which light turns on.</p>
+<h3 id="how-the-pixels-are-numbered">How the Pixels Are Numbered</h3>
+<p>The pixels are numbered 0 to 23, going clockwise. On this kit, pixel 0 sits at about 1:30 on a clock face. So the pixel at 12 o'clock is number 21.</p>
+<p>That number is saved in <code>config.py</code> as <code>TOP_PIXEL</code>. Many labs count <strong>positions</strong> (steps clockwise from the top) instead of pixel numbers. Position 0 is 12 o'clock, 6 is 3 o'clock, 12 is 6 o'clock and 18 is 9 o'clock.</p>
+<h2 id="parts-you-need">Parts You Need</h2>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Raspberry Pi Pico</td>
+<td>With headers, so it can sit in a breadboard</td>
+</tr>
+<tr>
+<td>24-pixel WS2812B ring</td>
+<td>Any ring sold as "NeoPixel" or "WS2812B" with 24 pixels works</td>
+</tr>
+<tr>
+<td>Two push buttons</td>
+<td>The small four-legged kind that fits across the middle of a breadboard</td>
+</tr>
+<tr>
+<td>Breadboard</td>
+<td>A half-size board is big enough</td>
+</tr>
+<tr>
+<td>Jumper wires</td>
+<td>Male-to-male for the breadboard; male-to-female if your ring has pins instead of wires</td>
+</tr>
+<tr>
+<td>USB cable</td>
+<td>One that carries data. Some cables only charge</td>
+</tr>
+</tbody>
+</table>
+<h2 id="step-1-wire-the-ring-and-the-buttons">Step 1: Wire the Ring and the Buttons</h2>
+<p>The Pico has pin numbers printed next to each pin. Names like <strong>GP0</strong> mean "general purpose pin 0", a pin your code can control. <strong>VBUS</strong> is the 5 volts that comes in on the USB cable. <strong>GND</strong> (ground) is the shared return path for every part.</p>
+<div class="admonition mascot-tip">
+<p class="admonition-title">Pixel's Tip</p>
+<p><img alt="Pixel giving a tip" class="mascot-admonition-img" src="../../img/mascot/tip.png" />
+Pin 1 is the corner pin next to the USB plug. Count down that side to pin 20, then come back up the other side from pin 21 to pin 40.</p>
+</div>
+<ol>
+<li>Unplug the Pico from the USB cable. Never wire a board that has power.</li>
+<li>Push the Pico into the breadboard so it sits across the middle gap.</li>
+<li>Connect the ring's <strong>DI</strong> pad (data in, sometimes printed DIN) to Pico <strong>pin 1 (GP0)</strong>.</li>
+<li>Connect the ring's <strong>5V</strong> pad to Pico <strong>pin 40 (VBUS)</strong>.</li>
+<li>Connect the ring's <strong>GND</strong> pad to Pico <strong>pin 38 (GND)</strong>.</li>
+<li>Connect Pico <strong>pin 18 (GND)</strong> to the blue ground rail on the edge of the breadboard.</li>
+<li>Push Button 1 across the middle gap. Wire one leg to Pico <strong>pin 20 (GP15)</strong> and the other leg to the ground rail.</li>
+<li>Push Button 2 across the middle gap. Wire one leg to Pico <strong>pin 19 (GP14)</strong> and the other leg to the ground rail.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>From</th>
+<th>Pico pin</th>
+<th>Pico name</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ring DI</td>
+<td>1</td>
+<td>GP0</td>
+<td>Sends the colors to the ring</td>
+</tr>
+<tr>
+<td>Ring 5V</td>
+<td>40</td>
+<td>VBUS</td>
+<td>Power for the ring, straight from USB</td>
+</tr>
+<tr>
+<td>Ring GND</td>
+<td>38</td>
+<td>GND</td>
+<td>The shared return path</td>
+</tr>
+<tr>
+<td>Button 1</td>
+<td>20</td>
+<td>GP15</td>
+<td>The Pico reads Button 1 here</td>
+</tr>
+<tr>
+<td>Button 2</td>
+<td>19</td>
+<td>GP14</td>
+<td>The Pico reads Button 2 here</td>
+</tr>
+<tr>
+<td>Ground rail</td>
+<td>18</td>
+<td>GND</td>
+<td>Both buttons' other legs go here</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Wiring diagram: the Pico's VBUS pin feeds the ring's V5 pin along a red wire at the top, GP0 goes to the ring's DIN along an amber wire, GP14 and GP15 each go through a button to a black ground rail along the bottom, and the Pico's GND and the ring's GND also join that rail" src="img/circuit-diagram.png" /></p>
+<p>Follow the colors: <strong>red</strong> wires carry <em>power</em>, <strong>amber</strong> wires carry <em>data and button signals</em>, and <strong>black</strong> wires are <em>ground</em>. A dot means two wires are connected.</p>
+<p>The buttons need no extra parts. The code turns on the Pico's <strong>pull-up resistor</strong>. It's a part inside the chip that holds the pin at 1, like a spring holding a door shut. The pin reads 1 when the button is up and 0 while you press it.</p>
+<div class="admonition mascot-warning">
+<p class="admonition-title">Watch Out!</p>
+<p><img alt="Pixel holding up both hands" class="mascot-admonition-img" src="../../img/mascot/warning.png" />
+Your ring has two data pads: <strong>DI</strong> (data in) and <strong>DO</strong> (data out). The Pico must connect to <strong>DI</strong>. If nothing lights up, check this pad first.</p>
+</div>
+<h2 id="step-2-put-the-code-on-the-pico">Step 2: Put the Code on the Pico</h2>
+<p>To <strong>upload</strong> means to copy files from your computer onto the Pico. A grown-up helper can run the upload script from the kit folder. Close Thonny first, because only one program can use the Pico at a time.</p>
+<div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>src/kits/ring-24<span class="w">      </span><span class="c1"># go to the kit folder</span>
+./upload-code.sh<span class="w">         </span><span class="c1"># copy config.py and all 27 labs onto the Pico</span>
+</code></pre></div>
+<p>The script copies 28 files: <code>config.py</code> plus the 27 numbered labs. It skips <code>circuit-diagram.py</code>, which draws the wiring picture on a computer. You can also open each lab in Thonny and save it to the Pico with the same name.</p>
+<h2 id="step-3-test-each-part">Step 3: Test Each Part</h2>
+<p>Test one part at a time. If something fails later, you'll already know which parts are fine.</p>
+<p>Run <a href="01-blink-onboard-led/">Lab 1: Blink the Onboard LED</a>. It needs no wiring at all.</p>
+<p><strong>Checkpoint 1:</strong> Does the small green light next to the USB plug blink?</p>
+<p>Run <a href="02-first-pixel/">Lab 2: First Pixel</a>. Pixel 0 blinks red and pixel 1 stays green.</p>
+<p><img alt="The ring with one red light at about half past one and a green light just clockwise of it" src="img/02-first-pixel.png" width="240" /></p>
+<p><strong>Checkpoint 2:</strong> Is the red light at about 1:30, with the green one just after it going clockwise? Then the ring is wired right, and you know which way the numbers go.</p>
+<p>Run <a href="03-clock-positions/">Lab 3: Clock Positions</a>. It marks 12, 3, 6 and 9 o'clock and prints this in the Shell:</p>
+<div class="highlight"><pre><span></span><code>12 o&#39;clock is pixel 21
+ 3 o&#39;clock is pixel 3
+ 6 o&#39;clock is pixel 9
+ 9 o&#39;clock is pixel 15
+</code></pre></div>
+<p><img alt="The ring with red at the top, green on the right, blue at the bottom and yellow on the left" src="img/03-clock-positions.png" width="240" /></p>
+<p><strong>Checkpoint 3:</strong> Is red at the top? If your ring is turned a different way, change <code>TOP_PIXEL</code> in <code>config.py</code> until it is (see Step 8).</p>
+<p>Run <a href="04-button-test/">Lab 4: Button Test</a>. Hold Button 1 and the right half of the ring turns blue. Hold Button 2 and the left half turns yellow. The Shell prints a line each time a button changes, like this one for pressing Button 1:</p>
+<div class="highlight"><pre><span></span><code>Button 1: 0  Button 2: 1
+</code></pre></div>
+<p><strong>Checkpoint 4:</strong> Does each button light its own half? A 0 means pressed and a 1 means up.</p>
+<h2 id="step-4-watch-the-patterns">Step 4: Watch the Patterns</h2>
+<p>Now work through the labs in order. Each one adds one new idea, and each lab page explains its code.</p>
+<p><img alt="A grid of 26 rings, one for each of Labs 2 to 27, each showing one moment of that lab's pattern: dots, comets, rainbows, pinwheels, waves, a clock and a prize wheel" src="img/all-patterns.png" /></p>
+<p><em>One moment from each lab, drawn by a ring simulator. On the real ring, every one of them moves.</em></p>
+<table>
+<thead>
+<tr>
+<th>Labs</th>
+<th>Section</th>
+<th>What you'll make</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 to 4</td>
+<td>First steps</td>
+<td>Test the Pico, the ring and the buttons</td>
+</tr>
+<tr>
+<td>5 to 8</td>
+<td>Going around</td>
+<td><a href="05-spin-dot/">A spinning dot</a>, <a href="06-comet/">a comet</a>, <a href="07-two-comets/">two comets</a> and <a href="08-meet-and-flash/">dots that meet</a></td>
+</tr>
+<tr>
+<td>9 to 13</td>
+<td>Color</td>
+<td><a href="09-color-wheel/">A color wheel</a>, <a href="10-spinning-rainbow/">a spinning rainbow</a>, <a href="11-pinwheel/">a pinwheel</a>, <a href="12-loading-spinner/">a loading spinner</a> and <a href="13-breathing-halo/">a breathing halo</a></td>
+</tr>
+<tr>
+<td>14 to 21</td>
+<td>Math and motion</td>
+<td><a href="14-sine-wave/">Sine waves</a>, <a href="15-ripple/">ripples</a>, <a href="16-radar/">radar</a>, <a href="17-planets/">planets</a>, <a href="18-pendulum/">a pendulum</a>, <a href="19-water-level/">water</a>, <a href="20-ring-of-fire/">fire</a> and <a href="21-ring-automaton/">a cellular automaton</a></td>
+</tr>
+<tr>
+<td>22 to 24</td>
+<td>Buttons</td>
+<td><a href="22-button-dial/">A dial</a>, <a href="23-speed-and-direction/">speed and direction</a> and <a href="24-ring-clock/">a clock</a></td>
+</tr>
+<tr>
+<td>25 to 26</td>
+<td>Games</td>
+<td><a href="25-prize-wheel/">A prize wheel</a> and <a href="26-cyclone-game/">the Cyclone game</a></td>
+</tr>
+<tr>
+<td>27</td>
+<td>Put it together</td>
+<td><a href="27-main-template/">All the patterns in one program</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="step-5-make-it-stand-alone">Step 5: Make It Stand Alone</h2>
+<p>The Pico runs a file named <code>main.py</code> by itself whenever it gets power. Lab 27 holds 16 patterns from Labs 5 to 21. Button 1 picks the next one, and Button 2 goes back.</p>
+<ol>
+<li>Stop any program that is running in Thonny.</li>
+<li>Close Thonny.</li>
+<li>
+<p>Save Lab 27 on the Pico with the name <code>main.py</code>:</p>
+<div class="highlight"><pre><span></span><code>mpremote<span class="w"> </span>cp<span class="w"> </span><span class="m">27</span>-main-template.py<span class="w"> </span>:main.py<span class="w">    </span><span class="c1"># the colon means &quot;on the Pico&quot;</span>
+</code></pre></div>
+</li>
+<li>
+<p>Unplug the USB cable.</p>
+</li>
+<li>Plug the Pico into a phone charger.</li>
+<li>Watch the light show start by itself.</li>
+</ol>
+<h2 id="step-6-math-time">Step 6: Math Time</h2>
+<p>The ring turns math into light. Make a prediction before you run each program, then check it.</p>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Your prediction</th>
+<th>What happens</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>In Lab 5, what pixel comes after 23?</td>
+<td></td>
+<td>Pixel 0</td>
+<td><code>24 % 24</code> is 0. The remainder wraps the dot around</td>
+</tr>
+<tr>
+<td>How many degrees apart are two neighbor pixels?</td>
+<td></td>
+<td>15 degrees</td>
+<td>360 degrees ÷ 24 pixels = 15</td>
+</tr>
+<tr>
+<td>In Lab 11, can a pinwheel have 8 blades?</td>
+<td></td>
+<td>It shows a seam</td>
+<td>8 blades plus 8 gaps make 16 parts, and 24 does not divide evenly by 16</td>
+</tr>
+<tr>
+<td>In Lab 3, which pixel is at 3 o'clock?</td>
+<td></td>
+<td>Pixel 3</td>
+<td>Position 6 plus <code>TOP_PIXEL</code> 21 is 27, and <code>27 % 24</code> is 3</td>
+</tr>
+</tbody>
+</table>
+<h2 id="step-7-how-the-code-works">Step 7: How the Code Works</h2>
+<div class="admonition mascot-encourage">
+<p class="admonition-title">You Can Do This!</p>
+<p><img alt="Pixel giving a big thumbs-up" class="mascot-admonition-img" src="../../img/mascot/encouraging.png" />
+Reading code is like learning a new language. It feels slow at first, and that's normal. We'll take it one small piece at a time.</p>
+</div>
+<h3 id="piece-1-turning-the-brightness-down">Piece 1: Turning the Brightness Down</h3>
+<p>Every lab has this small <strong>function</strong> (a named block of code you can use again and again):</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># return a color scaled by a number from 0.0 (off) to 1.0 (full),</span>
+<span class="c1"># and also by BRIGHTNESS so the ring is comfortable to look at</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">fade</span><span class="p">(</span><span class="n">color</span><span class="p">,</span> <span class="n">amount</span><span class="p">):</span>
+    <span class="n">scale</span> <span class="o">=</span> <span class="n">amount</span> <span class="o">*</span> <span class="n">BRIGHTNESS</span>      <span class="c1"># BRIGHTNESS is 0.25 in config.py</span>
+    <span class="k">return</span> <span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">color</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="n">scale</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">color</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">*</span> <span class="n">scale</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">color</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">*</span> <span class="n">scale</span><span class="p">))</span>
+</code></pre></div>
+<p>A color is three numbers: red, green and blue, each from 0 to 255. <code>fade((255, 0, 0), 1)</code> gives back <code>(63, 0, 0)</code>, because 255 × 0.25 is 63.75 and <code>int()</code> drops the part after the decimal point.</p>
+<p>Why turn it down? Each pixel holds three tiny lights. At full power, each one uses about 20 milliamps (mA, a small amount of electric current):</p>
+<div class="arithmatex">\[
+24 \times 3 \times 20 \text{ mA} = 1440 \text{ mA}
+\]</div>
+<p>A USB port gives about 500 mA. At a quarter of the brightness, the brightest lab (Lab 13) uses only about 240 mA.</p>
+<h3 id="piece-2-counting-around-the-circle">Piece 2: Counting Around the Circle</h3>
+<div class="highlight"><pre><span></span><code><span class="c1"># turn a position counted clockwise from the top into a pixel number</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">pixel_at</span><span class="p">(</span><span class="n">position</span><span class="p">):</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">TOP_PIXEL</span> <span class="o">+</span> <span class="n">position</span><span class="p">)</span> <span class="o">%</span> <span class="n">NUMBER_PIXELS</span>
+</code></pre></div>
+<p>The <code>%</code> sign gives the <strong>remainder</strong>, what is left over after you divide. Here is position 6 (3 o'clock) worked out:</p>
+<ol>
+<li><code>TOP_PIXEL + position</code> is 21 + 6 = 27.</li>
+<li>27 ÷ 24 is 1, with 3 left over.</li>
+<li>So <code>27 % 24</code> is 3, and pixel 3 lights up.</li>
+</ol>
+<div class="admonition mascot-thinking">
+<p class="admonition-title">Pixel Thinks...</p>
+<p><img alt="Pixel thinking" class="mascot-admonition-img" src="../../img/mascot/thinking.png" />
+The remainder is the secret of every ring pattern. However big the number gets, <code>% 24</code> always gives back a pixel from 0 to 23. It even works going backward: <code>-1 % 24</code> is 23.</p>
+</div>
+<h3 id="piece-3-a-color-for-every-angle">Piece 3: A Color for Every Angle</h3>
+<p>Lab 9 gives each position its own color, all the way around the wheel:</p>
+<div class="highlight"><pre><span></span><code><span class="k">for</span> <span class="n">position</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">NUMBER_PIXELS</span><span class="p">):</span>
+    <span class="n">angle</span> <span class="o">=</span> <span class="n">position</span> <span class="o">*</span> <span class="mi">360</span> <span class="o">//</span> <span class="n">NUMBER_PIXELS</span>       <span class="c1"># 0, 15, 30 ... 345 degrees</span>
+    <span class="n">color</span> <span class="o">=</span> <span class="n">wheel</span><span class="p">(</span><span class="n">position</span> <span class="o">*</span> <span class="mi">256</span> <span class="o">//</span> <span class="n">NUMBER_PIXELS</span><span class="p">)</span>  <span class="c1"># 0 to 255 picks a color</span>
+    <span class="n">strip</span><span class="p">[</span><span class="n">pixel_at</span><span class="p">(</span><span class="n">position</span><span class="p">)]</span> <span class="o">=</span> <span class="n">fade</span><span class="p">(</span><span class="n">color</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="n">strip</span><span class="o">.</span><span class="n">write</span><span class="p">()</span>                                      <span class="c1"># show all 24 colors at once</span>
+</code></pre></div>
+<p><code>wheel()</code> turns a number from 0 to 255 into a color: red, then green, then blue, then back to red. Position 0 gets 0 (red). Position 6 (3 o'clock) gets 6 × 256 ÷ 24 = 64, which the Shell shows as <code>(63, 192, 0)</code>, a yellow-green.</p>
+<h3 id="piece-4-one-step-at-a-time">Piece 4: One Step at a Time</h3>
+<p>Lab 27 holds 16 patterns. Each one is a draw function that sets the colors for one step and then stops:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Lab 05: one dot goes around</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">draw_spin_dot</span><span class="p">(</span><span class="n">step</span><span class="p">):</span>
+    <span class="n">strip</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="n">off</span><span class="p">)</span>                            <span class="c1"># clear every pixel in memory</span>
+    <span class="n">strip</span><span class="p">[</span><span class="n">step</span> <span class="o">%</span> <span class="n">NUMBER_PIXELS</span><span class="p">]</span> <span class="o">=</span> <span class="n">fade</span><span class="p">(</span><span class="n">red</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="c1"># light just one</span>
+</code></pre></div>
+<p>The main loop calls the draw function, then <code>strip.write()</code>, then <code>sleep()</code>. No pattern runs a long loop of its own. So when you press a button, the very next step can switch patterns.</p>
+<p>The buttons use an <strong>interrupt</strong>: code that runs the moment a pin changes, even in the middle of something else. A press also "bounces" and can look like many presses, so the code ignores presses that come too close together. That is called <strong>debouncing</strong>.</p>
+<h2 id="step-8-change-a-setting">Step 8: Change a Setting</h2>
+<p>Try changing one number in <code>config.py</code>.</p>
+<ol>
+<li>Open <code>config.py</code> on the Pico in Thonny.</li>
+<li>Find <code>TOP_PIXEL = 21</code>.</li>
+<li><strong>Predict first:</strong> if you change it to <code>9</code>, where will Lab 3's red light go?</li>
+<li>Change it, save the file and run Lab 3 again.</li>
+<li>Change it back to <code>21</code> when you're done.</li>
+</ol>
+<p>Red moves to the bottom, at pixel 9. Now every lab that uses <code>pixel_at()</code> thinks the ring is upside down! If you run the upload script again, it copies the kit's own <code>config.py</code> over yours, so your change goes away.</p>
+<h2 id="challenges">Challenges</h2>
+<p>Try these from easy to hard. Each one has been tested on a ring simulator.</p>
+<ol>
+<li><strong>Backward dot.</strong> In Lab 5, make the dot go counter-clockwise. <em>Hint:</em> in the last line of the loop, change <code>+ 1</code> to <code>- 1</code>. Why does the dot go from pixel 0 to pixel 23?</li>
+<li><strong>Three comets.</strong> In Lab 7, add a green comet so three comets chase each other. <em>Hint:</em> make <code>THIRD = NUMBER_PIXELS // 3</code> and start the comets at <code>position</code>, <code>position + THIRD</code> and <code>position + 2 * THIRD</code>. Set <code>TAIL_LENGTH</code> to 6 so the tails have room.</li>
+<li><strong>Your own pattern.</strong> In Lab 27, write a function called <code>draw_two_halves(step)</code>. It lights the right half red for 10 steps, then the left half blue for 10 steps. Add the line <code>("two halves", draw_two_halves, 0.05),</code> at the end of the <code>patterns</code> list. <em>Hint:</em> <code>(step // 10) % 2</code> is 0 for 10 steps, then 1 for 10 steps. Your pattern becomes mode 17, one press of Button 2 from mode 0.</li>
+</ol>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>What to try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No lights at all</td>
+<td>Check that the data wire goes to <strong>DI</strong>, not DO. Check the 5V and GND wires</td>
+</tr>
+<tr>
+<td>The Shell says <code>ImportError: no module named 'config'</code></td>
+<td>Save <code>config.py</code> on the Pico, not only on your computer</td>
+</tr>
+<tr>
+<td>Red in Lab 3 is not at the top</td>
+<td>Change <code>TOP_PIXEL</code> in <code>config.py</code> (Step 8)</td>
+</tr>
+<tr>
+<td>The patterns go the wrong way around</td>
+<td>Some rings number their pixels counter-clockwise. Run Lab 2 to check which way yours counts, then ask your teacher</td>
+</tr>
+<tr>
+<td>A button does nothing</td>
+<td>Check that its other leg goes to the ground rail, and that pin 18 goes to the rail</td>
+</tr>
+<tr>
+<td>One press skips two modes</td>
+<td>A loose wire can bounce. Push the button wires in firmly</td>
+</tr>
+<tr>
+<td>The upload script says no Pico was found</td>
+<td>Close Thonny, then try a different USB cable</td>
+</tr>
+<tr>
+<td>The lights flicker or the Pico restarts</td>
+<td>Keep <code>BRIGHTNESS</code> at 0.25. A brighter ring can pull too much power from USB</td>
+</tr>
+</tbody>
+</table>
+<h2 id="check-your-understanding">Check Your Understanding</h2>
+<details class="question">
+<summary>1. What is <code>30 % 24</code>? (Click to reveal the answer)</summary>
+<ol>
+<li>30 ÷ 24 is 1, with 6 left over.</li>
+</ol>
+</details>
+<details class="question">
+<summary>2. How many degrees apart are two neighbor pixels on the ring? (Click to reveal the answer)</summary>
+<p>15 degrees. A full circle is 360 degrees, and 360 ÷ 24 = 15.</p>
+</details>
+<details class="question">
+<summary>3. <code>TOP_PIXEL</code> is 21. Which pixel is at 9 o'clock, position 18? (Click to reveal the answer)</summary>
+<p>Pixel 15. 21 + 18 = 39, and 39 ÷ 24 is 1 with 15 left over.</p>
+</details>
+<details class="question">
+<summary>4. What does <code>fade((0, 255, 0), 1)</code> return when <code>BRIGHTNESS</code> is 0.25? (Click to reveal the answer)</summary>
+<p><code>(0, 63, 0)</code>. 255 × 0.25 = 63.75, and <code>int()</code> drops the .75.</p>
+</details>
+<details class="question">
+<summary>5. Why does every lab multiply its colors by <code>BRIGHTNESS</code>? (Click to reveal the answer)</summary>
+<p>All 24 pixels at full white would need about 1440 mA. A USB port gives about 500 mA, so a quarter of the brightness keeps the ring safe and still bright.</p>
+</details>
+<details class="question">
+<summary>6. Why does each pattern in Lab 27 draw only one step at a time? (Click to reveal the answer)</summary>
+<p>So the main loop comes back around after every step. Then a button press can switch patterns right away.</p>
+</details>
+<details class="question">
+<summary>7. What file name does the Pico run by itself when it gets power? (Click to reveal the answer)</summary>
+<p><code>main.py</code>.</p>
+</details>
+<h2 id="words-to-know">Words to Know</h2>
+<table>
+<thead>
+<tr>
+<th>Word</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pixel</td>
+<td>One dot of light that can be any color. The ring has 24</td>
+</tr>
+<tr>
+<td>Position</td>
+<td>Steps clockwise from 12 o'clock. Position 0 is the top</td>
+</tr>
+<tr>
+<td>Remainder (<code>%</code>)</td>
+<td>What is left over after you divide. <code>27 % 24</code> is 3</td>
+</tr>
+<tr>
+<td>Angle</td>
+<td>How far around a circle you turn, in degrees. A full turn is 360</td>
+</tr>
+<tr>
+<td>Function</td>
+<td>A named block of code you can use again and again</td>
+</tr>
+<tr>
+<td>Brightness</td>
+<td>How strong the light is. Here, a number from 0 to 1 that every color is multiplied by</td>
+</tr>
+<tr>
+<td>Pull-up resistor</td>
+<td>A part inside the Pico that holds a pin at 1 until a button pulls it to 0</td>
+</tr>
+<tr>
+<td>Interrupt</td>
+<td>Code that runs the moment a pin changes</td>
+</tr>
+<tr>
+<td>Debouncing</td>
+<td>Ignoring the extra "presses" a button makes when its contacts bounce</td>
+</tr>
+<tr>
+<td>Upload</td>
+<td>Copy files from your computer onto the Pico</td>
+</tr>
+<tr>
+<td>Milliamp (mA)</td>
+<td>A small amount of electric current. 1000 mA is one amp</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition mascot-celebration">
+<p class="admonition-title">Great Work, Light-Maker!</p>
+<p><img alt="Pixel celebrating" class="mascot-admonition-img" src="../../img/mascot/celebration.png" />
+You turned a circle of 24 lights into clocks, planets, waves and games! Next, invent your own pattern and add it to Lab 27 for everyone to see.</p>
+</div>
+<h2 id="for-teachers">For Teachers</h2>
+<h3 id="two-period-plan">Two-Period Plan</h3>
+<table>
+<thead>
+<tr>
+<th>Period</th>
+<th>Time</th>
+<th>Activity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>5 min</td>
+<td>Hook: show Lab 27 running on a finished ring</td>
+</tr>
+<tr>
+<td>1</td>
+<td>20 min</td>
+<td>Step 1: wiring, with a check of every DI wire before power goes on</td>
+</tr>
+<tr>
+<td>1</td>
+<td>20 min</td>
+<td>Steps 2 and 3: upload and Checkpoints 1 to 4</td>
+</tr>
+<tr>
+<td>2</td>
+<td>10 min</td>
+<td>Step 6: Math Time predictions as a whole class</td>
+</tr>
+<tr>
+<td>2</td>
+<td>25 min</td>
+<td>Step 4: students choose labs from 5 to 21 and read the code</td>
+</tr>
+<tr>
+<td>2</td>
+<td>10 min</td>
+<td>Step 5: save Lab 27 as <code>main.py</code> and share the rings</td>
+</tr>
+</tbody>
+</table>
+<p>Labs 22 to 26 (buttons and games) and the Challenges fit a third period or a club meeting.</p>
+<h3 id="before-class">Before Class</h3>
+<ol>
+<li>Install <code>mpremote</code> on the classroom computers (<code>pip install mpremote</code>).</li>
+<li>Test-upload one Pico with <code>./upload-code.sh</code> and run Lab 3 to check <code>TOP_PIXEL</code>.</li>
+<li>Pre-load the other Picos, so students can start at Step 3.</li>
+<li>Check that your jumper wires fit the ring's pads or pins.</li>
+</ol>
+<h3 id="common-trouble-spots">Common Trouble Spots</h3>
+<ul>
+<li>The data wire goes to DO instead of DI, and nothing lights up.</li>
+<li>A ring mounted at a different angle needs a new <code>TOP_PIXEL</code>. Lab 3 finds it.</li>
+<li>Some labs count from pixel 0 (Labs 2, 5, 6, 7 and 10), so their patterns start at about 1:30, not at the top.</li>
+<li>When <code>main.py</code> is running, Thonny can look stuck. Press Stop, or unplug and plug in again.</li>
+<li>Loose button wires look like extra presses.</li>
+</ul>
+<h3 id="check-for-understanding">Check for Understanding</h3>
+<p>Ask: "If the ring had 30 pixels instead of 24, what would you change, and which pixel would come after 29?" A good answer: only <code>NUMBER_PIXELS</code> in <code>config.py</code>, and pixel 0, because <code>30 % 30</code> is 0.</p>
+<h2 id="source-code">Source Code</h2>
+<p>The whole kit lives in one folder, <a href="https://github.com/dmccreary/moving-rainbow/tree/master/src/kits/ring-24"><code>src/kits/ring-24/</code></a>:</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>config.py</code></td>
+<td>Every pin number and setting, in one place</td>
+</tr>
+<tr>
+<td><code>01-blink-onboard-led.py</code> to <code>27-main-template.py</code></td>
+<td>The 27 labs. Each one has its own page, linked in Step 4</td>
+</tr>
+<tr>
+<td><code>upload-code.sh</code></td>
+<td>Copies <code>config.py</code> and the labs onto the Pico</td>
+</tr>
+<tr>
+<td><code>circuit-diagram.py</code></td>
+<td>Draws the wiring picture on a computer (not for the Pico)</td>
+</tr>
+<tr>
+<td><code>README.md</code></td>
+<td>Notes for whoever builds and keeps up the kit</td>
+</tr>
+</tbody>
+</table>
+<h2 id="references">References</h2>
+<ol>
+<li><a href="https://docs.micropython.org/en/latest/library/neopixel.html">MicroPython <code>neopixel</code> module</a> - MicroPython - the library every lab uses to set pixel colors.</li>
+<li><a href="https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf">Raspberry Pi Pico Datasheet</a> - Raspberry Pi Ltd - the pin map, including VBUS and the GND pins.</li>
+<li><a href="https://learn.adafruit.com/adafruit-neopixel-uberguide">Adafruit NeoPixel Überguide</a> - Adafruit - wiring and power tips for WS2812B rings.</li>
+<li><a href="https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf">WS2812B Datasheet</a> - Worldsemi - how each pixel reads its color and passes the rest along.</li>
+<li><a href="https://en.wikipedia.org/wiki/Modular_arithmetic">Modular Arithmetic</a> - Wikipedia - the "clock math" behind <code>%</code>.</li>
+</ol>
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <footer class="md-footer">
+    
+      <div class="md-footer-nav">
+        <nav class="md-footer-nav__inner md-grid">
+          
+            <a href="../halloween-60-button/20-main-template/" title="Lab 20: Main Template" class="md-flex md-footer-nav__link md-footer-nav__link--prev" rel="prev">
+              <div class="md-flex__cell md-flex__cell--shrink">
+                <i class="md-icon md-icon--arrow-back md-footer-nav__button"></i>
+              </div>
+              <div class="md-flex__cell md-flex__cell--stretch md-footer-nav__title">
+                <span class="md-flex__ellipsis">
+                  <span class="md-footer-nav__direction">
+                    Previous
+                  </span>
+                  Lab 20: Main Template
+                </span>
+              </div>
+            </a>
+          
+          
+            <a href="01-blink-onboard-led/" title="Lab 1: Blink the Onboard LED" class="md-flex md-footer-nav__link md-footer-nav__link--next" rel="next">
+              <div class="md-flex__cell md-flex__cell--stretch md-footer-nav__title">
+                <span class="md-flex__ellipsis">
+                  <span class="md-footer-nav__direction">
+                    Next
+                  </span>
+                  Lab 1: Blink the Onboard LED
+                </span>
+              </div>
+              <div class="md-flex__cell md-flex__cell--shrink">
+                <i class="md-icon md-icon--arrow-forward md-footer-nav__button"></i>
+              </div>
+            </a>
+          
+        </nav>
+      </div>
+    
+    <div class="md-footer-meta md-typeset">
+      <div class="md-footer-meta__inner md-grid">
+        <div class="md-footer-copyright">
+          
+            <div class="md-footer-copyright__highlight">
+              Copyright &copy; 2025 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
+            </div>
+          
+            All content including images are licenses under 
+            <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">Creative Commons 
+              Attribution NonCommercial ShareAlike</a>
+        </div>
+        
+<div class="md-social">
+  
+</div>
+      </div>
+    </div>
+  </footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="../../js/extra.js"></script>
+      
+        <script src="../../js/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

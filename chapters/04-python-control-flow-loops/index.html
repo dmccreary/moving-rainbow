@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../img/favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
     
     
       
@@ -33,7 +33,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.618322db.min.css">
       
         
         <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
@@ -68,7 +68,7 @@
   
   
 
-<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-KK3YTGXHLJ"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-KK3YTGXHLJ",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-KK3YTGXHLJ",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-HGKRQ8K7VG"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-HGKRQ8K7VG",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-HGKRQ8K7VG",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
   
     <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
   
@@ -76,19 +76,9 @@
     
     
   
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Python Control Flow, Loops, and Error Handling - Moving Rainbow" />
-<meta property="og:description" content="Learn conditional statements, for and while loops, loop control, list iteration, and how to read common Python error messages." />
-<meta property="og:image" content="https://dmccreary.github.io/moving-rainbow/assets/images/social/chapters/04-python-control-flow-loops/index.png" />
-<meta property="og:image:type" content="image/png" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:url" content="https://dmccreary.github.io/moving-rainbow/chapters/04-python-control-flow-loops/" />
-<meta property="twitter:card" content="summary_large_image" />
-<meta property="twitter:title" content="Python Control Flow, Loops, and Error Handling - Moving Rainbow" />
-<meta property="twitter:description" content="Learn conditional statements, for and while loops, loop control, list iteration, and how to read common Python error messages." />
-<meta property="twitter:image" content="https://dmccreary.github.io/moving-rainbow/assets/images/social/chapters/04-python-control-flow-loops/index.png" />
-</head>
+  
+
+  </head>
   
   
     
@@ -1952,6 +1942,16 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -3007,7 +3007,7 @@ Welcome to Chapter 4! You know how to store data and write functions. Now your c
 <div class="highlight"><pre><span></span><code><span class="n">brightness</span> <span class="o">=</span> <span class="mi">200</span>  <span class="c1"># brightness goes from 0 to 255</span>
 
 <span class="k">if</span> <span class="n">brightness</span> <span class="o">&gt;</span> <span class="mi">200</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"That's very bright!"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;That&#39;s very bright!&quot;</span><span class="p">)</span>
 </code></pre></div>
 <p>When you run this, nothing prints — because 200 is not greater than 200. Change <code>brightness</code> to <code>250</code> and you'll see <code>That's very bright!</code> in the console.</p>
 <h3 id="the-elif-and-else-clauses">The elif and else Clauses</h3>
@@ -3021,11 +3021,11 @@ Welcome to Chapter 4! You know how to store data and write functions. Now your c
 <div class="highlight"><pre><span></span><code><span class="n">brightness</span> <span class="o">=</span> <span class="mi">128</span>
 
 <span class="k">if</span> <span class="n">brightness</span> <span class="o">&gt;</span> <span class="mi">200</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Very bright!"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Very bright!&quot;</span><span class="p">)</span>
 <span class="k">elif</span> <span class="n">brightness</span> <span class="o">&gt;</span> <span class="mi">100</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Medium brightness"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Medium brightness&quot;</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Dim"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Dim&quot;</span><span class="p">)</span>
 </code></pre></div>
 <p>You should see <code>Medium brightness</code> because 128 is greater than 100 but not greater than 200.</p>
 <div class="admonition info">
@@ -3040,7 +3040,7 @@ Python checks <code>if</code>, then <code>elif</code>, then <code>else</code> �
 
 <span class="k">if</span> <span class="n">red</span> <span class="o">&gt;</span> <span class="mi">100</span><span class="p">:</span>
     <span class="k">if</span> <span class="n">green</span> <span class="o">&lt;</span> <span class="mi">100</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">"High red, low green — looks orange!"</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;High red, low green — looks orange!&quot;</span><span class="p">)</span>
 </code></pre></div>
 <p>You should see <code>High red, low green — looks orange!</code> Nesting too deeply can make code hard to read, so keep it to two levels at most.</p>
 <hr />
@@ -3133,7 +3133,7 @@ When you want to both know <em>which pixel</em> you're on AND set its color, use
 <div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">utime</span>
 
 <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"LEDs are running!"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;LEDs are running!&quot;</span><span class="p">)</span>
     <span class="n">utime</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>   <span class="c1"># wait 1 second before the next print</span>
 </code></pre></div>
 <p>You'll see <code>LEDs are running!</code> print once per second until you stop the program. In LED programs, you replace <code>print</code> with code that updates the strip.</p>
@@ -3187,28 +3187,28 @@ A <code>while True</code> loop that never updates the LEDs will look like nothin
 <p>Before we look at each one, here's the key rule: <strong>always read the last line of the error first</strong>. That line tells you what went wrong. The lines above it tell you where.</p>
 <h3 id="syntaxerror">SyntaxError</h3>
 <p>A <strong>SyntaxError</strong> means Python can't understand your code. You typed something that isn't valid Python.</p>
-<div class="highlight"><pre><span></span><code>  File "main.py", line 3
+<div class="highlight"><pre><span></span><code>  File &quot;main.py&quot;, line 3
     if brightness &gt; 200
                        ^
-SyntaxError: expected ':'
+SyntaxError: expected &#39;:&#39;
 </code></pre></div>
 <p>The <code>^</code> points at the problem. Here, the <code>if</code> statement is missing its colon. Add <code>:</code> at the end of line 3 and it will work.</p>
 <h3 id="indentationerror">IndentationError</h3>
 <p>An <strong>IndentationError</strong> means the spaces at the start of a line are wrong. Python uses indentation to understand where blocks start and end.</p>
-<div class="highlight"><pre><span></span><code>  File "main.py", line 4
-    print("hello")
+<div class="highlight"><pre><span></span><code>  File &quot;main.py&quot;, line 4
+    print(&quot;hello&quot;)
     ^
 IndentationError: unexpected indent
 </code></pre></div>
 <p>Check that every line inside a block uses exactly four spaces (not a mix of tabs and spaces).</p>
 <h3 id="nameerror">NameError</h3>
 <p>A <strong>NameError</strong> means you used a variable or function name that Python doesn't recognize.</p>
-<div class="highlight"><pre><span></span><code>NameError: name 'brigthness' is not defined
+<div class="highlight"><pre><span></span><code>NameError: name &#39;brigthness&#39; is not defined
 </code></pre></div>
 <p>Look carefully — this is often a typo. <code>brigthness</code> should be <code>brightness</code>. Check your spelling.</p>
 <h3 id="typeerror">TypeError</h3>
 <p>A <strong>TypeError</strong> means you tried to use a value in a way that doesn't match its type.</p>
-<div class="highlight"><pre><span></span><code>TypeError: can only concatenate str (not "int") to str
+<div class="highlight"><pre><span></span><code>TypeError: can only concatenate str (not &quot;int&quot;) to str
 </code></pre></div>
 <p>This happens if you write <code>"Value: " + 42</code>. Python can't join a string and an integer directly. Use an f-string instead: <code>f"Value: {42}"</code>.</p>
 <h3 id="indexerror">IndexError</h3>
@@ -3219,7 +3219,7 @@ IndentationError: unexpected indent
 <h3 id="off-by-one-errors">Off-by-One Errors</h3>
 <p>An <strong>off-by-one error</strong> is a logic mistake, not a Python error. Your code runs without crashing, but it does the wrong thing by exactly one step.</p>
 <p>The most common cause: forgetting that Python counts from 0, not 1.</p>
-<div class="highlight"><pre><span></span><code><span class="n">colors</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"red"</span><span class="p">,</span> <span class="s2">"green"</span><span class="p">,</span> <span class="s2">"blue"</span><span class="p">]</span>  <span class="c1"># 3 items: indexes 0, 1, 2</span>
+<div class="highlight"><pre><span></span><code><span class="n">colors</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;red&quot;</span><span class="p">,</span> <span class="s2">&quot;green&quot;</span><span class="p">,</span> <span class="s2">&quot;blue&quot;</span><span class="p">]</span>  <span class="c1"># 3 items: indexes 0, 1, 2</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">colors</span><span class="p">[</span><span class="mi">3</span><span class="p">])</span>                   <span class="c1"># IndexError! Index 3 does not exist.</span>
 </code></pre></div>
 <p>The fix: remember the last valid index is <code>len(colors) - 1</code>, which is 2. Use <code>range(len(colors))</code> to safely loop over all items.</p>
@@ -3399,10 +3399,10 @@ You did it! You can now make your code decide things with <code>if/elif/else</co
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.e71a0d61.min.js"></script>
       
         <script src="../../js/extra.js"></script>
       
