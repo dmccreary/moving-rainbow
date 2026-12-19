@@ -8,6 +8,8 @@ social:
 ---
 # Ring 24 Kit: Make a Circle of Light Spin, Glow and Play
 
+![](./img/rgb-ring.jpg)
+
 ![A ring of 24 lights showing a full rainbow: red at the top, then yellow, green, blue and purple going around clockwise](./img/10-spinning-rainbow.png){ width="360" }
 
 *A ring of 24 color lights, a Raspberry Pi Pico and two buttons. This picture was drawn by a ring simulator on a computer, so your real ring may look a little different.*
