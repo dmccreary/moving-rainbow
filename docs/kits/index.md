@@ -22,6 +22,12 @@ Three knobs and 12 color lights. Mix any color, play a color matching game and s
 
 [RGB Knobs Kit](./rgb-knobs/index.md)
 
+## Button Ring Kit
+
+A light toy for children as young as two. Three big buttons sit inside a ring of 24 color lights, and it runs on batteries.
+
+[Button Ring Kit](./button-ring/index.md)
+
 ## Ring 24 Kit
 
 A circle of 24 color lights and two buttons. Make spinners, clocks, planets and a prize wheel in 27 labs.

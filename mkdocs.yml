@@ -15,6 +15,7 @@ watch:
   - src/kits/halloween-60-button
   - src/kits/ring-24
   - src/kits/rgb-knobs
+  - src/kits/button-ring
 
 # Exclude prompt scratch files and TODOs from build/search/sitemap
 exclude_docs: |
@@ -329,6 +330,8 @@ nav:
       - "Lab 27: Main Template": kits/ring-24/27-main-template.md
 
     - RGB Knobs Kit: kits/rgb-knobs/index.md
+
+    - Button Ring Kit: kits/button-ring/index.md
 
     - Jake's Fire:
       - Intro: kits/jakes-fire/index.md
