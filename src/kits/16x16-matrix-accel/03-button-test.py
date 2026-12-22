@@ -26,7 +26,7 @@ strip = NeoPixel(Pin(NEOPIXEL_PIN), NUMBER_PIXELS)
 button1 = Pin(BUTTON_PIN_1, Pin.IN, Pin.PULL_UP)
 button2 = Pin(BUTTON_PIN_2, Pin.IN, Pin.PULL_UP)
 
-# button 1 lights the first pixel, button 2 lights the last pixel of the first row
+# button 1 lights the first pixel, button 2 lights the last pixel of the first line
 PIXEL_1 = 0
 PIXEL_2 = MATRIX_WIDTH - 1
 

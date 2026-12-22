@@ -232,6 +232,7 @@ Lab 5 shows you the math.
 | Thonny cannot find the Pico | Try a different USB cable. Use a data cable, not a charge-only cable |
 | `ImportError: no module named 'config'` | Save `config.py` onto the Pico (see **Get the Code onto the Pico**) |
 | The matrix stays dark | Check that the data wire goes to DIN, not DOUT. Check the 5 volt and ground wires |
+| Pictures are sideways, flipped, or scrambled | Run Lab 6. Set `FIRST_LINE` and `SERPENTINE` in `config.py` to match the path you see |
 | Colors come out in the wrong order | Run Lab 4. See the note there about color order |
 | Lab 2 says `No I2C devices found` | Check VIN, GND, SCL, and SDA. Check that SDA and SCL are not swapped |
 | A button does nothing | Run Lab 3. Check both legs are on the correct side of the center channel |

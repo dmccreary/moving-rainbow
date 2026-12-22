@@ -29,10 +29,10 @@ This program sweeps a green bar down the rows, one row at a time. Then it sweeps
 --8<-- "src/kits/16x16-matrix-accel/08-row-column-sweep.py"
 ```
 
-Run it. A green line moves from the top of the matrix to the bottom. Then a blue line moves from left to right. Both lines should look perfectly straight. If a line looks bent or broken, check the `SERPENTINE` setting from Lab 6.
+Run it. A green line moves from the top of the matrix to the bottom. Then a blue line moves from left to right. Both lines should look perfectly straight. If a line looks bent or broken, check the `SERPENTINE` setting from Lab 6. If a line moves the wrong way, check `FIRST_LINE`.
 
 ```text
-Test 08: Row and Column Sweep (version 1.0.0)
+Test 08: Row and Column Sweep (version 1.1.0)
 ```
 
 ![A simulated 16x16 LED matrix with one horizontal row of green pixels lit](./img/row-sweep.png){ width="240" }

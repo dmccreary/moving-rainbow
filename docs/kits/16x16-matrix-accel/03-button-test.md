@@ -22,13 +22,13 @@
 
 ## The program
 
-This program prints a message each time you press or let go of a button. It also lights a pixel in the top row while you hold a button down.
+This program prints a message each time you press or let go of a button. It also lights a corner pixel while you hold a button down.
 
 ```python title="03-button-test.py"
 --8<-- "src/kits/16x16-matrix-accel/03-button-test.py"
 ```
 
-Run it and press each button a few times. The Shell shows a message for every press and release. Button 1 lights the first pixel green while you hold it. Button 2 lights the last pixel of the top row blue.
+Run it and press each button a few times. The Shell shows a message for every press and release. Button 1 lights pixel 0, in the lower-right corner, green while you hold it. Button 2 lights pixel 15, in the upper-right corner, blue.
 
 ```text
 Test 03: Button Test (version 1.0.0)

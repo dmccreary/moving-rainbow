@@ -1,6 +1,6 @@
 # Module: Kit Helpers (shared by program 13 and the programs it loads)
 # Filename: kit.py
-# Version: 1.1.0
+# Version: 1.2.0
 #
 # Sets up the matrix, the accelerometer and the two mode buttons one time,
 # and gives every mode the same helpers: xy(), clear(), fade_pixels(),
@@ -29,6 +29,9 @@ NUMBER_PIXELS = config.NUMBER_PIXELS
 MATRIX_WIDTH = config.MATRIX_WIDTH
 MATRIX_HEIGHT = config.MATRIX_HEIGHT
 SERPENTINE = config.SERPENTINE
+START_LOWER = config.START_LOWER
+START_RIGHT = config.START_RIGHT
+LINES_ARE_COLUMNS = config.LINES_ARE_COLUMNS
 BUTTON_PIN_1 = config.BUTTON_PIN_1
 BUTTON_PIN_2 = config.BUTTON_PIN_2
 ACCEL_I2C_ID = config.ACCEL_I2C_ID
@@ -247,6 +250,14 @@ def wait(ms):
         check()
 
 def xy(x, y):
+    # (0, 0) is always the upper left corner. Match x and y to the way the
+    # panel is mounted (see FIRST_LINE in config.py).
+    if START_RIGHT:
+        x = MATRIX_WIDTH - 1 - x
+    if START_LOWER:
+        y = MATRIX_HEIGHT - 1 - y
+    if LINES_ARE_COLUMNS:
+        x, y = y, x
     if SERPENTINE and y % 2 == 1:
         return y * MATRIX_WIDTH + (MATRIX_WIDTH - 1 - x)
     return y * MATRIX_WIDTH + x

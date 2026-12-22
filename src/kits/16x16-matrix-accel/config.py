@@ -1,6 +1,6 @@
 # Moving Rainbow Configuration file
 # Filename: config.py
-# Version: 1.0.0
+# Version: 1.1.0
 #
 # This file contains the hardware configuration for the Tilt-a-Rainbow
 # kit. It is imported by each program.
@@ -10,11 +10,24 @@ NEOPIXEL_PIN = 0
 MATRIX_WIDTH = 16
 MATRIX_HEIGHT = 16
 NUMBER_PIXELS = MATRIX_WIDTH * MATRIX_HEIGHT
-# Many 16x16 panels are wired in a zig-zag: row 0 runs left to right,
-# row 1 runs right to left, and so on. This panel is NOT: every row runs
-# left to right. (Test 10 showed it: with True, the two rows of the dot
-# moved in opposite directions.) Run 06-walk-pixels.py to see the pixel order.
-SERPENTINE = False
+# Two settings describe how the pixels are numbered. Hold the kit in your
+# hands and run 06-walk-pixels.py to see the path.
+#
+# SERPENTINE: True if the path is a zig-zag, where every other line of pixels
+# runs backwards. False if every line runs in the same direction.
+SERPENTINE = True
+# FIRST_LINE: the corner where pixel 0 is, then the corner where the first line
+# of 16 pixels ends. U is upper, L is lower, then L is left, R is right.
+# "LR-UR" starts in the lower right and moves to the upper right.
+# "UL-UR" starts in the upper left and moves to the upper right.
+# Run 07-xy-corners.py to check: red must be in the upper left corner.
+FIRST_LINE = "LR-UR"
+
+# The xy() functions use these three values. They are worked out from
+# FIRST_LINE, so do not change them.
+START_LOWER = FIRST_LINE[0] == "L"
+START_RIGHT = FIRST_LINE[1] == "R"
+LINES_ARE_COLUMNS = FIRST_LINE[1] == FIRST_LINE[4]
 
 # Largest color number that is safe when ALL 256 pixels are lit at once.
 # 256 pixels at (8, 8, 8) draw about 480 mA, close to what a USB port supplies.

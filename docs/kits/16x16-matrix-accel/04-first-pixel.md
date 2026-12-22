@@ -23,7 +23,7 @@
 
 ## The program
 
-This program lights pixel 0, the pixel in the upper-left corner, in red, then green, then blue. It does this over and over.
+This program lights pixel 0, the pixel in the lower-right corner, in red, then green, then blue. It does this over and over.
 
 ```python title="04-first-pixel.py"
 --8<-- "src/kits/16x16-matrix-accel/04-first-pixel.py"
@@ -38,7 +38,7 @@ Pixel 0 should be green
 Pixel 0 should be blue
 ```
 
-![A simulated 16x16 LED matrix with one red pixel lit in the upper-left corner](./img/first-pixel.png){ width="320" }
+![A simulated 16x16 LED matrix with one red pixel lit in the lower-right corner](./img/first-pixel.png){ width="320" }
 
 *This picture was drawn by a computer simulator, so your real matrix may look a little different.*
 

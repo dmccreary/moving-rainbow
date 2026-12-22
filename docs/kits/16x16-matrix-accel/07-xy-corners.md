@@ -12,7 +12,7 @@
 - How a column (x) and a row (y) name a spot on the matrix
 - How to write your own **function** with `def`
 - How to turn x and y into a pixel number
-- How the `%` sign finds odd and even rows
+- How the `%` sign finds odd and even numbers
 
 ## What you'll need
 
@@ -29,15 +29,17 @@ This program draws one pixel in each corner of the matrix. It uses a function na
 --8<-- "src/kits/16x16-matrix-accel/07-xy-corners.py"
 ```
 
-Run it. Four pixels light up, one in each corner:
+Hold the kit in your hands and run it. Four pixels light up, one in each corner:
 
 - Red is in the upper-left corner.
 - Green is in the upper-right corner.
 - Blue is in the lower-left corner.
 - White is in the lower-right corner.
 
+If the colors are in different corners, go back to [Lab 6](06-walk-pixels.md#tell-the-programs-about-your-panel). Check `FIRST_LINE` and `SERPENTINE` in `config.py`.
+
 ```text
-Test 07: X-Y Corners (version 1.0.0)
+Test 07: X-Y Corners (version 1.1.0)
 red = (0,0)  green = (15,0)  blue = (0,15)  white = (15,15)
 ```
 
@@ -58,7 +60,15 @@ Think of the matrix like a map. The **x** number says which column, counting fro
 
 ```python
 def xy(x, y):
-    # row y starts at pixel y * width; odd rows run backwards on a zig-zag panel
+    # (0, 0) is always the upper left corner. Match x and y to the way the
+    # panel is mounted (see FIRST_LINE in config.py).
+    if START_RIGHT:
+        x = MATRIX_WIDTH - 1 - x
+    if START_LOWER:
+        y = MATRIX_HEIGHT - 1 - y
+    if LINES_ARE_COLUMNS:
+        x, y = y, x
+    # line y starts at pixel y * width; odd lines run backwards on a zig-zag panel
     if SERPENTINE and y % 2 == 1:
         return y * MATRIX_WIDTH + (MATRIX_WIDTH - 1 - x)
     return y * MATRIX_WIDTH + x
@@ -66,23 +76,37 @@ def xy(x, y):
 
 A **function** is a named recipe. The word `def` starts the recipe. The words in parentheses, `x` and `y`, are the **parameters**, which are the ingredients you hand to the recipe. The word `return` hands back the answer.
 
-On this kit, `SERPENTINE` is `False`, so Python skips the `if` and runs the last line: `y * MATRIX_WIDTH + x`. That means *row number times 16, plus column number*.
+This function has two jobs. First it matches your `x` and `y` to the wire. Then it does the counting.
 
-Here are some worked examples:
+### Job 1: Match the wire
 
-| Call | Math | Pixel number |
-|------|------|--------------|
-| `xy(0, 0)` | 0 × 16 + 0 | 0 |
-| `xy(15, 0)` | 0 × 16 + 15 | 15 |
-| `xy(3, 2)` | 2 × 16 + 3 | 35 |
-| `xy(0, 15)` | 15 × 16 + 0 | 240 |
-| `xy(15, 15)` | 15 × 16 + 15 | 255 |
+You count from the upper-left corner. On this kit, the wire starts in the lower-right corner and goes up. The first three `if` lines fix that. Their settings come from `FIRST_LINE` in `config.py`, and all three are `True` on this kit:
 
-Check these against the pixel numbers picture in Lab 6. Pixel 35 is in row 2, column 3.
+- `START_RIGHT` flips `x`, so it counts from the right edge.
+- `START_LOWER` flips `y`, so it counts from the bottom edge.
+- `LINES_ARE_COLUMNS` swaps `x` and `y`, because each line of the wire is a column.
+
+After these steps, `y` is the **line number** and `x` is the **place in the line**.
+
+### Job 2: Count the pixels
+
+Each line has 16 pixels. So the pixel number is *line number times 16, plus place in the line*. On this zig-zag panel, odd lines run backwards. For those, the function flips the place with `MATRIX_WIDTH - 1 - x`.
+
+This one might feel tricky at first, and that's normal. Follow one row of this table at a time:
+
+| Call | Line | Place in the line | Odd line? Flip the place | Math | Pixel number |
+|------|------|-------------------|--------------------------|------|--------------|
+| `xy(15, 15)` | 0 | 0 | No | 0 × 16 + 0 | 0 |
+| `xy(15, 0)` | 0 | 15 | No | 0 × 16 + 15 | 15 |
+| `xy(3, 2)` | 12 | 13 | No | 12 × 16 + 13 | 205 |
+| `xy(0, 0)` | 15 | 15 | Yes, 15 becomes 0 | 15 × 16 + 0 | 240 |
+| `xy(0, 15)` | 15 | 0 | Yes, 0 becomes 15 | 15 × 16 + 15 | 255 |
+
+Check these against the pixel numbers picture in Lab 6. Find column 3, row 2 (start counting at 0). You will land on pixel 205.
 
 ### What does `%` do?
 
-The `%` sign gives the **remainder** after dividing. `y % 2` is the remainder when you divide the row number by 2. That is 0 for even rows and 1 for odd rows. So `y % 2 == 1` is a test for an odd row. A zig-zag panel runs its odd rows backwards, so the function flips x for those rows with `MATRIX_WIDTH - 1 - x`.
+The `%` sign gives the **remainder** after dividing. `y % 2` is the remainder when you divide the line number by 2. That is 0 for even lines and 1 for odd lines. So `y % 2 == 1` is a test for an odd line.
 
 ### Use the function
 
@@ -95,7 +119,7 @@ The variable `last_x` holds 15, the number of the last column. Calling `xy(last_
 
 ## Try it yourself
 
-1. Draw the center. Add the line `strip[xy(8, 8)] = (60, 60, 0)` before `strip.write()`. First work out the pixel number with the table above as a guide. The answer is 8 × 16 + 8 = 136.
+1. Draw the center. Add the line `strip[xy(8, 8)] = (60, 60, 0)` before `strip.write()`. First work out the pixel number with the table above as a guide. The line is 15 - 8 = 7, and so is the place. Line 7 is odd, so the place flips to 8. The answer is 7 × 16 + 8 = 120.
 2. Draw a diagonal line. Add these lines before `strip.write()`. What shape do you see?
 
     ```python
@@ -103,7 +127,7 @@ The variable `last_x` holds 15, the number of the last column. Calling `xy(last_
         strip[xy(i, i)] = (0, 40, 40)
     ```
 
-3. Predict, then test. Change `SERPENTINE = False` to `True` in `config.py` and save it on the Pico. Which corners move? Change it back when you are done.
+3. Predict, then test. Change `SERPENTINE = True` to `False` in `config.py` and save it on the Pico. Which two colors trade places? Change it back when you are done.
 
 ## Check your understanding
 

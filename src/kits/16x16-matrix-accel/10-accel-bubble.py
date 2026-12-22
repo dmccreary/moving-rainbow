@@ -1,6 +1,6 @@
 # Test 10: Accelerometer Bubble
 # Filename: 10-accel-bubble.py
-# Version: 1.1.0
+# Version: 1.2.0
 #
 # A 2x2 dot on the matrix acts like a bubble in a level: tilt the kit
 # and the dot slides toward the low side. If it slides the wrong way,
@@ -8,7 +8,6 @@
 # change SWAP_XY.
 # The LED on the Pico board blinks while the program runs. If a reading
 # fails, the dot stays where it was and the program keeps going.
-# Not yet tested on hardware.
 
 from machine import Pin, I2C
 from neopixel import NeoPixel
@@ -16,7 +15,7 @@ from utime import sleep, sleep_us, ticks_ms, ticks_diff
 import ustruct
 import config
 
-print("Test 10: Accelerometer Bubble (version 1.1.0)")
+print("Test 10: Accelerometer Bubble (version 1.2.0)")
 
 # hardware settings from config.py
 NEOPIXEL_PIN = config.NEOPIXEL_PIN
@@ -24,6 +23,9 @@ NUMBER_PIXELS = config.NUMBER_PIXELS
 MATRIX_WIDTH = config.MATRIX_WIDTH
 MATRIX_HEIGHT = config.MATRIX_HEIGHT
 SERPENTINE = config.SERPENTINE
+START_LOWER = config.START_LOWER
+START_RIGHT = config.START_RIGHT
+LINES_ARE_COLUMNS = config.LINES_ARE_COLUMNS
 ACCEL_I2C_ID = config.ACCEL_I2C_ID
 ACCEL_SDA_PIN = config.ACCEL_SDA_PIN
 ACCEL_SCL_PIN = config.ACCEL_SCL_PIN
@@ -88,6 +90,14 @@ def sensor_has_settings():
 start_sensor()
 
 def xy(x, y):
+    # (0, 0) is always the upper left corner. Match x and y to the way the
+    # panel is mounted (see FIRST_LINE in config.py).
+    if START_RIGHT:
+        x = MATRIX_WIDTH - 1 - x
+    if START_LOWER:
+        y = MATRIX_HEIGHT - 1 - y
+    if LINES_ARE_COLUMNS:
+        x, y = y, x
     if SERPENTINE and y % 2 == 1:
         return y * MATRIX_WIDTH + (MATRIX_WIDTH - 1 - x)
     return y * MATRIX_WIDTH + x
