@@ -1,11 +1,11 @@
 # Test 10: Accelerometer Bubble
 # Filename: 10-accel-bubble.py
-# Version: 1.2.0
+# Version: 1.3.0
 #
 # A 2x2 dot on the matrix acts like a bubble in a level: tilt the kit
 # and the dot slides toward the low side. If it slides the wrong way,
 # change FLIP_X or FLIP_Y. If left-right and up-down are swapped,
-# change SWAP_XY.
+# change SWAP_XY. All three are in config.py.
 # The LED on the Pico board blinks while the program runs. If a reading
 # fails, the dot stays where it was and the program keeps going.
 
@@ -15,7 +15,7 @@ from utime import sleep, sleep_us, ticks_ms, ticks_diff
 import ustruct
 import config
 
-print("Test 10: Accelerometer Bubble (version 1.2.0)")
+print("Test 10: Accelerometer Bubble (version 1.3.0)")
 
 # hardware settings from config.py
 NEOPIXEL_PIN = config.NEOPIXEL_PIN
@@ -43,10 +43,10 @@ MAX_BAD_READINGS = 5    # this many failed readings in a row restarts the sensor
 CHECK_MS = 1000         # how often to check on the sensor
 HEARTBEAT_MS = 250      # how often the LED on the Pico board blinks
 
-# how the sensor is mounted relative to the matrix
-FLIP_X = False
-FLIP_Y = True
-SWAP_XY = False
+# how the sensor is mounted relative to the matrix, from config.py
+FLIP_X = config.FLIP_X
+FLIP_Y = config.FLIP_Y
+SWAP_XY = config.SWAP_XY
 
 strip = NeoPixel(Pin(NEOPIXEL_PIN), NUMBER_PIXELS)
 led = Pin("LED", Pin.OUT)   # the LED on the Pico board

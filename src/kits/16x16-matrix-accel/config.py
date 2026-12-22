@@ -1,6 +1,6 @@
 # Moving Rainbow Configuration file
 # Filename: config.py
-# Version: 1.1.0
+# Version: 1.2.0
 #
 # This file contains the hardware configuration for the Tilt-a-Rainbow
 # kit. It is imported by each program.
@@ -45,3 +45,12 @@ ACCEL_I2C_ID = 0
 ACCEL_SDA_PIN = 16
 ACCEL_SCL_PIN = 17
 ACCEL_ADDRESS = 0x19
+
+# How the accelerometer is mounted. Run 10-accel-bubble.py to check: the dot
+# must slide toward the low side.
+# FLIP_X: change this if the dot goes the wrong way when you tilt left or right.
+# FLIP_Y: change this if it goes the wrong way when you tilt forward or back.
+# SWAP_XY: change this if a left or right tilt moves the dot up or down.
+FLIP_X = True
+FLIP_Y = False
+SWAP_XY = False

@@ -3,8 +3,8 @@
 # Version: 1.0.0
 #
 # A 2x2 dot acts like a bubble in a level: tilt the kit and the dot slides
-# toward the low side, like program 10. The sensor is read by kit.py, so a
-# fix to FLIP_X, FLIP_Y or SWAP_XY goes there. It sleeps with kit.wait(),
+# toward the low side, like program 10. If it slides the wrong
+# way, change FLIP_X, FLIP_Y or SWAP_XY in config.py. It sleeps with kit.wait(),
 # so a press of a mode button in program 14 stops it right away.
 
 import kit

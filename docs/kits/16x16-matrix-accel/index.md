@@ -236,7 +236,7 @@ Lab 5 shows you the math.
 | Colors come out in the wrong order | Run Lab 4. See the note there about color order |
 | Lab 2 says `No I2C devices found` | Check VIN, GND, SCL, and SDA. Check that SDA and SCL are not swapped |
 | A button does nothing | Run Lab 3. Check both legs are on the correct side of the center channel |
-| A dot rolls the wrong way when you tilt | Change `FLIP_X`, `FLIP_Y`, or `SWAP_XY` in `kit.py` (or in Lab 10) |
+| A dot rolls the wrong way when you tilt | Change `FLIP_X`, `FLIP_Y`, or `SWAP_XY` in `config.py`. Lab 10 shows you how |
 | The Pico restarts when many pixels light | The lights are drawing too much power. Lower `LEVEL` in `config.py` |
 | The LED on the Pico board stops blinking | The program has stopped. Look for an error message in the Thonny Shell |
 | The Shell says `Accelerometer ... restarting it` | A reading failed and the program restarted the sensor. If it happens often, check the SDA and SCL wires |

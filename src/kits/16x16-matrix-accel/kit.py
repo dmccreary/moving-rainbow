@@ -1,6 +1,6 @@
 # Module: Kit Helpers (shared by program 13 and the programs it loads)
 # Filename: kit.py
-# Version: 1.2.0
+# Version: 1.3.0
 #
 # Sets up the matrix, the accelerometer and the two mode buttons one time,
 # and gives every mode the same helpers: xy(), clear(), fade_pixels(),
@@ -57,10 +57,10 @@ CHECK_MS = 1000             # how often to check on the sensor
 # the LED on the Pico board blinks while the program runs
 HEARTBEAT_MS = 250
 
-# how the sensor is mounted relative to the matrix (same as programs 10, 11 and 12)
-FLIP_X = False
-FLIP_Y = True
-SWAP_XY = False
+# how the sensor is mounted relative to the matrix, from config.py
+FLIP_X = config.FLIP_X
+FLIP_Y = config.FLIP_Y
+SWAP_XY = config.SWAP_XY
 
 # a button press counts once, then is ignored for this many milliseconds
 DEBOUNCE_MS = 200

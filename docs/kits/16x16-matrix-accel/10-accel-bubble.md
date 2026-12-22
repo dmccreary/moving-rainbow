@@ -34,7 +34,7 @@ Run it and tilt the kit. The 2×2 dot slides toward the low side. Hold the kit l
 Watch the small LED on the Pico board. It blinks while the program runs. If a reading fails, the dot stays put and the program restarts the sensor. Lab 9 explains how that works.
 
 ```text
-Test 10: Accelerometer Bubble (version 1.2.0)
+Test 10: Accelerometer Bubble (version 1.3.0)
 ```
 
 ![A simulated 16x16 LED matrix with one small 2 by 2 square of blue-green pixels near the upper right](./img/bubble.png){ width="320" }
@@ -73,13 +73,15 @@ The same function works for the rows. We give it the tilt in y and the matrix he
 
 ### Fix the direction
 
+These three settings are in `config.py`, so every tilt program uses the same ones:
+
 ```python
-FLIP_X = False
-FLIP_Y = True
+FLIP_X = True
+FLIP_Y = False
 SWAP_XY = False
 ```
 
-How you mount the sensor decides which way its x and y numbers point. These three settings turn them around so the dot slides *down* the hill. `FLIP_Y = True` makes the program use `-gy` instead of `gy`. `SWAP_XY` would trade x and y. If your dot slides the wrong way, change one of these settings and run it again.
+How you mount the sensor decides which way its x and y numbers point. These three settings turn them around so the dot slides *down* the hill. `FLIP_X = True` makes the program use `-gx` instead of `gx`. `FLIP_Y` does the same job for `gy`. `SWAP_XY` would trade x and y. If your dot slides the wrong way, change one of these settings, save `config.py` on the Pico, and run the program again.
 
 ### Draw the 2×2 dot
 
@@ -97,14 +99,14 @@ This is a nested loop from Lab 8. Both `dx` and `dy` count 0, 1. So the loop col
 ## Try it yourself
 
 1. Change the color of the dot from `(0, 40, 40)` to something you like. Keep the numbers small.
-2. Flip an axis. Change `FLIP_X = False` to `FLIP_X = True`. Predict what changes, then tilt the kit left and right.
+2. Flip an axis. Change `FLIP_X = True` to `FLIP_X = False` in `config.py` and save it on the Pico. Predict what changes, then tilt the kit left and right. Change it back when you are done.
 3. Draw a bigger dot. A 3×3 dot needs four changes. Use `range(3)` in each of the two loops. Change `size - 2` to `size - 3` in two places inside `to_column`. Can you find all four?
 
 ## Check your understanding
 
 1. What range of tilt numbers does the sensor give? What range of columns does the matrix need?
 2. In `to_column`, what column comes out when the tilt is 0?
-3. What does `FLIP_Y = True` do?
+3. What does `FLIP_X = True` do?
 4. How many pixels light up in the dot? How does a nested loop make them?
 
 !!! success "Lab complete!"

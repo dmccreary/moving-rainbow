@@ -8,7 +8,7 @@
 # level surface. The amount of water never changes: always 128 pixels.
 # Run it on its own with 11-sloshing-water.py.
 # If the water falls toward the wrong side, change FLIP_X, FLIP_Y or
-# SWAP_XY in kit.py.
+# SWAP_XY in config.py.
 # Not yet tested on hardware.
 
 import kit

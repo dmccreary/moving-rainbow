@@ -9,7 +9,7 @@
 # and a rainbow appears, then the game starts over.
 # Run it on its own with 12-tilt-a-maze.py.
 # The ball rolls toward the low side. If it rolls the wrong way, change
-# FLIP_X, FLIP_Y or SWAP_XY in kit.py.
+# FLIP_X, FLIP_Y or SWAP_XY in config.py.
 # Not yet tested on hardware.
 
 from utime import ticks_ms, ticks_diff
