@@ -20,7 +20,7 @@ NUMBER_PIXELS = 24
 # The number of the pixel at the top of the ring (12 o'clock), halfway
 # between the red button and the green button. Run 02-test-neopixel.py to
 # find the right number for your box.
-TOP_PIXEL = 0
+TOP_PIXEL = 6
 
 # Every color is multiplied by this number to save the batteries.
 BRIGHTNESS = 0.2
@@ -30,8 +30,8 @@ BRIGHTNESS = 0.2
 # A button reads 1 when it is released and 0 when it is pressed.
 #
 # The corners of the box, going clockwise from the top left:
-RED_BUTTON_PIN = 14       # top left
-GREEN_BUTTON_PIN = 15     # top right
+RED_BUTTON_PIN = 15       # top left
+GREEN_BUTTON_PIN = 14     # top right
 BLUE_BUTTON_PIN = 16      # bottom right
 YELLOW_BUTTON_PIN = 17    # bottom left
 
