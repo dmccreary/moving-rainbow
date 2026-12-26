@@ -1,6 +1,6 @@
 # Lab 06: The Simon Game
 # Filename: 06-simon-game.py
-# Version: 1.0.0
+# Version: 1.1.0
 #
 # Watch the colors, listen to the notes, then press the buttons in the
 # same order. The pattern gets one step longer each round. Match 7
@@ -27,7 +27,9 @@ from urandom import randint
 import config
 from speaker import Speaker
 
-print("Lab 06: The Simon Game (version 1.0.0)")
+VERSION = "1.1.0"
+print("06-simon-game.py version", VERSION)
+print("config.py version", getattr(config, "VERSION", "unknown"))
 
 # hardware settings from config.py
 NEOPIXEL_PIN = config.NEOPIXEL_PIN

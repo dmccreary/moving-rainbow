@@ -82,8 +82,8 @@ def hookup():
     box(46, 14, 16, 55, "#cfe0f5")
     box(51, 67, 6, 4, "#b8bec8", "USB", 8)
     text(54, 44, "Raspberry Pi\nPico", 13, weight="bold")
-    names = {1: "GP0", 14: "GP10", 15: "GP11", 16: "GP12", 17: "GP13",
-             19: "GP14", 20: "GP15", 21: "GP16", 22: "GP17",
+    names = {1: "GP0", 11: "GP8", 12: "GP9", 14: "GP10", 15: "GP11",
+             16: "GP12", 17: "GP13", 19: "GP14", 20: "GP15",
              38: "GND", 39: "VSYS"}
     for number in range(1, 41):
         left = number <= 20
@@ -113,10 +113,10 @@ def hookup():
            "SD": 22.5, "GND": 19.5, "Vin": 16.5}
     for name, y in amp.items():
         text(21, y, name, ha="right")
-    wire("#1d6fd0", (22, amp["BCLK"]), (29, amp["BCLK"]), (32, pin_y(14)), (46, pin_y(14)))
-    wire("#d4b000", (22, amp["LRC"]), (27, amp["LRC"]), (33, pin_y(15)), (46, pin_y(15)))
-    wire("#1c8a34", (22, amp["DIN"]), (31, amp["DIN"]), (35, pin_y(16)), (46, pin_y(16)))
-    wire("#7a3fc0", (22, amp["GAIN"]), (31, amp["GAIN"]), (35, pin_y(17)), (46, pin_y(17)))
+    wire("#1d6fd0", (22, amp["BCLK"]), (29, amp["BCLK"]), (32, pin_y(11)), (46, pin_y(11)))
+    wire("#d4b000", (22, amp["LRC"]), (27, amp["LRC"]), (33, pin_y(12)), (46, pin_y(12)))
+    wire("#1c8a34", (22, amp["DIN"]), (31, amp["DIN"]), (35, pin_y(14)), (46, pin_y(14)))
+    wire("#7a3fc0", (22, amp["GAIN"]), (31, amp["GAIN"]), (35, pin_y(15)), (46, pin_y(15)))
     text(26, amp["SD"], "no wire", 8, "#777777", ha="left")
     flag(22, amp["GND"], False)
     flag(22, amp["Vin"], True)
@@ -135,16 +135,16 @@ def hookup():
         text(x + 6.5, y - 3.7, label, 9, weight="bold")
         flag(x + 13 if not pin_on_right else x, y, False, "right" if not pin_on_right else "left")
 
-    # Red and green hang from the left side of the Pico
+    # All four buttons use pins on the left side of the Pico. Red and green
+    # sit to the left, and blue and yellow run under the Pico to the right.
     button(14, 8, "#d42020", "RED button (top left of box)", True)
-    wire("#d42020", (27, 8), (42, 8), (42, pin_y(19)), (46, pin_y(19)))
+    wire("#d42020", (27, 8), (32, 8), (32, pin_y(16)), (46, pin_y(16)))
     button(14, 0, "#1c8a34", "GREEN button (top right of box)", True)
-    wire("#1c8a34", (27, 0), (44, 0), (44, pin_y(20)), (46, pin_y(20)))
-    # Blue and yellow hang from the right side
+    wire("#1c8a34", (27, 0), (36, 0), (36, pin_y(17)), (46, pin_y(17)))
     button(80, 8, "#1d4fd0", "BLUE button (bottom right of box)", False)
-    wire("#1d4fd0", (62, pin_y(21)), (66, pin_y(21)), (66, 8), (80, 8))
+    wire("#1d4fd0", (46, pin_y(19)), (40, pin_y(19)), (40, 8), (80, 8))
     button(80, 0, "#e8b400", "YELLOW button (bottom left of box)", False)
-    wire("#e8b400", (62, pin_y(22)), (68, pin_y(22)), (68, 0), (80, 0))
+    wire("#e8b400", (46, pin_y(20)), (43, pin_y(20)), (43, 0), (80, 0))
 
     # ---- power
     flag(62, pin_y(39), True)
@@ -212,14 +212,14 @@ def schematic():
         pins[name] = (x1, y)
 
     pin("GP0", 1, 3.5, True)
-    pin("GP10", 14, 1.0, True)
-    pin("GP11", 15, -0.2, True)
-    pin("GP12", 16, -1.4, True)
-    pin("GP13", 17, -2.6, True)
-    pin("GP14", 19, -6.0, True)
-    pin("GP15", 20, -8.2, True)
-    pin("GP16", 21, -10.4, True)
-    pin("GP17", 22, -12.6, True)
+    pin("GP8", 11, 1.0, True)
+    pin("GP9", 12, -0.2, True)
+    pin("GP10", 14, -1.4, True)
+    pin("GP11", 15, -2.6, True)
+    pin("GP12", 16, -6.0, True)
+    pin("GP13", 17, -8.2, True)
+    pin("GP14", 19, -10.4, True)
+    pin("GP15", 20, -12.6, True)
     pin("VSYS", 39, 3.5, False)
     pin("GND", 38, -13.5, False)
     label(d, 3, -14.3, "GND pins 3, 8, 13, 18, 23, 28, 33 are the same net", 7)
@@ -269,8 +269,8 @@ def schematic():
     label(d, 14.9, -0.6, "U2\nMAX98357A\nI2S amplifier\nmodule", 10)
     for name, y in (("BCLK", 1.6), ("LRC", 0.4), ("DIN", -0.8), ("GAIN", -2.0), ("SD", -3.2)):
         label(d, 12.2, y, name, 9, "left")
-    for pico, x, y in (("GP10", 9.0, 1.6), ("GP11", 9.6, 0.4),
-                       ("GP12", 10.2, -0.8), ("GP13", 10.8, -2.0)):
+    for pico, x, y in (("GP8", 9.0, 1.6), ("GP9", 9.6, 0.4),
+                       ("GP10", 10.2, -0.8), ("GP11", 10.8, -2.0)):
         line(d, pins[pico], (x, pins[pico][1]), (x, y), (12, y))
     line(d, (11.2, -3.2), (12, -3.2))
     label(d, 11.1, -3.2, "NC", 8, "right")
@@ -288,8 +288,8 @@ def schematic():
     label(d, 22.5, -0.6, "LS1\n4-8 ohm 3 W", 10, "left")
 
     # ---- the four buttons
-    buttons = (("GP14", "SW2 RED"), ("GP15", "SW3 GREEN"),
-               ("GP16", "SW4 BLUE"), ("GP17", "SW5 YELLOW"))
+    buttons = (("GP12", "SW2 RED"), ("GP13", "SW3 GREEN"),
+               ("GP14", "SW4 BLUE"), ("GP15", "SW5 YELLOW"))
     for index, (name, words) in enumerate(buttons):
         x, y = pins[name]
         line(d, (x, y), (9, y))

@@ -1,6 +1,6 @@
 # Simon Kit Configuration file
 # Filename: config.py
-# Version: 1.0.0
+# Version: 1.2.0
 #
 # This file contains the hardware configuration for your kit.
 # It is imported by each program.
@@ -12,6 +12,8 @@
 # Power: three AA batteries (about 4.5 volts) go through the power switch
 # and a diode to VSYS. The ring's 5V wire and the amplifier's VIN also go
 # to VSYS, because the Pico's VBUS pin has no power without a USB cable.
+
+VERSION = "1.2.0"         # programs print this when they start
 
 # ------------------------------------------------------------ NeoPixel ring
 NEOPIXEL_PIN = 0
@@ -30,21 +32,19 @@ BRIGHTNESS = 0.2
 # A button reads 1 when it is released and 0 when it is pressed.
 #
 # The corners of the box, going clockwise from the top left:
-RED_BUTTON_PIN = 15       # top left
-GREEN_BUTTON_PIN = 14     # top right
-BLUE_BUTTON_PIN = 16      # bottom right
-YELLOW_BUTTON_PIN = 17    # bottom left
+RED_BUTTON_PIN = 12       # top left
+GREEN_BUTTON_PIN = 13     # top right
+BLUE_BUTTON_PIN = 14      # bottom right
+YELLOW_BUTTON_PIN = 15    # bottom left
 
 # --------------------------------------------------------------- amplifier
-# The same wiring as the Animal Sounds kit in Open Study Buddy.
-#
 # CROSS TWO WIRES. The amp board prints its pins in the order LRC, BCLK,
 # DIN, GAIN, but MicroPython needs LRC on the pin right AFTER BCLK. So
-# BCLK goes to GP10 and LRC goes to GP11.
-I2S_BCLK_PIN = 10
-I2S_LRC_PIN = 11
-I2S_DIN_PIN = 12
-I2S_GAIN_PIN = 13
+# BCLK goes to GP8 and LRC goes to GP9.
+I2S_BCLK_PIN = 8
+I2S_LRC_PIN = 9
+I2S_DIN_PIN = 10
+I2S_GAIN_PIN = 11
 I2S_ID = 0
 
 # The amplifier's own loudness: 9 (GAIN pin left floating) or 12 (held low).

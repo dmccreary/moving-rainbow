@@ -1,6 +1,6 @@
 # Lab 02: Test the NeoPixel Ring
 # Filename: 02-test-neopixel.py
-# Version: 1.0.0
+# Version: 1.1.0
 #
 # First a white dot goes around once, then each quarter of the ring takes
 # the color of the button next to it: red top left, green top right,
@@ -14,6 +14,10 @@ from machine import Pin
 from neopixel import NeoPixel
 from utime import sleep
 import config
+
+VERSION = "1.1.0"
+print("02-test-neopixel.py version", VERSION)
+print("config.py version", getattr(config, "VERSION", "unknown"))
 
 # hardware settings from config.py
 NEOPIXEL_PIN = config.NEOPIXEL_PIN

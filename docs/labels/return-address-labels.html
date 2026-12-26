@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Return Address Labels - Avery 5160 / 8160</title>
+<style>
+  /* Avery 5160 / 8160: 30 labels per sheet, 3 columns x 10 rows.
+     Label: 2 5/8" x 1".  Page margins: 0.5" top, 0.21975" left/right.
+     Column gap 0.125", no row gap. */
+  @page {
+    size: 8.5in 11in;
+    margin: 0;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    font-family: Helvetica, Arial, sans-serif;
+    color: #000;
+  }
+
+  .sheet {
+    width: 8.5in;
+    height: 11in;
+    padding: 0.5in 0.21975in 0;
+    display: grid;
+    grid-template-columns: repeat(3, 2.625in);
+    grid-auto-rows: 1in;
+    column-gap: 0.125in;
+    row-gap: 0;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  .label {
+    width: 2.625in;
+    height: 1in;
+    padding: 0 0.15in;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    font-size: 12pt;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+
+  .label .title { font-weight: bold; font-size: 11pt; }
+
+  /* On-screen preview only: show label outlines and a paper look. */
+  @media screen {
+    body { background: #ddd; padding: 20px 0; }
+    .sheet { margin: 0 auto; background: #fff; box-shadow: 0 0 8px rgba(0,0,0,.3); }
+    .label { outline: 1px dashed #bbb; }
+    .note {
+      width: 8.5in; margin: 0 auto 12px; font-size: 14px; color: #333;
+    }
+  }
+  @media print {
+    .note { display: none; }
+  }
+</style>
+</head>
+<body>
+<p class="note">
+  Print at <strong>100% / Actual size</strong> on US Letter, with margins set to
+  <strong>None</strong> and headers/footers off. Choose <em>Save as PDF</em> for a PDF.
+  Dashed outlines show on screen only.
+</p>
+
+<div class="sheet" id="sheet"></div>
+
+<script>
+  // Generate the 30 identical labels.
+  const html = `
+    <div class="label">
+      <span class="title">Please Return to:</span>
+      <span>Dan McCreary</span>
+      <span>Dan.McCreary@gmail.com</span>
+    </div>`;
+  document.getElementById('sheet').innerHTML = html.repeat(30);
+</script>
+</body>
+</html>
