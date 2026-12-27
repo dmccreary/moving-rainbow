@@ -45,15 +45,15 @@ already built a Simon box, you only need to load new code.
 | From | To |
 |------|----|
 | Ring data in | Pico **GP0** |
-| Red button (top left) | Pico **GP14** |
-| Green button (top right) | Pico **GP15** |
-| Blue button (bottom right) | Pico **GP16** |
-| Yellow button (bottom left) | Pico **GP17** |
+| Red button (top left) | Pico **GP12** |
+| Green button (top right) | Pico **GP13** |
+| Blue button (bottom right) | Pico **GP14** |
+| Yellow button (bottom left) | Pico **GP15** |
 | Other leg of each button | **GND** |
-| Amplifier **BCLK** | Pico **GP10** |
-| Amplifier **LRC** | Pico **GP11** |
-| Amplifier **DIN** | Pico **GP12** |
-| Amplifier **GAIN** | Pico **GP13** |
+| Amplifier **BCLK** | Pico **GP8** |
+| Amplifier **LRC** | Pico **GP9** |
+| Amplifier **DIN** | Pico **GP10** |
+| Amplifier **GAIN** | Pico **GP11** |
 | Amplifier **VIN** and ring **5V** | Pico **VSYS** |
 | Amplifier and ring **GND** | **GND** |
 

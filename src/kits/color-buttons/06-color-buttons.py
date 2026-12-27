@@ -1,6 +1,6 @@
 # Lab 06: Color Buttons
 # Filename: 06-color-buttons.py
-# Version: 1.0.0
+# Version: 1.1.0
 #
 # A toy for a two-year-old on the Simon kit hardware. Every press does
 # something nice right away, and there is no wrong answer.
@@ -25,7 +25,9 @@ import config
 from speaker import Speaker, WAV_BLOCK
 from array import array
 
-print("Lab 06: Color Buttons (version 1.0.0)")
+VERSION = "1.1.0"
+print("06-color-buttons.py version", VERSION)
+print("config.py version", getattr(config, "VERSION", "unknown"))
 
 # hardware settings from config.py
 NEOPIXEL_PIN = config.NEOPIXEL_PIN

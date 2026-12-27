@@ -1,15 +1,18 @@
 # Lab 03: Test the Buttons
 # Filename: 03-test-buttons.py
-# Version: 1.0.0
+# Version: 1.1.0
 #
 # Hold a button. The quarter of the ring next to it lights up in its
 # color, and the Shell prints the color's name.
-# Not yet tested on hardware.
 
 from machine import Pin
 from neopixel import NeoPixel
 from utime import sleep
 import config
+
+VERSION = "1.1.0"
+print("03-test-buttons.py version", VERSION)
+print("config.py version", getattr(config, "VERSION", "unknown"))
 
 # hardware settings from config.py
 NEOPIXEL_PIN = config.NEOPIXEL_PIN

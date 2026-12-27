@@ -1,14 +1,19 @@
 # Lab 04: Test the Speaker
 # Filename: 04-test-speaker.py
-# Version: 1.0.0
+# Version: 1.2.0
 #
 # Plays the four game notes, then the same note quiet, medium and loud.
-# No sound? Check that BCLK is on GP10 and LRC is on GP11, that VIN is on
+# No sound? Check that BCLK is on GP8 and LRC is on GP9, that VIN is on
 # VSYS, and that nothing is connected to the amplifier's SD pin.
 # Not yet tested on hardware.
 
 from utime import sleep
 from speaker import Speaker
+import config
+
+VERSION = "1.2.0"
+print("04-test-speaker.py version", VERSION)
+print("config.py version", getattr(config, "VERSION", "unknown"))
 
 speaker = Speaker()
 
