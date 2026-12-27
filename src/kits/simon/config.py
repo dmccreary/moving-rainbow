@@ -5,8 +5,8 @@
 # This file contains the hardware configuration for your kit.
 # It is imported by each program.
 #
-# The kit is a box with a 24-pixel NeoPixel ring, a big button in each
-# corner (red, green, blue and yellow), a MAX98357A I2S amplifier with a
+# The kit is a box with a 24-pixel NeoPixel ring, four buttons inside
+# the ring (red, green, blue and yellow), a MAX98357A I2S amplifier with a
 # speaker, and a power switch.
 #
 # Power: three AA batteries (about 4.5 volts) go through the power switch
@@ -31,7 +31,7 @@ BRIGHTNESS = 0.2
 # One leg of each button goes to its pin and the other leg goes to GND.
 # A button reads 1 when it is released and 0 when it is pressed.
 #
-# The corners of the box, going clockwise from the top left:
+# Inside the ring, going clockwise from the top left:
 RED_BUTTON_PIN = 12       # top left
 GREEN_BUTTON_PIN = 13     # top right
 BLUE_BUTTON_PIN = 14      # bottom right

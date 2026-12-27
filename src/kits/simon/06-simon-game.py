@@ -14,7 +14,7 @@
 #   red + green (top)              match  5 patterns
 #   green + blue (right side)      match 10 patterns
 #   blue + yellow (bottom)         match 15 patterns
-#   red + blue (corner to corner)  change the loudness
+#   red + blue (diagonal)          change the loudness
 #   green + yellow                 free play; to leave, hold two buttons
 #                                  for a second
 #
@@ -42,7 +42,8 @@ TURN_TIMEOUT_MS = config.TURN_TIMEOUT_MS
 BUTTON_PINS = (config.RED_BUTTON_PIN, config.GREEN_BUTTON_PIN,
                config.BLUE_BUTTON_PIN, config.YELLOW_BUTTON_PIN)
 
-# the four corners are numbered clockwise from the top left
+# the four buttons inside the ring are numbered clockwise from the top left
+# (the program calls each button's place a "corner")
 RED, GREEN, BLUE, YELLOW = 0, 1, 2, 3
 CORNERS = (RED, GREEN, BLUE, YELLOW)
 COLORS = ((255, 0, 0), (0, 255, 0), (0, 0, 255), (255, 170, 0))

@@ -137,13 +137,13 @@ def hookup():
 
     # All four buttons use pins on the left side of the Pico. Red and green
     # sit to the left, and blue and yellow run under the Pico to the right.
-    button(14, 8, "#d42020", "RED button (top left of box)", True)
+    button(14, 8, "#d42020", "RED button (top left, in ring)", True)
     wire("#d42020", (27, 8), (32, 8), (32, pin_y(16)), (46, pin_y(16)))
-    button(14, 0, "#1c8a34", "GREEN button (top right of box)", True)
+    button(14, 0, "#1c8a34", "GREEN button (top right, in ring)", True)
     wire("#1c8a34", (27, 0), (36, 0), (36, pin_y(17)), (46, pin_y(17)))
-    button(80, 8, "#1d4fd0", "BLUE button (bottom right of box)", False)
+    button(80, 8, "#1d4fd0", "BLUE button (bottom right, in ring)", False)
     wire("#1d4fd0", (46, pin_y(19)), (40, pin_y(19)), (40, 8), (80, 8))
-    button(80, 0, "#e8b400", "YELLOW button (bottom left of box)", False)
+    button(80, 0, "#e8b400", "YELLOW button (bottom left, in ring)", False)
     wire("#e8b400", (46, pin_y(20)), (43, pin_y(20)), (43, 0), (80, 0))
 
     # ---- power

@@ -6,8 +6,8 @@
 # the color of the button next to it: red top left, green top right,
 # blue bottom right and yellow bottom left.
 #
-# If the colors are in the wrong corners, change TOP_PIXEL in config.py
-# and run this again. Adding 6 turns the colors one corner clockwise.
+# If the colors are beside the wrong buttons, change TOP_PIXEL in config.py
+# and run this again. Adding 6 turns the colors one button clockwise.
 # Not yet tested on hardware.
 
 from machine import Pin

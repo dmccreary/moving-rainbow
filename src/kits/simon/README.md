@@ -1,6 +1,6 @@
 # Simon Kit
 
-A memory game in a box: a 24-pixel NeoPixel ring, four corner buttons (red,
+A memory game in a box: a 24-pixel NeoPixel ring, four buttons inside the ring (red,
 green, blue, yellow), a MAX98357A amplifier with a speaker, and a power
 switch. Full documentation, the hookup diagram and the schematic are in the
 [Open Study Buddy](https://dmccreary.github.io/open-study-buddy/kits/simon/)
