@@ -1,0 +1,5 @@
+# Voices stay on your computer. Remove these lines to commit your own
+# recordings. (Don't commit the macOS "say" stand-ins.)
+recordings/*
+!recordings/README.md
+sounds/*.wav

@@ -28,6 +28,12 @@ A light toy for children as young as two. Three big buttons sit inside a ring of
 
 [Button Ring Kit](./button-ring/index.md)
 
+## Color Buttons Kit
+
+A toy for a two-year-old with 24 color lights, four buttons and a speaker. Every press plays a color, a song note or a surprise.
+
+[Color Buttons Kit](./color-buttons/index.md)
+
 ## Ring 24 Kit
 
 A circle of 24 color lights and two buttons. Make spinners, clocks, planets and a prize wheel in 27 labs.

@@ -16,6 +16,7 @@ watch:
   - src/kits/ring-24
   - src/kits/rgb-knobs
   - src/kits/button-ring
+  - src/kits/color-buttons
 
 # Exclude prompt scratch files and TODOs from build/search/sitemap
 exclude_docs: |
@@ -332,6 +333,8 @@ nav:
     - RGB Knobs Kit: kits/rgb-knobs/index.md
 
     - Button Ring Kit: kits/button-ring/index.md
+
+    - Color Buttons Kit: kits/color-buttons/index.md
 
     - Jake's Fire:
       - Intro: kits/jakes-fire/index.md
