@@ -35,12 +35,13 @@ for name in "${NAMES[@]}"; do
 
     out="sounds/$name.wav"
     if command -v ffmpeg >/dev/null 2>&1; then
-        filters="highpass=f=100,$TRIM,areverse,$TRIM,areverse"
-        # how loud is the loudest moment? bring it up to -2 dB
+        # cut the bass, which makes a small speaker crackle
+        filters="highpass=f=350,highpass=f=350,$TRIM,areverse,$TRIM,areverse"
+        # how loud is the loudest moment? bring it up to -6 dB
         peak=$(ffmpeg -hide_banner -nostats -i "$source" \
                    -af "$filters,volumedetect" -f null - 2>&1 |
                awk '/max_volume/ {print $5}')
-        gain=$(awk -v peak="${peak:--2}" 'BEGIN {printf "%.1f", -2 - peak}')
+        gain=$(awk -v peak="${peak:--6}" 'BEGIN {printf "%.1f", -6 - peak}')
         ffmpeg -hide_banner -loglevel error -y -i "$source" \
             -af "$filters,volume=${gain}dB" \
             -ac 1 -ar 16000 -c:a pcm_s16le -map_metadata -1 "$out"

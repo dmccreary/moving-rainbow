@@ -4,8 +4,10 @@ A toy for a two-year-old: a 24-pixel NeoPixel ring, four buttons inside the
 ring (red, green, blue, yellow), an amplifier with a speaker and a power
 switch. Every press does something right away, and there is no wrong answer.
 
-The hardware is the same as the [Simon kit](../simon/README.md), pin for pin.
-A box you already built can run either one: just upload the kit you want.
+The hardware is the same as the [Simon kit](../simon/README.md), except for the
+amplifier pins: this kit uses GP18 (BCLK), GP19 (LRC), GP20 (DIN) and GP21
+(GAIN). To run the other kit on the same box, move those four wires or edit
+its `config.py`.
 
 **Not yet tested on hardware.**
 

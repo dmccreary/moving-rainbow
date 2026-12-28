@@ -2,4 +2,5 @@
 # recordings. (Don't commit the macOS "say" stand-ins.)
 recordings/*
 !recordings/README.md
+!recordings/session-script.md
 sounds/*.wav

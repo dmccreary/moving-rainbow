@@ -18,3 +18,9 @@ one for a small child. Keep each clip short.
 | `firefly.m4a` | "Firefly." |
 
 Then run `../tools/convert-recordings.sh`. You can record only some of them.
+
+## Or record all ten at once
+
+Read [session-script.md](session-script.md) with two seconds of silence
+between lines, save it here as `session.m4a`, then run
+`python3 tools/split-session.py` from the `color-buttons` folder.

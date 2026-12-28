@@ -1,6 +1,6 @@
 # Color Buttons Kit Configuration file
 # Filename: config.py
-# Version: 1.1.0
+# Version: 1.2.0
 #
 # This file contains the hardware configuration for your kit.
 # It is imported by each program.
@@ -13,7 +13,7 @@
 # and a diode to VSYS. The ring's 5V wire and the amplifier's VIN also go
 # to VSYS, because the Pico's VBUS pin has no power without a USB cable.
 
-VERSION = "1.1.0"         # programs print this when they start
+VERSION = "1.2.0"         # programs print this when they start
 
 # ------------------------------------------------------------ NeoPixel ring
 NEOPIXEL_PIN = 0
@@ -41,11 +41,11 @@ YELLOW_BUTTON_PIN = 15    # bottom left
 # --------------------------------------------------------------- amplifier
 # CROSS TWO WIRES. The amp board prints its pins in the order LRC, BCLK,
 # DIN, GAIN, but MicroPython needs LRC on the pin right AFTER BCLK. So
-# BCLK goes to GP8 and LRC goes to GP9.
-I2S_BCLK_PIN = 8
-I2S_LRC_PIN = 9
-I2S_DIN_PIN = 10
-I2S_GAIN_PIN = 11
+# BCLK goes to GP18 and LRC goes to GP19.
+I2S_BCLK_PIN = 18
+I2S_LRC_PIN = 19
+I2S_DIN_PIN = 20
+I2S_GAIN_PIN = 21
 I2S_ID = 0
 
 # The amplifier's own loudness: 9 (GAIN pin left floating) or 12 (held low).
