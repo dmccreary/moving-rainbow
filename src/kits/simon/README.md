@@ -3,10 +3,11 @@
 A memory game in a box: a 24-pixel NeoPixel ring, four buttons inside the ring (red,
 green, blue, yellow), a MAX98357A amplifier with a speaker, and a power
 switch. Full documentation, the hookup diagram and the schematic are in the
-[Open Study Buddy](https://dmccreary.github.io/open-study-buddy/kits/simon/)
-book (`open-study-buddy/docs/kits/simon/`).
+[Simon Kit pages](https://dmccreary.github.io/moving-rainbow/kits/simon/)
+(`docs/kits/simon/`).
 
-**Not yet tested on hardware.**
+**The ring, button and speaker tests work on a built kit. The voices and the
+full game have not been confirmed yet.**
 
 | File | What it does |
 |------|--------------|

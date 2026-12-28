@@ -7,8 +7,7 @@ Run it from this folder (needs schemdraw and matplotlib):
     python3 circuit-diagram.py
 
 It writes hookup.svg/.png and schematic.svg/.png into
-open-study-buddy/docs/kits/simon/img/ (that repository must sit beside
-moving-rainbow).
+docs/kits/simon/img/.
 """
 
 import os
@@ -21,8 +20,8 @@ import schemdraw
 import schemdraw.elements as elm
 
 OUT_DIR = os.path.normpath(os.path.join(
-    os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..",
-    "open-study-buddy", "docs", "kits", "simon", "img"))
+    os.path.dirname(os.path.abspath(__file__)), "..", "..", "..",
+    "docs", "kits", "simon", "img"))
 
 PWR = "#c81e1e"
 GND = "#222222"

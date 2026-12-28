@@ -335,6 +335,12 @@ nav:
     - Button Ring Kit: kits/button-ring/index.md
 
     - Color Buttons Kit: kits/color-buttons/index.md
+    - Simon Kit:
+      - Overview: kits/simon/index.md
+      - Wiring and Schematic: kits/simon/wiring.md
+      - Load and Test: kits/simon/testing.md
+      - Record Your Voice: kits/simon/record-voices.md
+      - How the Game Works: kits/simon/how-it-works.md
 
     - Jake's Fire:
       - Intro: kits/jakes-fire/index.md

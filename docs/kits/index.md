@@ -34,6 +34,12 @@ A toy for a two-year-old with 24 color lights, four buttons and a speaker. Every
 
 [Color Buttons Kit](./color-buttons/index.md)
 
+## Simon Kit
+
+A talking memory game. Watch the colors on a ring of 24 lights, listen to the notes, then press the four corner buttons in the same order.
+
+[Simon Kit](./simon/index.md)
+
 ## Ring 24 Kit
 
 A circle of 24 color lights and two buttons. Make spinners, clocks, planets and a prize wheel in 27 labs.
