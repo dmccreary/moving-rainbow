@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Cut one long recording of all six sentences into the game's sound files.
-Version: 1.0.0
+Version: 1.1.0
 
 Read the six sentences in order, with a two second pause between them, and
 save the recording as recordings/session.m4a. Then run, from the simon folder:
 
     python3 tools/split-session.py
 
-It writes sounds/match.wav and the other five (mono, 16-bit, 16000 samples
+It writes sounds/match.wav and the other five (mono, 16-bit, 48000 samples
 per second), trimmed and made about equally loud. This runs on your
 computer, not on the Pico. It uses ffmpeg, or the Mac's own afconvert.
 """
@@ -22,9 +22,9 @@ import wave
 from array import array
 from pathlib import Path
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 NAMES = ("match", "great-job", "good-job", "amazing", "you-won", "try-again")
-RATE = 16000
+RATE = 48000
 FRAME = RATE // 50          # 20 ms
 KEEP = RATE // 10           # quiet left before and after each sentence
 SHORTEST_SOUND = 0.25       # seconds; anything shorter is a click or a bump
@@ -34,7 +34,7 @@ SIMON = Path(__file__).resolve().parent.parent
 
 
 def load(path):
-    """Return the recording as 16000 Hz mono samples."""
+    """Return the recording as 48000 Hz mono samples."""
     with tempfile.TemporaryDirectory() as folder:
         out = str(Path(folder) / "session.wav")
         if shutil.which("ffmpeg"):
@@ -42,7 +42,7 @@ def load(path):
                        "-af", "highpass=f=100", "-ac", "1", "-ar", str(RATE),
                        "-c:a", "pcm_s16le", out]
         else:
-            command = ["afconvert", "-f", "WAVE", "-d", "LEI16@16000",
+            command = ["afconvert", "-f", "WAVE", "-d", "LEI16@48000",
                        "-c", "1", str(path), out]
         subprocess.run(command, check=True)
         with wave.open(out, "rb") as f:

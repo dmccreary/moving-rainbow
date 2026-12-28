@@ -1,6 +1,6 @@
 # Simon Kit Configuration file
 # Filename: config.py
-# Version: 1.2.0
+# Version: 1.3.0
 #
 # This file contains the hardware configuration for your kit.
 # It is imported by each program.
@@ -13,7 +13,7 @@
 # and a diode to VSYS. The ring's 5V wire and the amplifier's VIN also go
 # to VSYS, because the Pico's VBUS pin has no power without a USB cable.
 
-VERSION = "1.2.0"         # programs print this when they start
+VERSION = "1.3.0"         # programs print this when they start
 
 # ------------------------------------------------------------ NeoPixel ring
 NEOPIXEL_PIN = 0
@@ -54,7 +54,11 @@ GAIN_DB = 9
 VOLUME = 40
 
 # Sound samples per second. The recordings must use this rate too.
-SAMPLE_RATE = 16000
+# At 16000 the tones were full of noise; at 48000 they are clear.
+SAMPLE_RATE = 48000
+
+# The Pico's clock speed. This one divides evenly into the sound rate.
+CPU_HZ = 153600000
 
 # -------------------------------------------------------------------- game
 MATCH_GOAL = 7            # match this many patterns to win
