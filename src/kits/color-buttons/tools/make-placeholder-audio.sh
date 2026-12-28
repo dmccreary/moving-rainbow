@@ -20,7 +20,7 @@ speak() {
         return
     fi
     say -v "$VOICE" -r 160 -o "$file" --file-format=WAVE \
-        --data-format=LEI16@16000 "$2"
+        --data-format=LEI16@48000 "$2"
     echo "  made $file"
 }
 

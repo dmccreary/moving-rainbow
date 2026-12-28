@@ -1,6 +1,6 @@
 # Speaker driver for the MAX98357A I2S amplifier
 # Filename: speaker.py
-# Version: 1.0.0
+# Version: 1.1.0
 #
 # Plays notes and WAV recordings. Based on the speaker.py of the Animal
 # Sounds kit in Open Study Buddy.
@@ -9,13 +9,13 @@ import math
 import struct
 import time
 from array import array
-from machine import I2S, Pin
+from machine import I2S, Pin, freq
 
 import config
 
-BUFFER_BYTES = 4096      # the I2S driver holds 128 ms of sound
+BUFFER_BYTES = 12288     # the I2S driver holds 128 ms of sound
 CHUNK_MS = 20            # the size of one piece of a note
-WAV_BLOCK = 1024         # bytes read from a recording at a time (32 ms)
+WAV_BLOCK = 1024         # bytes read from a recording at a time (about 11 ms)
 
 
 class Note:
@@ -42,12 +42,14 @@ class Note:
 
 class Speaker:
     def __init__(self):
+        freq(config.CPU_HZ)             # set this before starting I2S
         if config.GAIN_DB == 12:
             Pin(config.I2S_GAIN_PIN, Pin.OUT, value=0)
         else:
             Pin(config.I2S_GAIN_PIN, Pin.IN)     # floating is 9 dB
         self.volume = config.VOLUME
         self._ends_at = time.ticks_ms()
+        self._leftover = 0              # parts of a millisecond not yet counted
         self.audio = I2S(config.I2S_ID,
                          sck=Pin(config.I2S_BCLK_PIN),
                          ws=Pin(config.I2S_LRC_PIN),
@@ -63,8 +65,11 @@ class Speaker:
         now = time.ticks_ms()
         if time.ticks_diff(self._ends_at, now) < 0:
             self._ends_at = now
-        self._ends_at = time.ticks_add(
-            self._ends_at, len(samples) * 1000 // config.SAMPLE_RATE)
+            self._leftover = 0
+        # keep the remainder, or the count falls behind the real sound
+        ms, self._leftover = divmod(
+            len(samples) * 1000 + self._leftover, config.SAMPLE_RATE)
+        self._ends_at = time.ticks_add(self._ends_at, ms)
         self.audio.write(samples)
 
     def queued_ms(self):
