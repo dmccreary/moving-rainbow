@@ -5,9 +5,9 @@ ring (red, green, blue, yellow), an amplifier with a speaker and a power
 switch. Every press does something right away, and there is no wrong answer.
 
 The hardware is the same as the [Simon kit](../simon/README.md), except for the
-amplifier pins: this kit uses GP18 (BCLK), GP19 (LRC), GP20 (DIN) and GP21
-(GAIN). To run the other kit on the same box, move those four wires or edit
-its `config.py`.
+amplifier: this kit uses GP18 (BCLK), GP19 (LRC), GP20 (DIN) and GP21 (GAIN),
+and powers it from 3V3(OUT). To run the other kit on the same box, move those
+four signal wires or edit its `config.py`.
 
 **Not yet tested on hardware.**
 
@@ -55,4 +55,11 @@ If the ring's colors are beside the wrong buttons, change `TOP_PIXEL` in
 
 Three AA cells through a diode, as in the Simon kit. At `BRIGHTNESS = 0.15` a
 full white ring draws about 0.25 A. Put a 470 uF capacitor across VSYS and GND.
+
+**The amplifier runs from 3V3(OUT), pin 36, not VSYS.** On VSYS the sound was
+distorted. Put a second 470 uF capacitor across the amplifier's VIN and GND.
+Keep `VOLUME` at **40 or lower**, because 3V3(OUT) can only supply about
+300 mA. If the lights flicker or the Pico restarts on loud sounds, lower it.
+
+`circuit-diagram.py` draws the wiring pictures in `docs/kits/color-buttons/img/`.
 The dark sleep still draws some current, so turn the switch off after play.

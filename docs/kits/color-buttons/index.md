@@ -27,9 +27,10 @@ away, and there's no wrong answer.
 
 ## What You'll Need
 
-This kit uses the same parts and wiring as the
-[Simon kit](https://dmccreary.github.io/open-study-buddy/kits/simon/). If you
-already built a Simon box, you only need to load new code.
+This kit uses the same parts as the
+[Simon kit](https://dmccreary.github.io/open-study-buddy/kits/simon/). The
+amplifier (the board that drives the speaker) is wired in a new way. If you
+already built a Simon box, move its five wires to match the table below.
 
 | Part | Notes |
 |------|-------|
@@ -38,9 +39,13 @@ already built a Simon box, you only need to load new code.
 | Four push buttons | Red, green, blue and yellow, inside the ring |
 | MAX98357A amplifier and speaker | Makes the sounds |
 | Three AA batteries, power switch and diode | Powers the toy. A diode lets power flow one way only. |
-| 470 µF capacitor | Stores a little extra power for loud sounds |
+| Two 470 µF capacitors | Store a little extra power for the ring and for loud sounds |
 
 ## How the Parts Connect
+
+The picture shows every wire. A dot means two things are joined.
+
+![Wiring diagram for the Color Buttons kit: the Pico drives a 24-pixel ring from GP0, reads four buttons on GP12 to GP15, and sends sound to a MAX98357A amplifier on GP18 to GP21. The amplifier gets power from the 3V3 pin, and the ring gets power from the battery through VSYS.](img/hookup.png)
 
 | From | To |
 |------|----|
@@ -50,14 +55,22 @@ already built a Simon box, you only need to load new code.
 | Blue button (bottom right) | Pico **GP14** |
 | Yellow button (bottom left) | Pico **GP15** |
 | Other leg of each button | **GND** |
-| Amplifier **BCLK** | Pico **GP8** |
-| Amplifier **LRC** | Pico **GP9** |
-| Amplifier **DIN** | Pico **GP10** |
-| Amplifier **GAIN** | Pico **GP11** |
-| Amplifier **VIN** and ring **5V** | Pico **VSYS** |
+| Amplifier **BCLK** | Pico **GP18** |
+| Amplifier **LRC** | Pico **GP19** |
+| Amplifier **DIN** | Pico **GP20** |
+| Amplifier **GAIN** | Pico **GP21** |
+| Amplifier **VIN** | Pico **3V3(OUT)**, pin 36 |
+| Ring **5V** | Pico **VSYS** |
 | Amplifier and ring **GND** | **GND** |
 
-Put the capacitor between **VSYS** and **GND**, with its stripe side on **GND**.
+Put one capacitor between **VSYS** and **GND**. Put the other between the
+amplifier's **VIN** and **GND**. Each stripe side goes on **GND**.
+
+!!! warning "Watch out!"
+    Power the amplifier from **3V3(OUT)**. It sounds much cleaner there.
+    Keep `VOLUME` at 40 or lower, because this pin can only give a little power.
+
+The full [schematic](img/schematic.png) shows the same circuit in symbols.
 The batteries connect to **VSYS** through the switch and the diode.
 
 ## The Four Modes

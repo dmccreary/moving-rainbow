@@ -1,6 +1,6 @@
 # Color Buttons Kit Configuration file
 # Filename: config.py
-# Version: 1.3.0
+# Version: 1.4.0
 #
 # This file contains the hardware configuration for your kit.
 # It is imported by each program.
@@ -10,10 +10,10 @@
 # speaker, and a power switch.
 #
 # Power: three AA batteries (about 4.5 volts) go through the power switch
-# and a diode to VSYS. The ring's 5V wire and the amplifier's VIN also go
-# to VSYS, because the Pico's VBUS pin has no power without a USB cable.
+# and a diode to VSYS. The ring's 5V wire also goes to VSYS. The
+# amplifier's VIN goes to 3V3(OUT), pin 36: on VSYS the sound was distorted.
 
-VERSION = "1.3.0"         # programs print this when they start
+VERSION = "1.4.0"         # programs print this when they start
 
 # ------------------------------------------------------------ NeoPixel ring
 NEOPIXEL_PIN = 0
@@ -51,7 +51,8 @@ I2S_ID = 0
 # The amplifier's own loudness: 9 (GAIN pin left floating) or 12 (held low).
 GAIN_DB = 9
 
-# Software loudness, 0 (silent) to 100.
+# Software loudness, 0 (silent) to 100. KEEP IT AT 40 OR LOWER: the
+# amplifier runs from 3V3(OUT), which can only supply about 300 mA.
 VOLUME = 30
 
 # Sound samples per second. The recordings must use this rate too.
